@@ -1,5 +1,5 @@
 {
-  "asof": "2026-11-29T16:02:52Z",
+  "asof": "2026-11-29T17:03:43Z",
   "stamp": "NEWS HUB. Headlines only. Not a ticket. DO NOT BUY from a headline.",
   "feeds": [
     {
@@ -65,7 +65,7 @@
       "title": "Musk says Google is interested in renting more computing capacity from SpaceX",
       "url": "https://cointelegraph.com/news/musk-says-google-is-interested-in-renting-more-computing-capacity-from-spacex?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "pubDate": "Sun, 29 Nov 2026 07:55:00 +0000",
-      "summary": "Demand has \u200bincreased with the growth of AI companies, spurring massive investment in data centers."
+      "summary": "Demand has increased with the growth of AI companies, spurring massive investment in data centers."
     },
     {
       "source": "CoinTelegraph",
@@ -73,6 +73,13 @@
       "url": "https://cointelegraph.com/news/justin-sun-calls-for-trump-family-linked-wlfi-token-to-be-delisted?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "pubDate": "Sat, 28 Nov 2026 13:28:00 +0000",
       "summary": "Sun also urged exchanges to issue warnings, restrict deposits and require disclosure of where funds had gone."
+    },
+    {
+      "source": "Decrypt",
+      "title": "Bitcoin ETFs Shatter Monthly Outflow Record With $5.5 Billion Exit in November",
+      "url": "https://decrypt.co/384229/bitcoin-etfs-worst-month-ever-outflows-top-5-billion",
+      "pubDate": "Sun, 29 Nov 2026 17:01:02 +0000",
+      "summary": "U.S. spot Bitcoin ETFs have shed about $5.5 billion in November, surpassing June's record of $4.51 billion, after an eighth straight day of outflows on Friday."
     },
     {
       "source": "Decrypt",
@@ -108,13 +115,6 @@
       "url": "https://decrypt.co/384222/openai-countersuit-apple-trade-secret-theft-claims",
       "pubDate": "Fri, 27 Nov 2026 21:46:03 +0000",
       "summary": "The ChatGPT maker's counterclaims flip the script on a dispute Apple started in July, alleging the iPhone maker took its trade secrets and pressured shared hardware suppliers to freeze it out of the AI-device race."
-    },
-    {
-      "source": "Decrypt",
-      "title": "Could AI Break Bitcoin? Not Yet, Research Firm K33 Says",
-      "url": "https://decrypt.co/384218/could-ai-break-bitcoin-not-yet-research-firm-k33-says",
-      "pubDate": "Fri, 27 Nov 2026 20:46:02 +0000",
-      "summary": "A draft AI-assisted proof of the Riemann Hypothesis renewed worries about the math securing Bitcoin, but K33 says no cryptographic compromise has been demonstrated."
     },
     {
       "source": "The Block",
@@ -160,87 +160,87 @@
     },
     {
       "source": "CryptoSlate",
+      "title": "S&P cuts France's credit outlook. What Bitcoin traders should watch Monday",
+      "url": "https://cryptoslate.com/sp-cuts-frances-credit-outlook-what-bitcoin-traders-should-watch-monday/",
+      "pubDate": "Sun, 29 Nov 2026 16:10:46 +0000",
+      "summary": "A 145-basis-point bond gap gives traders a baseline for watching credit spreads and dollar funding. Read the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+    },
+    {
+      "source": "CryptoSlate",
       "title": "Riot's Bitcoin mine could lose access to power even when Texas has electricity to spare",
       "url": "https://cryptoslate.com/texas-bitcoin-mine-power-cap-corsicana/",
       "pubDate": "Sun, 29 Nov 2026 15:10:36 +0000",
-      "summary": "At Riot Platforms&#039; Bitcoin mine in Corsicana, Texas, the next constraint on how many machines can run may come from a customer somewhere else. If other large computing sites in the same part of the Texas grid start "
+      "summary": "At Riot Platforms' Bitcoin mine in Corsicana, Texas, the next constraint on how many machines can run may come from a customer somewhere else. If other large computing sites in the same part of the Texas grid start drawing enough power, the grid operator can limit how much the mi"
     },
     {
       "source": "CryptoSlate",
       "title": "A mirrored tabletop left two AI robot controllers unable to stack blocks",
       "url": "https://cryptoslate.com/a-mirrored-tabletop-left-two-ai-robot-controllers-unable-to-stack-blocks/",
       "pubDate": "Sun, 29 Nov 2026 14:10:41 +0000",
-      "summary": "Two AI controllers each stacked blocks eight times in ten attempts without a mirror. Both went zero for ten on the mirrored surface. Read the full story on CryptoSlateUnderstand the crypto stories that matter and what to"
+      "summary": "Two AI controllers each stacked blocks eight times in ten attempts without a mirror. Both went zero for ten on the mirrored surface. Read the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
     },
     {
       "source": "CryptoSlate",
       "title": "Bitcoin Lightning fix targets funds routing nodes could lose after a crash",
       "url": "https://cryptoslate.com/bitcoin-lightning-fix-targets-funds-routing-nodes-could-lose-after-a-crash/",
       "pubDate": "Sun, 29 Nov 2026 13:20:06 +0000",
-      "summary": "The LDK patch changes how affected routing nodes save recovery data, and operators can check the library in the build they run. Read the full story on CryptoSlateUnderstand the crypto stories that matter and what to watc"
+      "summary": "The LDK patch changes how affected routing nodes save recovery data, and operators can check the library in the build they run. Read the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
     },
     {
       "source": "CryptoSlate",
       "title": "The SEC's custody proposal could leave some client crypto unstaked",
       "url": "https://cryptoslate.com/the-secs-custody-proposal-could-leave-some-client-crypto-unstaked/",
       "pubDate": "Sun, 29 Nov 2026 12:20:52 +0000",
-      "summary": "The draft would reserve adviser self-custody for covered assets no qualified custodian will maintain, while the SEC asks how staking and lending affect control. Read the full story on CryptoSlateUnderstand the crypto sto"
+      "summary": "The draft would reserve adviser self-custody for covered assets no qualified custodian will maintain, while the SEC asks how staking and lending affect control. Read the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in"
     },
     {
       "source": "CryptoSlate",
       "title": "Why Bitcoin Core users need a fresh backup after first-time wallet encryption",
       "url": "https://cryptoslate.com/why-bitcoin-core-users-need-a-fresh-backup-after-first-time-wallet-encryption/",
       "pubDate": "Sun, 29 Nov 2026 11:20:25 +0000",
-      "summary": "The development-branch change highlights why wallets encrypted after creation need a fresh backup to recover funds at newly derived addresses. Read the full story on CryptoSlateUnderstand the crypto stories that matter a"
-    },
-    {
-      "source": "CryptoSlate",
-      "title": "Staking Ethereum ETFs can earn investors extra income but getting out could come at a hidden cost",
-      "url": "https://cryptoslate.com/grayscale-ethereum-etf-cash-redemptions-staked-ether/",
-      "pubDate": "Sun, 29 Nov 2026 08:30:14 +0000",
-      "summary": "When you sell a share in a staking Ethereum ETF, the buyer pays for it even if some of the ETH backing the fund is still committed to validating transactions on the network. You can leave the investment while those coins"
+      "summary": "The development-branch change highlights why wallets encrypted after creation need a fresh backup to recover funds at newly derived addresses. Read the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
     },
     {
       "source": "Bitcoin Magazine",
       "title": "Inside Bhutan's Bitcoin Strategy w/ 3iQ's Tommaso Mancuso",
       "url": "https://bitcoinmagazine.com/videos/inside-bhutans-bitcoin-strategy-w-3iqs-tommaso-mancuso",
       "pubDate": "Sat, 28 Nov 2026 15:00:12 +0000",
-      "summary": "&#9654;Bitcoin Magazine Inside Bhutan's Bitcoin Strategy w/ 3iQ's Tommaso Mancuso Tommaso Mancuso - President &#38; CIO of 3iQ - joins Spencer Nichols on the Bitcoin Magazine Podcast to explain how Bhutan built one of th"
+      "summary": "Bitcoin Magazine Inside Bhutan's Bitcoin Strategy w/ 3iQ's Tommaso Mancuso Tommaso Mancuso - President & CIO of 3iQ - joins Spencer Nichols on the Bitcoin Magazine Podcast to explain how Bhutan built one of the world's most unusual Bitcoin stories. This post Inside Bhutan's Bitco"
     },
     {
       "source": "Bitcoin Magazine",
       "title": "Binance Fully Lifts Withdrawal Suspension a Month After $6.3 Billion Hack",
       "url": "https://bitcoinmagazine.com/news/binance-lifts-withdrawal-suspension-hack",
       "pubDate": "Fri, 27 Nov 2026 18:00:00 +0000",
-      "summary": "Bitcoin Magazine Binance Fully Lifts Withdrawal Suspension a Month After $6.3 Billion Hack Binance said its withdrawal recovery work is complete and the suspension tied to the Oct. 29 hack has been fully lifted, as resea"
+      "summary": "Bitcoin Magazine Binance Fully Lifts Withdrawal Suspension a Month After $6.3 Billion Hack Binance said its withdrawal recovery work is complete and the suspension tied to the Oct. 29 hack has been fully lifted, as researchers track North Korean launderers moving the stolen funds"
     },
     {
       "source": "Bitcoin Magazine",
       "title": "Russia's VTB Opens Bitcoin Trading as Central Bank Finalizes Crypto Test",
       "url": "https://bitcoinmagazine.com/news/russia-vtb-bitcoin-trading-crypto-test",
       "pubDate": "Fri, 27 Nov 2026 17:06:12 +0000",
-      "summary": "Bitcoin Magazine Russia&#8217;s VTB Opens Bitcoin Trading as Central Bank Finalizes Crypto Test VTB began letting qualified investors trade bitcoin in its app on Friday, a day after the Bank of Russia approved the knowle"
+      "summary": "Bitcoin Magazine Russia's VTB Opens Bitcoin Trading as Central Bank Finalizes Crypto Test VTB began letting qualified investors trade bitcoin in its app on Friday, a day after the Bank of Russia approved the knowledge test every crypto buyer must pass. SPB Exchange plans to open "
     },
     {
       "source": "Bitcoin Magazine",
       "title": "New York Wins $1.37 Billion Judgment Against NovaTech Crypto Ponzi Founders",
       "url": "https://bitcoinmagazine.com/news/new-york-novatech-judgment-1-37-billion",
       "pubDate": "Fri, 27 Nov 2026 16:15:00 +0000",
-      "summary": "Bitcoin Magazine New York Wins $1.37 Billion Judgment Against NovaTech Crypto Ponzi Founders A New York judge ordered NovaTech founders Cynthia and Eddy Petion to pay more than $1.37 billion over a crypto Ponzi scheme th"
+      "summary": "Bitcoin Magazine New York Wins $1.37 Billion Judgment Against NovaTech Crypto Ponzi Founders A New York judge ordered NovaTech founders Cynthia and Eddy Petion to pay more than $1.37 billion over a crypto Ponzi scheme that targeted Haitian communities. This post New York Wins $1."
     },
     {
       "source": "Bitcoin Magazine",
       "title": "Spain Lets Anti-Money Laundering Unit Freeze Crypto Accounts Without a Judge",
       "url": "https://bitcoinmagazine.com/news/spain-sepblac-freeze-crypto-accounts",
       "pubDate": "Fri, 27 Nov 2026 15:00:00 +0000",
-      "summary": "Bitcoin Magazine Spain Lets Anti-Money Laundering Unit Freeze Crypto Accounts Without a Judge A royal decree lets Sepblac, Spain's financial intelligence unit, freeze crypto, bank and payment accounts for up to five busi"
+      "summary": "Bitcoin Magazine Spain Lets Anti-Money Laundering Unit Freeze Crypto Accounts Without a Judge A royal decree lets Sepblac, Spain's financial intelligence unit, freeze crypto, bank and payment accounts for up to five business days without a court order. This post Spain Lets Anti-M"
     },
     {
       "source": "Bitcoin Magazine",
       "title": "Peter St. Onge: \"Massively Bullish\" for Bitcoin if Fed Abandons 2% Inflation Target",
       "url": "https://bitcoinmagazine.com/videos/peter-st-onge-massively-bullish-for-bitcoin-if-fed-abandons-2-inflation-target",
       "pubDate": "Fri, 27 Nov 2026 14:45:09 +0000",
-      "summary": "&#9654;Bitcoin Magazine Peter St. Onge: \"Massively Bullish\" for Bitcoin if Fed Abandons 2% Inflation Target Inflation is back near 4%, the Fed is hiking, and Peter St. This post Peter St. Onge: \"Massively Bullish\" for Bi"
+      "summary": "Bitcoin Magazine Peter St. Onge: \"Massively Bullish\" for Bitcoin if Fed Abandons 2% Inflation Target Inflation is back near 4%, the Fed is hiking, and Peter St. This post Peter St. Onge: \"Massively Bullish\" for Bitcoin if Fed Abandons 2% Inflation Target first appeared on Bitcoin"
     },
     {
       "source": "CoinDesk",
