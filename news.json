@@ -34,7 +34,7 @@
   "items": [
     {
       "source": "CoinTelegraph",
-      "title": "Here’s what happened in crypto today",
+      "title": "Here\u2019s what happened in crypto today",
       "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "pubDate": "Mon, 30 Nov 2026 14:00:00 +0000",
       "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
@@ -51,7 +51,238 @@
       "title": "Strategy buys 1,195 Bitcoin ahead of MSCI index removal",
       "url": "https://cointelegraph.com/news/strategy-buy-1195-bitcoin-msci-index-removal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "pubDate": "Mon, 30 Nov 2026 13:21:58 +0000",
-      "summary": "Michael Saylor’s Strategy increased its Bitcoin holdings to 852,500 BTC ahead of its removal from MSCI equity indexes, spending $71.5 million on the purchase."
+      "summary": "Michael Saylor\u2019s Strategy increased its Bitcoin holdings to 852,500 BTC ahead of its removal from MSCI equity indexes, spending $71.5 million on the purchase."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Binance add trading in over 1,000 Hong Kong-listed stocks and ETFs",
+      "url": "https://cointelegraph.com/news/binance-launch-1000-hong-kong-tokenized-stocks-etfs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Mon, 30 Nov 2026 13:07:10 +0000",
+      "summary": "Selected Hong Kong stocks will also be offered as tokenized bStocks, with round-the-clock trading and conversion into underlying shares."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "WLFI crash puts World Liberty\u2019s Dolomite borrowing under scrutiny",
+      "url": "https://cointelegraph.com/news/wlfi-crash-world-liberty-lending-dolomite?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Mon, 30 Nov 2026 12:02:54 +0000",
+      "summary": "World Liberty owed $31.2 million to a Dolomite USD1 pool with almost no funds available for withdrawals on Sunday, according to Bitquery."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "YZi Labs invested more in robotics than crypto in 2025 and 2026",
+      "url": "https://cointelegraph.com/news/yzi-labs-poured-more-capital-robotics-crypto-two-years?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Mon, 30 Nov 2026 11:16:39 +0000",
+      "summary": "The former Binance Labs deployed a total of $905 million across 134 investments in 2025 and 2026, including $242 million for robotics."
+    },
+    {
+      "source": "Decrypt",
+      "title": "Anthropic\u2019s Rumored Crypto Breakthrough Is Real, But Bitcoin Is Safe, Cryptographer Says",
+      "url": "https://decrypt.co/384254/anthropic-crypto-breakthrough-real-bitcoin-safe-cryptography",
+      "pubDate": "Mon, 30 Nov 2026 16:36:27 +0000",
+      "summary": "Applied cryptographer Nadim Kobeissi says Anthropic\u2019s forthcoming cryptanalysis result is real and \u201cvery significant,\u201d but doesn\u2019t involve RSA or threaten Bitcoin or Ethereum as they\u2019re deployed today..."
+    },
+    {
+      "source": "Decrypt",
+      "title": "'We're Entering Endgame': GTA 6 PC Ports Are Nearly Playable",
+      "url": "https://decrypt.co/384250/were-entering-endgame-gta-6-pc-ports-are-nearly-playable",
+      "pubDate": "Mon, 30 Nov 2026 16:07:17 +0000",
+      "summary": "A new build called ReVIctory has vibe coders saying a playable GTA 6 on PC is close, despite Take-Two's takedown spree."
+    },
+    {
+      "source": "Decrypt",
+      "title": "Strategy Buys $71.5M in Bitcoin as It Faces Removal From MSCI Stock Indexes",
+      "url": "https://decrypt.co/384248/strategy-buys-71-5m-in-bitcoin-as-it-faces-removal-from-msci-stock-indexes",
+      "pubDate": "Mon, 30 Nov 2026 13:37:59 +0000",
+      "summary": "MSCI is removing Strategy's shares from its benchmarks after Monday's close, which could squeeze a key source of its Bitcoin funding."
+    },
+    {
+      "source": "Decrypt",
+      "title": "Morning Minute: AI Encryption Panic\u2014Real or FUD?",
+      "url": "https://decrypt.co/384245/morning-minute-ai-encryption-panic-real-or-fud",
+      "pubDate": "Mon, 30 Nov 2026 13:05:45 +0000",
+      "summary": "Fear spread over the holiday weekend that \u201ccrypto is cracked\u201d culminating in the stealth CIRG launch\u2014but do the concerns have any merit?"
+    },
+    {
+      "source": "Decrypt",
+      "title": "Coinbase CEO Says Bitcoin Has 'Probably' Bottomed as It Heads for Worst Month Since 2022",
+      "url": "https://decrypt.co/384242/coinbase-ceo-says-bitcoin-has-probably-bottomed-as-it-heads-for-worst-month-since-2022",
+      "pubDate": "Mon, 30 Nov 2026 12:42:26 +0000",
+      "summary": "Bitcoin is hovering near $60,000 after a 23% monthly drop, as analysts see stabilization rather than a confirmed reversal."
+    },
+    {
+      "source": "Decrypt",
+      "title": "Lagging Governments Risk Becoming 'Part of the Threat' on Crypto Crime: RUSI",
+      "url": "https://decrypt.co/384239/lagging-governments-risk-becoming-part-of-the-threat-on-crypto-crime-rusi",
+      "pubDate": "Mon, 30 Nov 2026 11:34:13 +0000",
+      "summary": "A RUSI paper warns that drug dealers, sanctions evaders and spies increasingly rely on the same crypto infrastructure to move money."
+    },
+    {
+      "source": "The Block",
+      "title": "Galaxy-led investors agree to buy $103 million in SKY to replenish stUSDS pool",
+      "url": "https://www.theblock.co/news/defi/2026-11-30-galaxy-led-investors-agree-buy-103-million-sky-replenish-stusds-pool-448105",
+      "pubDate": "Mon, 30 Nov 2026 16:30:24 +0000",
+      "summary": "Settlement is expected this week, and the acquired tokens start unlocking in September 2027."
+    },
+    {
+      "source": "The Block",
+      "title": "DeFi Development adds 4,308 SOL, extends Solana treasury buying streak to 12 weeks",
+      "url": "https://www.theblock.co/news/markets/2026-11-30-defi-development-sol-treasury-12-weeks-chad-448106",
+      "pubDate": "Mon, 30 Nov 2026 15:50:02 +0000",
+      "summary": "DeFi Development added about 4,308 SOL, lifting holdings to 2.63 million as CHAD preferred trades near par."
+    },
+    {
+      "source": "The Block",
+      "title": "Bitmine adds 7,640 ETH as Tom Lee warns AI threats could speed blockchain shift",
+      "url": "https://www.theblock.co/news/business/2026-11-30-bitmine-adds-7640-eth-tom-lee-warns-ai-threats-speed-blockchain-shift-448095",
+      "pubDate": "Mon, 30 Nov 2026 14:47:51 +0000",
+      "summary": "Bitmine now holds 4.98% of Ethereum's supply after adding 7,640 ETH, bringing combined treasury assets to $10.9 billion."
+    },
+    {
+      "source": "The Block",
+      "title": "Cryptographer says forthcoming Anthropic result does not appear to affect Bitcoin or Ethereum",
+      "url": "https://www.theblock.co/news/ecosystems/2026-11-30-cryptographer-says-forthcoming-anthropic-result-does-not-appear-to-affect-bitcoin-or-ethereum-448079",
+      "pubDate": "Mon, 30 Nov 2026 14:18:05 +0000",
+      "summary": "Cryptographer Nadim Kobeissi said Anthropic's upcoming cryptanalytic result does not appear to affect Bitcoin or Ethereum as deployed today."
+    },
+    {
+      "source": "The Block",
+      "title": "Michael Saylor\u2019s Strategy adds another $71.5 million worth of bitcoin as paper losses remain in the billions",
+      "url": "https://www.theblock.co/news/business/2026-11-30-michael-saylor-strategy-buys-more-bitcoin-holdings-remain-underwater-447662",
+      "pubDate": "Mon, 30 Nov 2026 13:09:38 +0000",
+      "summary": "Strategy's total holdings account for more than 4% of bitcoin's supply cap, with $13.5 billion in paper losses."
+    },
+    {
+      "source": "The Block",
+      "title": "DeFi Basics",
+      "url": "https://www.theblock.co/learn/defi/defi-basics-444901",
+      "pubDate": "Mon, 30 Nov 2026 12:48:17 +0000",
+      "summary": "DeFi 101 explains what DeFi is and how decentralized finance replaces intermediaries with smart contracts. It covers DEXs and AMMs, lending and collateral, oracles, flash loans and exploits, governanc..."
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "Anthropic\u2019s impending cryptanalysis discovery threatens Bitcoin\u2019s quantum-proof future \u2013 reports",
+      "url": "https://cryptoslate.com/bitcoins-quantum-proof-future-could-be-challenged-within-hours-by-a-new-anthropic-discovery/",
+      "pubDate": "Mon, 30 Nov 2026 16:40:21 +0000",
+      "summary": "Nadim Kobeissi says he has seen the result, and a title matching his posted hash points to quantum research on specific lattices. Read the full story on CryptoSlateUnderstand the crypto stories that m..."
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "Donald Trump-backed USD1\u2019s recovery masks a $105 million liquidity crisis on Dolomite",
+      "url": "https://cryptoslate.com/donald-trump-backed-usd1s-recovery-masks-a-105-million-liquidity-crisis-on-dolomite/",
+      "pubDate": "Mon, 30 Nov 2026 16:10:26 +0000",
+      "summary": "Using Nov. 29 balances, full repayment in fresh USD1 by the two biggest debtors would leave the two largest lender wallets about 16 million USD1 short in aggregate. Read the full story on CryptoSlateU..."
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "Strategy buys over 1,000 BTC but then spends $155M more defending its stock as $1.1 billion selloff looms",
+      "url": "https://cryptoslate.com/strategy-makes-largest-bitcoin-purchase-in-months-but-spent-even-more-defending-its-stock-as-1-1-billion-selloff-looms/",
+      "pubDate": "Mon, 30 Nov 2026 15:30:49 +0000",
+      "summary": "Strategy disclosed its largest Bitcoin purchase of the fourth quarter on Monday as its shares faced removal from major global stock indexes. On Nov. 30, the company reported that it acquired 1,195 BTC..."
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "Bitcoin proposal editor plans to step down as two July drafts remain open",
+      "url": "https://cryptoslate.com/bitcoin-proposal-editor-plans-to-step-down-as-two-july-drafts-remain-open/",
+      "pubDate": "Mon, 30 Nov 2026 15:00:39 +0000",
+      "summary": "Two July submissions show where more editors could speed up review and where authors still have work to do. Read the full story on CryptoSlateUnderstand the crypto stories that matter and what to watc..."
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "Spain could freeze crypto accounts for up to five business days",
+      "url": "https://cryptoslate.com/spain-could-freeze-crypto-accounts-for-up-to-five-business-days/",
+      "pubDate": "Mon, 30 Nov 2026 14:00:53 +0000",
+      "summary": "If the decree takes effect, Spain\u2019s financial intelligence unit could restrict covered accounts when it finds indications of money laundering or terrorist financing. Read the full story on CryptoSlate..."
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "Will Flare\u2019s FXRP update change how holders get their XRP back?",
+      "url": "https://cryptoslate.com/will-flares-fxrp-update-change-how-holders-get-their-xrp-back/",
+      "pubDate": "Mon, 30 Nov 2026 13:00:29 +0000",
+      "summary": "Flare plans a separate FXRP release, and a validated XRP Ledger payout tied to a changed redemption step would show it working in use. Read the full story on CryptoSlateUnderstand the crypto stories t..."
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "Cryptographer Says Anthropic Result Does Not Affect Bitcoin",
+      "url": "https://bitcoinmagazine.com/news/cryptographer-says-anthropic-result",
+      "pubDate": "Mon, 30 Nov 2026 16:55:00 +0000",
+      "summary": "Bitcoin Magazine Cryptographer Says Anthropic Result Does Not Affect Bitcoin Cryptographer Nadim Kobeissi says Anthropic\u2019s forthcoming Claude-discovered cryptanalysis result is significant but does no..."
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "Bitcoin Price Trades Near $59,000 as November Closes With Worst Monthly Loss Since 2022",
+      "url": "https://bitcoinmagazine.com/markets/bitcoin-price-trades-november-closes",
+      "pubDate": "Mon, 30 Nov 2026 14:49:14 +0000",
+      "summary": "Bitcoin Magazine Bitcoin Price Trades Near $59,000 as November Closes With Worst Monthly Loss Since 2022 The bitcoin price traded near $59,000 on Monday, down about 1.5% on the day and roughly 23% for..."
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "Strive (ASST) Adds 48 Bitcoin for $3 Million as Holdings Reach 43,452 BTC",
+      "url": "https://bitcoinmagazine.com/news/strive-asst-adds-48-bitcoin-for-3-million",
+      "pubDate": "Mon, 30 Nov 2026 14:23:45 +0000",
+      "summary": "Bitcoin Magazine Strive (ASST) Adds 48 Bitcoin for $3 Million as Holdings Reach 43,452 BTC Strive bought 48 bitcoin for about $3 million last week, lifting its holdings to 43,452 BTC\u2014most of which sit..."
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "Strategy (MSTR) Adds 1,195 Bitcoin and Buys Back $227 Million of STRC on the Day It Leaves MSCI",
+      "url": "https://bitcoinmagazine.com/news/strategy-mstr-adds-1195-bitcoin",
+      "pubDate": "Mon, 30 Nov 2026 14:04:03 +0000",
+      "summary": "Bitcoin Magazine Strategy (MSTR) Adds 1,195 Bitcoin and Buys Back $227 Million of STRC on the Day It Leaves MSCI Strategy bought 1,195 bitcoin and spent $227 million buying back STRC on the day MSCI d..."
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "Daniel Lacalle: The Coming \u201cMonetary Tsunami\u201d \u2013 When to Buy Bitcoin & Gold",
+      "url": "https://bitcoinmagazine.com/videos/daniel-lacalle-the-coming-monetary-tsunami-when-to-buy-bitcoin-gold",
+      "pubDate": "Sun, 29 Nov 2026 15:00:29 +0000",
+      "summary": "\u25b6Bitcoin Magazine Daniel Lacalle: The Coming \u201cMonetary Tsunami\u201d \u2013 When to Buy Bitcoin & Gold \"If you're scared of the volatility, don't buy Bitcoin. This post Daniel Lacalle: The Coming \u201cMonetary Tsun..."
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "Inside Bhutan\u2019s Bitcoin Strategy w/ 3iQ\u2019s Tommaso Mancuso",
+      "url": "https://bitcoinmagazine.com/videos/inside-bhutans-bitcoin-strategy-w-3iqs-tommaso-mancuso",
+      "pubDate": "Sat, 28 Nov 2026 15:00:12 +0000",
+      "summary": "\u25b6Bitcoin Magazine Inside Bhutan\u2019s Bitcoin Strategy w/ 3iQ\u2019s Tommaso Mancuso Tommaso Mancuso \u2014 President & CIO of 3iQ \u2014 joins Spencer Nichols on the Bitcoin Magazine Podcast to explain how Bhutan built..."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Trump-backed World Liberty owed $100 million to a pool where it held 54% of deposits",
+      "url": "https://www.coindesk.com/markets/2026/11/30/trump-backed-world-liberty-owed-usd100-million-to-a-pool-where-it-held-54-of-deposits",
+      "pubDate": "Mon, 30 Nov 2026 16:50:00 +0000",
+      "summary": "CoinDesk's analysis of onchain records shows how World Liberty remained a major depositor and net borrower over several months, and how holding both positions allowed it to repay debt without moving c..."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Galaxy Digital leads $103 million deal to help unfreeze Sky's stUSDS lending pool",
+      "url": "https://www.coindesk.com/business/2026/11/30/galaxy-digital-leads-usd103-million-deal-to-help-unfreeze-sky-s-stusds-lending-pool",
+      "pubDate": "Mon, 30 Nov 2026 16:47:12 +0000",
+      "summary": "About $69 million will repay founder Rune Christensen\u2019s stUSDS debt, which helped freeze withdrawals, while $34 million clears a separate Sky Foundation loan."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "DATs are attracting activist investors. Here\u2019s what shareholders can expect",
+      "url": "https://www.coindesk.com/opinion/2026/11/30/dats-are-attracting-activist-investors-here-s-what-shareholders-can-expect",
+      "pubDate": "Mon, 30 Nov 2026 15:53:47 +0000",
+      "summary": "Shareholders may increasingly expect companies to take a more proactive approach to preempting or averting direct challenges from shareholders, write lawyers Karen Ubell and Leonard Wood."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Malaysia\u2019s first spot bitcoin ETF gives retail investors a Shariah-compliant way to buy in",
+      "url": "https://www.coindesk.com/business/2026/11/30/malaysia-s-first-spot-bitcoin-etf-gives-retail-investors-a-shariah-compliant-way-to-buy-in",
+      "pubDate": "Mon, 30 Nov 2026 15:25:16 +0000",
+      "summary": "The fund is Malaysia's first Shariah-endorsed bitcoin vehicle for retail customers. Existing funds were restricted to sophisticated investors."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Crypto powers daily payments across Latin America, frequently without users knowing",
+      "url": "https://www.coindesk.com/business/2026/11/30/crypto-powers-daily-payments-across-latin-america-frequently-without-users-knowing",
+      "pubDate": "Mon, 30 Nov 2026 15:08:11 +0000",
+      "summary": "From protecting savings against inflation to sending money home and paying abroad, stablecoins are becoming part of everyday finance across Latin America."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Binance's emergency fund is out of bitcoin, months after buying 15,000 BTC",
+      "url": "https://www.coindesk.com/markets/2026/11/30/binance-s-emergency-fund-is-out-of-bitcoin-nine-months-after-buying-15-000-btc",
+      "pubDate": "Mon, 30 Nov 2026 13:11:34 +0000",
+      "summary": "The exchange moved the last 7,500 BTC out of its user protection fund over the weekend, citing an unnamed regulatory requirement, and put back $500 million in USDC, well under the $800 million floor i..."
     }
   ]
 }
