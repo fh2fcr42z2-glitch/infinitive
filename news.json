@@ -1,1 +1,21 @@
-PLACEHOLDER
+{
+  "asof": "2026-11-30T19:04:16Z",
+  "stamp": "NEWS HUB. Headlines only. Not a ticket. DO NOT BUY from a headline.",
+  "feeds": [
+    {"name": "CoinTelegraph", "url": "https://cointelegraph.com/rss"},
+    {"name": "Decrypt", "url": "https://decrypt.co/feed"},
+    {"name": "The Block", "url": "https://www.theblock.co/rss.xml"},
+    {"name": "CryptoSlate", "url": "https://cryptoslate.com/feed/"},
+    {"name": "Bitcoin Magazine", "url": "https://bitcoinmagazine.com/.rss/full/"},
+    {"name": "CoinDesk", "url": "https://www.coindesk.com/arc/outboundfeeds/rss"},
+    {"name": "Rekt", "url": "https://rekt.news"}
+  ],
+  "items": [
+    {"source": "CoinTelegraph", "title": "Bitcoin misses tech rally as Anthropic reclaims $100", "url": "https://cointelegraph.com/markets/bitcoin-misses-tech-rally-anthropic-reclaims-100", "pubDate": "Mon, 30 Nov 2026 17:12:32 +0000", "summary": "Bitcoin fell despite tech rebound."},
+    {"source": "CoinTelegraph", "title": "Strategy buys 1,195 Bitcoin ahead of MSCI index removal", "url": "https://cointelegraph.com/news/strategy-buy-1195-bitcoin-msci-index-removal", "pubDate": "Mon, 30 Nov 2026 13:21:58 +0000", "summary": "Strategy holds 852,500 BTC."},
+    {"source": "The Block", "title": "Bitmine adds 7,640 ETH as Tom Lee warns AI threats could speed blockchain shift", "url": "https://www.theblock.co/news/business/2026-11-30-bitmine-adds-7640-eth-tom-lee-warns-ai-threats-speed-blockchain-shift-448095", "pubDate": "Mon, 30 Nov 2026 14:47:51 +0000", "summary": "Bitmine holds nearly 5% of ETH supply."},
+    {"source": "Decrypt", "title": "Tom Lee's Bitmine Adds $12.5M in Ethereum, Citing Fears Encryption May Be Cracked", "url": "https://decrypt.co/384260/tom-lee-bitmine-ethereum-fears-encryption-may-be-cracked", "pubDate": "Mon, 30 Nov 2026 17:46:02 +0000", "summary": "AI encryption fears cited; cryptographers say BTC/ETH safe."},
+    {"source": "CoinDesk", "title": "Trump-backed World Liberty cut $112 million in debt while other crypto lenders struggled to withdraw cash", "url": "https://www.coindesk.com/markets/2026/11/30/trump-backed-world-liberty-owed-usd100-million-to-a-pool-where-it-held-54-of-deposits", "pubDate": "Mon, 30 Nov 2026 16:50:00 +0000", "summary": "WLFI debt and liquidity issues on Dolomite."},
+    {"source": "CryptoSlate", "title": "Strategy buys over 1,000 BTC but then spends $155M more defending its stock as $1.1 billion selloff looms", "url": "https://cryptoslate.com/strategy-makes-largest-bitcoin-purchase-in-months-but-spent-even-more-defending-its-stock-as-1-1-billion-selloff-looms/", "pubDate": "Mon, 30 Nov 2026 15:30:49 +0000", "summary": "BTC buy amid MSCI removal."}
+  ]
+}
