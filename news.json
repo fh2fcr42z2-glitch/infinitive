@@ -1,5 +1,5 @@
 {
-  "asof": "2026-11-30T15:17:06Z",
+  "asof": "2026-11-30T16:14:07Z",
   "stamp": "NEWS HUB. Headlines only. Not a ticket. DO NOT BUY from a headline.",
   "feeds": [
     {
@@ -44,7 +44,7 @@
       "title": "Strategy buys 1,195 Bitcoin ahead of MSCI index removal",
       "url": "https://cointelegraph.com/news/strategy-buy-1195-bitcoin-msci-index-removal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "pubDate": "Mon, 30 Nov 2026 13:21:58 +0000",
-      "summary": "Michael Saylor's Strategy increased its Bitcoin holdings to 852,500 BTC ahead of its removal from MSCI equity indexes, spending $71.5 million on the purchase."
+      "summary": "Michael Saylor?s Strategy increased its Bitcoin holdings to 852,500 BTC ahead of its removal from MSCI equity indexes, spending $71.5 million on the purchase."
     },
     {
       "source": "CoinTelegraph",
@@ -55,7 +55,7 @@
     },
     {
       "source": "CoinTelegraph",
-      "title": "WLFI crash puts World Liberty's Dolomite borrowing under scrutiny",
+      "title": "WLFI crash puts World Liberty?s Dolomite borrowing under scrutiny",
       "url": "https://cointelegraph.com/news/wlfi-crash-world-liberty-lending-dolomite?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "pubDate": "Mon, 30 Nov 2026 12:02:54 +0000",
       "summary": "World Liberty owed $31.2 million to a Dolomite USD1 pool with almost no funds available for withdrawals on Sunday, according to Bitquery."
@@ -72,7 +72,14 @@
       "title": "Worst November since 2018: Three things to know in Bitcoin this week",
       "url": "https://cointelegraph.com/markets/worst-november-three-things-know-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "pubDate": "Mon, 30 Nov 2026 10:19:57 +0000",
-      "summary": "Bitcoin was down 23% in November ahead of Monday's close, with US jobs data and Jensen Huang's congressional appearances due this week."
+      "summary": "Bitcoin was down 23% in November ahead of Monday?s close, with US jobs data and Jensen Huang?s congressional appearances due this week."
+    },
+    {
+      "source": "Decrypt",
+      "title": "'We're Entering Endgame': GTA 6 PC Ports Are Nearly Playable",
+      "url": "https://decrypt.co/384250/were-entering-endgame-gta-6-pc-ports-are-nearly-playable",
+      "pubDate": "Mon, 30 Nov 2026 16:07:17 +0000",
+      "summary": "A new build called ReVIctory has vibe coders saying a playable GTA 6 on PC is close, despite Take-Two's takedown spree."
     },
     {
       "source": "Decrypt",
@@ -83,10 +90,10 @@
     },
     {
       "source": "Decrypt",
-      "title": "Morning Minute: AI Encryption Panic-Real or FUD?",
+      "title": "Morning Minute: AI Encryption Panic?Real or FUD?",
       "url": "https://decrypt.co/384245/morning-minute-ai-encryption-panic-real-or-fud",
       "pubDate": "Mon, 30 Nov 2026 13:05:45 +0000",
-      "summary": "Fear spread over the holiday weekend that \"crypto is cracked\" culminating in the stealth CIRG launch-but do the concerns have any merit?"
+      "summary": "Fear spread over the holiday weekend that ?crypto is cracked? culminating in the stealth CIRG launch?but do the concerns have any merit?"
     },
     {
       "source": "Decrypt",
@@ -110,11 +117,11 @@
       "summary": "World Liberty blamed Binance's automatic closure of WLFI futures positions for the crash, while Justin Sun accused insiders of cashing out."
     },
     {
-      "source": "Decrypt",
-      "title": "Bitcoin ETFs Shatter Monthly Outflow Record With $5.5 Billion Exit in November",
-      "url": "https://decrypt.co/384229/bitcoin-etfs-worst-month-ever-outflows-top-5-billion",
-      "pubDate": "Sun, 29 Nov 2026 17:01:02 +0000",
-      "summary": "U.S. spot Bitcoin ETFs have shed about $5.5 billion in November, surpassing June's record of $4.51 billion, after an eighth straight day of outflows on Friday."
+      "source": "The Block",
+      "title": "DeFi Development adds 4,308 SOL, extends Solana treasury buying streak to 12 weeks",
+      "url": "https://www.theblock.co/news/markets/2026-11-30-defi-development-sol-treasury-12-weeks-chad-448106",
+      "pubDate": "Mon, 30 Nov 2026 15:50:02 +0000",
+      "summary": "DeFi Development added about 4,308 SOL, lifting holdings to 2.63 million as CHAD preferred trades near par."
     },
     {
       "source": "The Block",
@@ -132,7 +139,7 @@
     },
     {
       "source": "The Block",
-      "title": "Michael Saylor's Strategy adds another $71.5 million worth of bitcoin as paper losses remain in the billions",
+      "title": "Michael Saylor?s Strategy adds another $71.5 million worth of bitcoin as paper losses remain in the billions",
       "url": "https://www.theblock.co/news/business/2026-11-30-michael-saylor-strategy-buys-more-bitcoin-holdings-remain-underwater-447662",
       "pubDate": "Mon, 30 Nov 2026 13:09:38 +0000",
       "summary": "Strategy's total holdings account for more than 4% of bitcoin's supply cap, with $13.5 billion in paper losses."
@@ -142,7 +149,7 @@
       "title": "DeFi Basics",
       "url": "https://www.theblock.co/learn/defi/defi-basics-444901",
       "pubDate": "Mon, 30 Nov 2026 12:48:17 +0000",
-      "summary": "DeFi 101 explains what DeFi is and how decentralized finance replaces intermediaries with smart contracts. It covers DEXs and AMMs, lending and collateral, oracles, flash loans and exploits, governance and yield, cross-chain liquidity, and the key..."
+      "summary": "DeFi 101 explains what DeFi is and how decentralized finance replaces intermediaries with smart contracts. It covers DEXs and AMMs, lending and collateral, oracles, flash loans and exploits, governanc"
     },
     {
       "source": "The Block",
@@ -152,95 +159,102 @@
       "summary": "This work aims to provide the Zero network with a second path to post-quantum proving under a different set of cryptographic assumptions."
     },
     {
-      "source": "The Block",
-      "title": "CZ-backed YZi Labs sent more capital to robotics startups than crypto firms over the last two years",
-      "url": "https://www.theblock.co/news/deals/2026-11-29-cz-backed-yzi-labs-sent-more-capital-to-robotics-startups-than-crypto-firms-over-the-last-two-years-447626",
-      "pubDate": "Sun, 29 Nov 2026 21:21:22 +0000",
-      "summary": "Robotics startups drew $242 million from YZi Labs, more than the $224 million the firm put into 87 crypto and blockchain companies."
+      "source": "CryptoSlate",
+      "title": "Donald Trump-backed USD1?s recovery masks a $105 million liquidity crisis on Dolomite",
+      "url": "https://cryptoslate.com/donald-trump-backed-usd1s-recovery-masks-a-105-million-liquidity-crisis-on-dolomite/",
+      "pubDate": "Mon, 30 Nov 2026 16:10:26 +0000",
+      "summary": "Using Nov. 29 balances, full repayment in fresh USD1 by the two biggest debtors would leave the two largest lender wallets about 16 million USD1 short in aggregate. Read the full story on CryptoSlateU"
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "Strategy buys over 1,000 BTC but then spends $155M more defending its stock as $1.1 billion selloff looms",
+      "url": "https://cryptoslate.com/strategy-makes-largest-bitcoin-purchase-in-months-but-spent-even-more-defending-its-stock-as-1-1-billion-selloff-looms/",
+      "pubDate": "Mon, 30 Nov 2026 15:30:49 +0000",
+      "summary": "Strategy disclosed its largest Bitcoin purchase of the fourth quarter on Monday as its shares faced removal from major global stock indexes. On Nov. 30, the company reported that it acquired 1,195 BTC"
     },
     {
       "source": "CryptoSlate",
       "title": "Bitcoin proposal editor plans to step down as two July drafts remain open",
       "url": "https://cryptoslate.com/bitcoin-proposal-editor-plans-to-step-down-as-two-july-drafts-remain-open/",
       "pubDate": "Mon, 30 Nov 2026 15:00:39 +0000",
-      "summary": "Two July submissions show where more editors could speed up review and where authors still have work to do. "
+      "summary": "Two July submissions show where more editors could speed up review and where authors still have work to do. Read the full story on CryptoSlateUnderstand the crypto stories that matter and what to watc"
     },
     {
       "source": "CryptoSlate",
       "title": "Spain could freeze crypto accounts for up to five business days",
       "url": "https://cryptoslate.com/spain-could-freeze-crypto-accounts-for-up-to-five-business-days/",
       "pubDate": "Mon, 30 Nov 2026 14:00:53 +0000",
-      "summary": "If the decree takes effect, Spain's financial intelligence unit could restrict covered accounts when it finds indications of money laundering or terrorist financing. "
+      "summary": "If the decree takes effect, Spain?s financial intelligence unit could restrict covered accounts when it finds indications of money laundering or terrorist financing. Read the full story on CryptoSlate"
     },
     {
       "source": "CryptoSlate",
-      "title": "Will Flare's FXRP update change how holders get their XRP back?",
+      "title": "Will Flare?s FXRP update change how holders get their XRP back?",
       "url": "https://cryptoslate.com/will-flares-fxrp-update-change-how-holders-get-their-xrp-back/",
       "pubDate": "Mon, 30 Nov 2026 13:00:29 +0000",
-      "summary": "Flare plans a separate FXRP release, and a validated XRP Ledger payout tied to a changed redemption step would show it working in use. "
+      "summary": "Flare plans a separate FXRP release, and a validated XRP Ledger payout tied to a changed redemption step would show it working in use. Read the full story on CryptoSlateUnderstand the crypto stories t"
     },
     {
       "source": "CryptoSlate",
       "title": "What diesel prices can tell Bitcoin traders before the Fed meets",
       "url": "https://cryptoslate.com/what-diesel-prices-can-tell-bitcoin-traders-before-the-fed-meets/",
       "pubDate": "Mon, 30 Nov 2026 12:00:12 +0000",
-      "summary": "The next U.S. diesel reading and jobs report are due before the Fed meets December 8-9, giving investors two signals to track. "
-    },
-    {
-      "source": "CryptoSlate",
-      "title": "Bitcoin's worst month this year exposes a troubling pattern around Wall Street's opening bell",
-      "url": "https://cryptoslate.com/bitcoins-worst-month-this-year-exposes-a-troubling-pattern-around-wall-streets-opening-bell/",
-      "pubDate": "Mon, 30 Nov 2026 11:00:52 +0000",
-      "summary": "On Binance and Coinbase, the weekday 9 a.m. to noon New York window accounted for about 71% of the net log decline through Nov. 29 UTC. "
-    },
-    {
-      "source": "CryptoSlate",
-      "title": "Bitcoin ETFs face major trading overhaul after record $5.8 billion investor exodus",
-      "url": "https://cryptoslate.com/bitcoin-etfs-face-major-trading-overhaul-after-record-5-8-billion-investor-exodus/",
-      "pubDate": "Mon, 30 Nov 2026 09:50:39 +0000",
-      "summary": "The new 9 p.m. ET session adds a trading window for investors whose brokers route eligible shares such as BITB to Arca. "
+      "summary": "The next U.S. diesel reading and jobs report are due before the Fed meets December 8?9, giving investors two signals to track. Read the full story on CryptoSlateUnderstand the crypto stories that matt"
     },
     {
       "source": "Bitcoin Magazine",
       "title": "Bitcoin Price Trades Near $59,000 as November Closes With Worst Monthly Loss Since 2022",
       "url": "https://bitcoinmagazine.com/markets/bitcoin-price-trades-november-closes",
       "pubDate": "Mon, 30 Nov 2026 14:49:14 +0000",
-      "summary": "Bitcoin Magazine Bitcoin Price Trades Near $59,000 as November Closes With Worst Monthly Loss Since 2022 The bitcoin price traded near $59,000 on Monday, down about 1.5% on the day and roughly 23% for November, putting the month on course to be the..."
+      "summary": "Bitcoin Magazine Bitcoin Price Trades Near $59,000 as November Closes With Worst Monthly Loss Since 2022 The bitcoin price traded near $59,000 on Monday, down about 1.5% on the day and roughly 23% for"
     },
     {
       "source": "Bitcoin Magazine",
       "title": "Strive (ASST) Adds 48 Bitcoin for $3 Million as Holdings Reach 43,452 BTC",
       "url": "https://bitcoinmagazine.com/news/strive-asst-adds-48-bitcoin-for-3-million",
       "pubDate": "Mon, 30 Nov 2026 14:23:45 +0000",
-      "summary": "Bitcoin Magazine Strive (ASST) Adds 48 Bitcoin for $3 Million as Holdings Reach 43,452 BTC Strive bought 48 bitcoin for about $3 million last week, lifting its holdings to 43,452 BTC-most of which sits underwater after bitcoin's worst month since..."
+      "summary": "Bitcoin Magazine Strive (ASST) Adds 48 Bitcoin for $3 Million as Holdings Reach 43,452 BTC Strive bought 48 bitcoin for about $3 million last week, lifting its holdings to 43,452 BTC?most of which sit"
     },
     {
       "source": "Bitcoin Magazine",
       "title": "Strategy (MSTR) Adds 1,195 Bitcoin and Buys Back $227 Million of STRC on the Day It Leaves MSCI",
       "url": "https://bitcoinmagazine.com/news/strategy-mstr-adds-1195-bitcoin",
       "pubDate": "Mon, 30 Nov 2026 14:04:03 +0000",
-      "summary": "Bitcoin Magazine Strategy (MSTR) Adds 1,195 Bitcoin and Buys Back $227 Million of STRC on the Day It Leaves MSCI Strategy bought 1,195 bitcoin and spent $227 million buying back STRC on the day MSCI drops it from its indexes. "
+      "summary": "Bitcoin Magazine Strategy (MSTR) Adds 1,195 Bitcoin and Buys Back $227 Million of STRC on the Day It Leaves MSCI Strategy bought 1,195 bitcoin and spent $227 million buying back STRC on the day MSCI d"
     },
     {
       "source": "Bitcoin Magazine",
-      "title": "Daniel Lacalle: The Coming \"Monetary Tsunami\" - When to Buy Bitcoin & Gold",
+      "title": "Daniel Lacalle: The Coming ?Monetary Tsunami? ? When to Buy Bitcoin & Gold",
       "url": "https://bitcoinmagazine.com/videos/daniel-lacalle-the-coming-monetary-tsunami-when-to-buy-bitcoin-gold",
       "pubDate": "Sun, 29 Nov 2026 15:00:29 +0000",
-      "summary": "?Bitcoin Magazine Daniel Lacalle: The Coming \"Monetary Tsunami\" - When to Buy Bitcoin & Gold \"If you're scared of the volatility, don't buy Bitcoin. "
+      "summary": "?Bitcoin Magazine Daniel Lacalle: The Coming ?Monetary Tsunami? ? When to Buy Bitcoin & Gold \"If you're scared of the volatility, don't buy Bitcoin. This post Daniel Lacalle: The Coming ?Monetary Tsun"
     },
     {
       "source": "Bitcoin Magazine",
-      "title": "Inside Bhutan's Bitcoin Strategy w/ 3iQ's Tommaso Mancuso",
+      "title": "Inside Bhutan?s Bitcoin Strategy w/ 3iQ?s Tommaso Mancuso",
       "url": "https://bitcoinmagazine.com/videos/inside-bhutans-bitcoin-strategy-w-3iqs-tommaso-mancuso",
       "pubDate": "Sat, 28 Nov 2026 15:00:12 +0000",
-      "summary": "?Bitcoin Magazine Inside Bhutan's Bitcoin Strategy w/ 3iQ's Tommaso Mancuso Tommaso Mancuso - President & CIO of 3iQ - joins Spencer Nichols on the Bitcoin Magazine Podcast to explain how Bhutan built one of the world's most unusual Bitcoin stories. "
+      "summary": "?Bitcoin Magazine Inside Bhutan?s Bitcoin Strategy w/ 3iQ?s Tommaso Mancuso Tommaso Mancuso ? President & CIO of 3iQ ? joins Spencer Nichols on the Bitcoin Magazine Podcast to explain how Bhutan built"
     },
     {
       "source": "Bitcoin Magazine",
       "title": "Binance Fully Lifts Withdrawal Suspension a Month After $6.3 Billion Hack",
       "url": "https://bitcoinmagazine.com/news/binance-lifts-withdrawal-suspension-hack",
       "pubDate": "Fri, 27 Nov 2026 18:00:00 +0000",
-      "summary": "Bitcoin Magazine Binance Fully Lifts Withdrawal Suspension a Month After $6.3 Billion Hack Binance said its withdrawal recovery work is complete and the suspension tied to the Oct. 29 hack has been fully lifted, as researchers track North Korean..."
+      "summary": "Bitcoin Magazine Binance Fully Lifts Withdrawal Suspension a Month After $6.3 Billion Hack Binance said its withdrawal recovery work is complete and the suspension tied to the Oct. 29 hack has been fu"
+    },
+    {
+      "source": "CoinDesk",
+      "title": "DATs are attracting activist investors. Here?s what shareholders can expect",
+      "url": "https://www.coindesk.com/opinion/2026/11/30/dats-are-attracting-activist-investors-here-s-what-shareholders-can-expect",
+      "pubDate": "Mon, 30 Nov 2026 15:53:47 +0000",
+      "summary": "Shareholders may increasingly expect companies to take a more proactive approach to preempting or averting direct challenges from shareholders, write lawyers Karen Ubell and Leonard Wood."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Malaysia?s first spot bitcoin ETF gives retail investors a Shariah-compliant way to buy in",
+      "url": "https://www.coindesk.com/business/2026/11/30/malaysia-s-first-spot-bitcoin-etf-gives-retail-investors-a-shariah-compliant-way-to-buy-in",
+      "pubDate": "Mon, 30 Nov 2026 15:25:16 +0000",
+      "summary": "The fund is Malaysia's first Shariah-endorsed bitcoin vehicle for retail customers. Existing funds were restricted to sophisticated investors."
     },
     {
       "source": "CoinDesk",
@@ -254,35 +268,21 @@
       "title": "Binance's emergency fund is out of bitcoin, months after buying 15,000 BTC",
       "url": "https://www.coindesk.com/markets/2026/11/30/binance-s-emergency-fund-is-out-of-bitcoin-nine-months-after-buying-15-000-btc",
       "pubDate": "Mon, 30 Nov 2026 13:11:34 +0000",
-      "summary": "The exchange moved the last 7,500 BTC out of its user protection fund over the weekend, citing an unnamed regulatory requirement, and put back $500 million in USDC, well under the $800 million floor its own rules set."
+      "summary": "The exchange moved the last 7,500 BTC out of its user protection fund over the weekend, citing an unnamed regulatory requirement, and put back $500 million in USDC, well under the $800 million floor i"
     },
     {
       "source": "CoinDesk",
-      "title": "Strategy's MSCI index exit may weigh on bitcoin's price",
+      "title": "Strategy?s MSCI index exit may weigh on bitcoin?s price",
       "url": "https://www.coindesk.com/daybook-us/2026/11/30/strategy-s-msci-index-exit-may-weigh-on-bitcoin-s-price",
       "pubDate": "Mon, 30 Nov 2026 12:37:47 +0000",
       "summary": "Your day-ahead look for Nov. 30, 2026"
     },
     {
       "source": "CoinDesk",
-      "title": "Live updates: Bitcoin holding near $59,000, eyeing almost a 25% loss for November",
+      "title": "Live updates: Bitcoin slips below $59,000, eyeing almost a 25% loss for November",
       "url": "https://www.coindesk.com/tech/2026/11/30/live-news-tech-futures-rise-premarket-as-bitcoin-holds-near-usd59-000",
       "pubDate": "Mon, 30 Nov 2026 12:10:44 +0000",
-      "summary": "CoreWeave, Cipher Digital and IREN each rose about 2% ahead of the U.S. open, while Nvidia fell 2%."
-    },
-    {
-      "source": "CoinDesk",
-      "title": "Bitcoin on course to close worst month since June 2022",
-      "url": "https://www.coindesk.com/markets/2026/11/30/bitcoin-set-for-november-drop-as-stocks-rebound-options-traders-turn-to-puts",
-      "pubDate": "Mon, 30 Nov 2026 11:30:00 +0000",
-      "summary": "Stocks continue to rebound from their plunge earlier in November, but crypto remains near its lows."
-    },
-    {
-      "source": "CoinDesk",
-      "title": "U.S. jobs, Strategy exits MSCI, Nasdaq extends hours: Crypto Week Ahead",
-      "url": "https://www.coindesk.com/markets/2026/11/30/u-s-jobs-strategy-exits-msci-nasdaq-extends-hours-crypto-week-ahead",
-      "pubDate": "Mon, 30 Nov 2026 09:59:46 +0000",
-      "summary": "Your look at what's coming in the week starting Nov. 30."
+      "summary": "Stocks are in recovery mode, but interest rates are back on the rise, and the dollar continues its surge, pressuring crypto."
     }
   ]
 }
