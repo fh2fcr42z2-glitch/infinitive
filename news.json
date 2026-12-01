@@ -1,5 +1,5 @@
 {
-  "asof": "2026-12-01T16:05:05Z",
+  "asof": "2026-12-01T16:09:23Z",
   "stamp": "NEWS HUB. Headlines only. Not a ticket. DO NOT BUY from a headline.",
   "feeds": [
     {"name": "CoinTelegraph", "url": "https://cointelegraph.com/rss"},
@@ -10,5 +10,9 @@
     {"name": "CoinDesk", "url": "https://www.coindesk.com/arc/outboundfeeds/rss"},
     {"name": "Rekt", "url": "https://rekt.news"}
   ],
-  "items": []
+  "items": [
+    {"source": "CoinTelegraph", "title": "What if AI breaks Bitcoin's SHA-256? Satoshi had a plan", "url": "https://cointelegraph.com/magazine/what-if-ai-breaks-bitcoins-sha-256-satoshi-had-a-plan", "pubDate": "Tue, 01 Dec 2026 13:30:00 +0000", "summary": "In 2010, Bitcoin's creator outlined two ways to recover from a broken hash function."},
+    {"source": "Decrypt", "title": "Bitcoin 'Looks Like a Market Near a Bottom' as It Reclaims $61K", "url": "https://decrypt.co/384297/bitcoin-looks-like-a-market-near-a-bottom-as-it-reclaims-61k", "pubDate": "Tue, 01 Dec 2026 11:50:50 +0000", "summary": "More than half of Bitcoin's supply is held at a loss."},
+    {"source": "The Block", "title": "Bitcoin flirts with $60,000 after worst month since June 2022", "url": "https://www.theblock.co/news/markets/2026-12-01-bitcoin-flirts-with-60000-after-worst-month-since-june-2022-448213", "pubDate": "Tue, 01 Dec 2026 12:33:31 +0000", "summary": "Bitcoin held near $61,000 on Tuesday."}
+  ]
 }
