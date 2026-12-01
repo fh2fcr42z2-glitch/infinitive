@@ -38,6 +38,251 @@
       "url": "https://cointelegraph.com/news/cosmos-hub-validators-halt-blockchain-to-patch-security-flaw?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "pubDate": "Mon, 30 Nov 2026 23:54:05 +0000",
       "summary": "The precautionary halt comes less than three months after it suspended block production in response to a exploit on the Neutron blockchain."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Here's what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Mon, 30 Nov 2026 22:54:35 +0000",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "USD1 recovered its peg, but can Gate's customers get their tokens back on time?",
+      "url": "https://cointelegraph.com/news/usd1-recovered-peg-can-gates-customers-get-tokens-back-time?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Mon, 30 Nov 2026 22:42:35 +0000",
+      "summary": "Gate said customers could get their USD1 back the day after requesting it, but the lending pool behind its yield product has almost no tokens left to withdraw."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Mercado Bitcoin restores more trading services after $49M hack",
+      "url": "https://cointelegraph.com/news/mercado-bitcoin-restores-trading-services-49m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Mon, 30 Nov 2026 22:37:43 +0000",
+      "summary": "The Brazilian exchange reported customer outflows below 2% as fiat withdrawals resumed, while crypto withdrawals to external wallets remain suspended."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Galaxy-led investors buy $103M in SKY tokens to ease liquidity crunch",
+      "url": "https://cointelegraph.com/news/galaxy-leads-103m-sky-token-deal-to-repay-sky-co-founders-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Mon, 30 Nov 2026 22:16:24 +0000",
+      "summary": "The sale of 3.2 billion SKY tokens helped repay nearly 93% of the debt owed by Sky co-founder Rune Christensen's company to the stUSDS lending pool."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Anthropic plans announcement on post-quantum encryption security: Reuters",
+      "url": "https://cointelegraph.com/news/anthropic-plans-announcement-post-quantum-encryption-security-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Mon, 30 Nov 2026 21:08:37 +0000",
+      "summary": "Anthropic is reportedly preparing to disclose findings on post-quantum cryptography as the company delays training its next AI model."
+    },
+    {
+      "source": "Decrypt",
+      "title": "Bitcoin Researchers Propose Quantum-Resistant Signatures That Preserve Wallet Features",
+      "url": "https://decrypt.co/384286/bitcoin-researchers-propose-quantum-resistant-signatures",
+      "pubDate": "Mon, 30 Nov 2026 23:26:02 +0000",
+      "summary": "A new signature scheme would allow Bitcoin users to monitor funds without exposing spending keys and receive payments more privately, at the cost of significantly larger transactions on the blockchain."
+    },
+    {
+      "source": "Decrypt",
+      "title": "This AI Chatbot Can Process Encrypted Prompts-But Don't Share Your Secrets With It Just Yet",
+      "url": "https://decrypt.co/384276/ai-chatbot-process-encrypted-prompts-dont-share-your-secrets",
+      "pubDate": "Mon, 30 Nov 2026 22:46:03 +0000",
+      "summary": "Belfort Labs' new chatbot uses fully homomorphic encryption to process data without decrypting it, although its public research preview still lacks the privacy guarantees needed to handle sensitive personal information."
+    },
+    {
+      "source": "Decrypt",
+      "title": "Jensen Huang Survived His Affair Scandal. Nvidia's Board May Not Be So Lucky",
+      "url": "https://decrypt.co/384277/jensen-huang-affair-scandal-nvidia-board-could-lose-seats",
+      "pubDate": "Mon, 30 Nov 2026 22:19:34 +0000",
+      "summary": "The chipmaker is reportedly weighing changes to its board just one week after reinstating its CEO amid a scandal involving extramarital affairs and U.S. national security concerns over chip exports."
+    },
+    {
+      "source": "Decrypt",
+      "title": "Anthropic Delays Its Next AI Model's Training, Puts Speed Limit on Self-Improving AI",
+      "url": "https://decrypt.co/384274/anthropic-delays-next-ai-models-training-puts-speed-limit-self-improving-ai",
+      "pubDate": "Mon, 30 Nov 2026 21:26:02 +0000",
+      "summary": "The Claude developer is postponing its next major training run until January and introducing a two-week waiting period before new frontier models can help build even more capable AI systems."
+    },
+    {
+      "source": "Decrypt",
+      "title": "Bitcoin Heads for Worst Month Since June 2022 as Price Crashes 25% in November",
+      "url": "https://decrypt.co/384267/bitcoin-worst-month-since-june-2022-price-crashes",
+      "pubDate": "Mon, 30 Nov 2026 20:26:02 +0000",
+      "summary": "Bitcoin has shed a quarter of its value in November as record withdrawals from spot ETFs and mounting pressure in derivatives markets threaten to extend the cryptocurrency's slide into December."
+    },
+    {
+      "source": "Decrypt",
+      "title": "This AI System Automatically Finds Ways to Beat Nation-State Internet Censorship",
+      "url": "https://decrypt.co/384265/ai-system-circumvolve-beat-nation-state-internet-censorship",
+      "pubDate": "Mon, 30 Nov 2026 19:36:02 +0000",
+      "summary": "Called CircumVolve, the system uses AI agents to probe national internet filters and \"evolve\" workarounds in minutes-tested against real censors in China, Iran, Pakistan and Kazakhstan."
+    },
+    {
+      "source": "The Block",
+      "title": "CFTC nominees clear Senate Committee as prediction markets, staffing take center stage",
+      "url": "https://www.theblock.co/news/regulation/2026-11-30-cftc-nominees-clear-senate-committee-prediction-markets-staffing-take-center-stage-448148",
+      "pubDate": "Mon, 30 Nov 2026 23:50:40 +0000",
+      "summary": "The Senate Agriculture Committee took one step closer to confirming President Donald Trump's picks to lead the CFTC."
+    },
+    {
+      "source": "The Block",
+      "title": "Trump Media clears $883.5 million debt with bitcoin-backed loan as WLFI and TRUMP tokens slide",
+      "url": "https://www.theblock.co/news/business/2026-11-30-trump-media-clears-883-5-million-debt-with-bitcoin-backed-loan-as-wlfi-and-trump-tokens-slide-448153",
+      "pubDate": "Mon, 30 Nov 2026 22:02:28 +0000",
+      "summary": "Trump Media repurchased $883.5M in convertible notes with cash and about $450M in bitcoin-backed financing, leaving none outstanding."
+    },
+    {
+      "source": "The Block",
+      "title": "Crypto mining and AI-related stocks surge as bitcoin trades below $60,000",
+      "url": "https://www.theblock.co/news/markets/2026-11-30-mining-ai-stocks-surge-bitcoin-trades-below-60000-448135",
+      "pubDate": "Mon, 30 Nov 2026 19:30:11 +0000",
+      "summary": "Bitdeer and Bit Digital jump 14% as miners pivot to AI and HPC, while Bitcoin miner reserves hit their lowest level since 2010."
+    },
+    {
+      "source": "The Block",
+      "title": "TD Cowen expects Democrats to investigate World Liberty Financial after token plunge",
+      "url": "https://www.theblock.co/news/business/2026-11-30-td-cowen-democrats-investigate-world-liberty-financial-wlfi-clarity-act-448119",
+      "pubDate": "Mon, 30 Nov 2026 18:03:17 +0000",
+      "summary": "\"Democrats will investigate not just retail losses but also the inner financial workings of World Liberty,\" said Jaret Seiberg of TD Cowen."
+    },
+    {
+      "source": "The Block",
+      "title": "Galaxy-led investors agree to buy $103 million in SKY to replenish stUSDS pool",
+      "url": "https://www.theblock.co/news/defi/2026-11-30-galaxy-led-investors-agree-buy-103-million-sky-replenish-stusds-pool-448105",
+      "pubDate": "Mon, 30 Nov 2026 16:30:24 +0000",
+      "summary": "Settlement is expected this week, and the acquired tokens start unlocking in September 2027."
+    },
+    {
+      "source": "The Block",
+      "title": "DeFi Development adds 4,308 SOL, extends Solana treasury buying streak to 12 weeks",
+      "url": "https://www.theblock.co/news/markets/2026-11-30-defi-development-sol-treasury-12-weeks-chad-448106",
+      "pubDate": "Mon, 30 Nov 2026 15:50:02 +0000",
+      "summary": "DeFi Development added about 4,308 SOL, lifting holdings to 2.63 million as CHAD preferred trades near par."
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "ChatGPT took 22 minutes to find a likely artist behind a 218-year-old sketchbook",
+      "url": "https://cryptoslate.com/chatgpt-took-22-minutes-to-find-a-likely-artist-behind-a-218-year-old-sketchbook/",
+      "pubDate": "Mon, 30 Nov 2026 23:40:40 +0000",
+      "summary": "Historian Mark Humphries checked the AI's proposed artist against handwriting, travel dates and an entry about drawing a Great Lakes fort. Read the full story on CryptoSlateUnderstand the crypto stories that matter and w"
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "XRP Cafe's 19,400 XRP hack left NFT creators chasing proof of payment",
+      "url": "https://cryptoslate.com/xrp-cafes-19400-xrp-hack-left-nft-creators-chasing-proof-of-payment/",
+      "pubDate": "Mon, 30 Nov 2026 22:10:01 +0000",
+      "summary": "Later transfers matched 11 groups of failed attempts by destination and amount, leaving the original mint orders unconfirmed. Read the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch "
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "AI adoption in US health care is lagging where it could ease the administrative burden",
+      "url": "https://cryptoslate.com/ai-adoption-in-us-health-care-is-lagging-where-it-could-ease-the-administrative-burden/",
+      "pubDate": "Mon, 30 Nov 2026 20:50:16 +0000",
+      "summary": "In a March Census survey, 32% of workers in health care occupations reported using AI at work in the previous week, compared with 41% of other workers. Read the full story on CryptoSlateUnderstand the crypto stories that"
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "Bitcoin whales defy market crash with 121,000 BTC accumulation but face a critical test",
+      "url": "https://cryptoslate.com/bitcoin-whales-defy-market-crash-with-121000-btc-accumulation-but-face-a-critical-test/",
+      "pubDate": "Mon, 30 Nov 2026 19:30:04 +0000",
+      "summary": "CryptoQuant found that the 1,000-to-10,000-BTC address group's unrealized margin fell to 5.7% by Nov. 21, ahead of Friday's U.S. jobs report. Read the full story on CryptoSlateUnderstand the crypto stories that matter an"
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "Russia's 22% USDT tax threatens to undermine its new regulated crypto market",
+      "url": "https://cryptoslate.com/russias-22-usdt-tax-threatens-to-undermine-its-new-regulated-crypto-market/",
+      "pubDate": "Mon, 30 Nov 2026 18:30:04 +0000",
+      "summary": "Buying clearing members pay the tax to the clearinghouse in rubles at settlement, and brokers' terms will determine what reaches customers. Read the full story on CryptoSlateUnderstand the crypto stories that matter and "
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "Tether spends $10 million buying shares of a Bitcoin miner that holds no BTC",
+      "url": "https://cryptoslate.com/tether-spends-10-million-buying-shares-of-a-bitcoin-miner-that-holds-no-btc/",
+      "pubDate": "Mon, 30 Nov 2026 17:30:19 +0000",
+      "summary": "The roughly $10 million buy added 3.7 million shares, and the voting estimate uses Bitdeer's September 30 share counts. Read the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. "
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "$472 Billion AUM Standard Chartered's Kendrick: The Case for a Bitcoin Bottom",
+      "url": "https://bitcoinmagazine.com/videos/472-billion-aum-standard-chartereds-kendrick-the-case-for-a-bitcoin-bottom",
+      "pubDate": "Mon, 30 Nov 2026 21:30:24 +0000",
+      "summary": "&#9654;Bitcoin Magazine $472 Billion AUM Standard Chartered's Kendrick: The Case for a Bitcoin Bottom Is Bitcoin finally near a floor? This post $472 Billion AUM Standard Chartered's Kendrick: The Case for a Bitcoin Bott"
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "Robinhood's Johann Kerbrat: Private Equity - Tokenization's Next Frontier",
+      "url": "https://bitcoinmagazine.com/videos/robinhoods-johann-kerbrat-private-equity-tokenizations-next-frontier",
+      "pubDate": "Mon, 30 Nov 2026 20:30:36 +0000",
+      "summary": "&#9654;Bitcoin Magazine Robinhood's Johann Kerbrat: Private Equity - Tokenization's Next Frontier Tokenized stocks are here, and Robinhood says the U. This post Robinhood's Johann Kerbrat: Private Equity - Tokenization's"
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "Bitcoin: Santa Claus Rally, or Coal for Christmas?",
+      "url": "https://bitcoinmagazine.com/videos/bitcoin-santa-claus-rally-or-coal-for-christmas",
+      "pubDate": "Mon, 30 Nov 2026 19:15:26 +0000",
+      "summary": "&#9654;Bitcoin Magazine Bitcoin: Santa Claus Rally, or Coal for Christmas? Will Santa bring a Bitcoin rally this year? This post Bitcoin: Santa Claus Rally, or Coal for Christmas? first appeared on Bitcoin Magazine and i"
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "Matt Dines: Bitcoin and the \"Dollar Squeeze\" - Bitcoin's 2027 Outlook",
+      "url": "https://bitcoinmagazine.com/videos/matt-dines-bitcoin-and-the-dollar-squeeze-bitcoins-2027-outlook",
+      "pubDate": "Mon, 30 Nov 2026 18:33:13 +0000",
+      "summary": "&#9654;Bitcoin Magazine Matt Dines: Bitcoin and the \"Dollar Squeeze\" &#8211; Bitcoin's 2027 Outlook Markets are pricing another Fed hike on December 9, and Matt Dines says the reason isn't inflation. This post Matt Dines"
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "Malaysia's First Spot Bitcoin ETF Lists Wednesday With Shariah Certification and a BitGo Vault",
+      "url": "https://bitcoinmagazine.com/news/malaysias-first-spot-bitcoin-etf-wednesday",
+      "pubDate": "Mon, 30 Nov 2026 17:45:00 +0000",
+      "summary": "Bitcoin Magazine Malaysia&#8217;s First Spot Bitcoin ETF Lists Wednesday With Shariah Certification and a BitGo Vault Halogen Capital lists Malaysia's first spot bitcoin ETF on Bursa Malaysia Wednesday, a Shariah-certifi"
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "Cryptographer Says Anthropic Result Does Not Affect Bitcoin",
+      "url": "https://bitcoinmagazine.com/news/cryptographer-says-anthropic-result",
+      "pubDate": "Mon, 30 Nov 2026 16:55:00 +0000",
+      "summary": "Bitcoin Magazine Cryptographer Says Anthropic Result Does Not Affect Bitcoin Cryptographer Nadim Kobeissi says Anthropic's forthcoming Claude-discovered cryptanalysis result is significant but does not affect bitcoin or "
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Anthropic's AI finds new way to attack encryption but poses no 'real-world' consequences",
+      "url": "https://www.coindesk.com/tech/2026/11/30/anthropic-s-ai-finds-new-way-to-attack-encryption-but-poses-no-real-world-consequences",
+      "pubDate": "Mon, 30 Nov 2026 23:29:27 +0000",
+      "summary": ""
+    },
+    {
+      "source": "CoinDesk",
+      "title": "U.S. Senate committee advances CFTC nominees to final vote",
+      "url": "https://www.coindesk.com/policy/2026/11/30/u-s-senate-committee-advances-cftc-nominees-to-final-vote",
+      "pubDate": "Mon, 30 Nov 2026 23:14:31 +0000",
+      "summary": ""
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe",
+      "url": "https://www.coindesk.com/tech/2026/11/30/anthropic-s-claude-discovers-major-cryptography-breakthrough-but-researchers-say-bitcoin-and-ethereum-are-safe",
+      "pubDate": "Mon, 30 Nov 2026 20:38:01 +0000",
+      "summary": ""
+    },
+    {
+      "source": "CoinDesk",
+      "title": "AI shopping agents reached half of Black Friday merchants but handled under 1% of orders",
+      "url": "https://www.coindesk.com/business/2026/11/30/ai-shopping-agents-reached-half-of-black-friday-merchants-but-handled-under-1-of-orders",
+      "pubDate": "Mon, 30 Nov 2026 19:09:31 +0000",
+      "summary": ""
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Quantum-resistant signatures for bitcoin wallets proposed by Localhost",
+      "url": "https://www.coindesk.com/markets/2026/11/30/do-not-publish-quantum-resistant-signatures-for-bitcoin-wallets-proposed-by-localhost",
+      "pubDate": "Mon, 30 Nov 2026 17:02:15 +0000",
+      "summary": ""
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Trump-backed World Liberty cut $112 million in debt while other crypto lenders struggled to withdraw cash",
+      "url": "https://www.coindesk.com/markets/2026/11/30/trump-backed-world-liberty-owed-usd100-million-to-a-pool-where-it-held-54-of-deposits",
+      "pubDate": "Mon, 30 Nov 2026 16:50:00 +0000",
+      "summary": ""
     }
   ]
 }
