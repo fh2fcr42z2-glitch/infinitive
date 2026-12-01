@@ -1,1 +1,288 @@
-PLACEHOLDER
+{
+  "asof": "2026-12-01T22:03:24Z",
+  "stamp": "NEWS HUB. Headlines only. Not a ticket. DO NOT BUY from a headline.",
+  "feeds": [
+    {
+      "name": "CoinTelegraph",
+      "url": "https://cointelegraph.com/rss"
+    },
+    {
+      "name": "Decrypt",
+      "url": "https://decrypt.co/feed"
+    },
+    {
+      "name": "The Block",
+      "url": "https://www.theblock.co/rss.xml"
+    },
+    {
+      "name": "CryptoSlate",
+      "url": "https://cryptoslate.com/feed/"
+    },
+    {
+      "name": "Bitcoin Magazine",
+      "url": "https://bitcoinmagazine.com/.rss/full/"
+    },
+    {
+      "name": "CoinDesk",
+      "url": "https://www.coindesk.com/arc/outboundfeeds/rss"
+    },
+    {
+      "name": "Rekt",
+      "url": "https://rekt.news"
+    }
+  ],
+  "items": [
+    {
+      "source": "CoinTelegraph",
+      "title": "New CFTC picks, old hurdles: Can bipartisan leadership deliver for crypto?",
+      "url": "https://cointelegraph.com/news/cftcs-new-commissioner-picks-mean-crypto-regulation",
+      "pubDate": "Tue, 01 Dec 2026 20:23:20 +0000",
+      "summary": "Two nominees who worked on US crypto legislation could restore bipartisan leadership at the CFTC, but the agency still faces regulatory and staffing challenges."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Cypherpunk brings Zcash mining home with $8M data center deal",
+      "url": "https://cointelegraph.com/news/cypherpunk-zcash-mining-tennessee-8m-data-center-deal",
+      "pubDate": "Tue, 01 Dec 2026 19:26:48 +0000",
+      "summary": "The Tennessee facility becomes Cypherpunk's first wholly owned mining site as the company targets 25% of Zcash's network hashrate."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Nvidia CEO faces closed-door congressional panel over China security concerns",
+      "url": "https://cointelegraph.com/news/nvidia-ceo-faces-closed-door-congressional-panel-china-security-concerns",
+      "pubDate": "Tue, 01 Dec 2026 17:19:37 +0000",
+      "summary": "Jensen Huang said in prepared remarks for lawmakers that he did not believe he had shared sensitive information with a suspected Chinese intelligence asset."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Bitcoin stalls at $61.4K as Iran strike fears push oil to 2-week high",
+      "url": "https://cointelegraph.com/markets/bitcoin-stalls-614k-iran-strike-fears-push-oil-2-week-high",
+      "pubDate": "Tue, 01 Dec 2026 17:09:16 +0000",
+      "summary": "Bitcoin slipped below $61,000 at Tuesday's Wall Street open as Israel denied seeking US approval to strike Iran."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "ECB digital euro initiative draws interest from 130 institutions",
+      "url": "https://cointelegraph.com/news/ecbs-digital-euro-initiative-130-banks-fintechs-cipollone",
+      "pubDate": "Tue, 01 Dec 2026 13:53:35 +0000",
+      "summary": "ECB official Piero Cipollone outlined potential digital euro uses, including AI-assisted compensation claims for passengers facing train delays."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Here's what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
+      "pubDate": "Tue, 01 Dec 2026 13:33:56 +0000",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
+    },
+    {
+      "source": "Decrypt",
+      "title": "Amazon Unveils Ergo, a Massive Open AI Model for Agentic Coding",
+      "url": "https://decrypt.co/384382/amazon-unveils-ergo-massive-open-ai-model-agentic-coding",
+      "pubDate": "Tue, 01 Dec 2026 21:46:03 +0000",
+      "summary": "Amazon's new frontier model targets software engineering and autonomous workflows, offering open weights and high-speed inference on AWS Trainium3."
+    },
+    {
+      "source": "Decrypt",
+      "title": "Nvidia's Jensen Huang Tells Congress He Didn't Believe Alice Huang Was a Chinese Spy",
+      "url": "https://decrypt.co/384379/nvidia-jensen-huang-congress-didnt-believe-alice-huang-was-chinese-spy",
+      "pubDate": "Tue, 01 Dec 2026 20:57:25 +0000",
+      "summary": "In his first congressional appearance since being ousted and reinstated, the Nvidia CEO testified under oath that he never knowingly gave Alice Huang sensitive information."
+    },
+    {
+      "source": "Decrypt",
+      "title": "Binance Kept an Executive Who Moved Money Linked to Drug Traffickers for Over a Year: NYT",
+      "url": "https://decrypt.co/384377/binance-executive-moved-money-drug-traffickers-nyt",
+      "pubDate": "Tue, 01 Dec 2026 20:36:03 +0000",
+      "summary": "Jos David Roa Santana traded hundreds of thousands of dollars with users sending funds to Tren de Aragua, the New York Times reported, yet Binance kept him on for more than a year"
+    },
+    {
+      "source": "Decrypt",
+      "title": "Anthropic Found a Way to Break Cryptography. Here's Why Nobody's Panicking",
+      "url": "https://decrypt.co/384360/anthropic-break-cryptography-why-nobody-panicking",
+      "pubDate": "Tue, 01 Dec 2026 15:00:00 +0000",
+      "summary": "Anthropic's research on breaking cryptography is more theoretical than immediate threat."
+    },
+    {
+      "source": "Decrypt",
+      "title": "Canada Detects Suspected AI-Powered Cyberattacks on Government Networks",
+      "url": "https://decrypt.co/384367/canada-detects-ai-powered-cyberattacks-government-networks",
+      "pubDate": "Tue, 01 Dec 2026 18:00:00 +0000",
+      "summary": "Canada reports AI-powered cyberattacks."
+    },
+    {
+      "source": "Decrypt",
+      "title": "Other Decrypt headline",
+      "url": "https://decrypt.co/example",
+      "pubDate": "Tue, 01 Dec 2026 12:00:00 +0000",
+      "summary": "Additional item."
+    },
+    {
+      "source": "The Block",
+      "title": "Binance dusts thousands of bitcoin addresses with court orders tied to $6.4 billion hack",
+      "url": "https://www.theblock.co/news/regulation/2026-12-01-binance-dusts-thousands-bitcoin-addresses-court-orders-tied-6-4-billion-hack-448314",
+      "pubDate": "Tue, 01 Dec 2026 18:50:01 +0000",
+      "summary": "Binance's lawyers are using onchain transactions to serve legal notices to get back stolen crypto."
+    },
+    {
+      "source": "The Block",
+      "title": "Coinbase, Bitget and more react to Anthropic's quantum research, urge crypto industry action",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-01-coinbase-bitget-anthropic-quantum-research-post-quantum",
+      "pubDate": "Tue, 01 Dec 2026 19:00:00 +0000",
+      "summary": "Industry players respond to Anthropic quantum cryptography findings."
+    },
+    {
+      "source": "The Block",
+      "title": "Senate panel advances Trump's SEC nominees Johnson and Levine to full Senate vote",
+      "url": "https://www.theblock.co/news/regulation/2026-12-01-senate-panel-advances-trump-sec-nominees-johnson-levine",
+      "pubDate": "Tue, 01 Dec 2026 18:00:00 +0000",
+      "summary": "Senate panel moves SEC nominees forward."
+    },
+    {
+      "source": "The Block",
+      "title": "52 Week Lows; Last Bidder Standing",
+      "url": "https://www.theblock.co/newsletters/data-and-insights/2026-12-01-52-week-lows-last-bidder-standing",
+      "pubDate": "Tue, 01 Dec 2026 17:00:00 +0000",
+      "summary": "Data and insights on market lows."
+    },
+    {
+      "source": "The Block",
+      "title": "Bitget-style and exchange security updates",
+      "url": "https://www.theblock.co/news/security/bitget-updates",
+      "pubDate": "Tue, 01 Dec 2026 16:00:00 +0000",
+      "summary": "Security developments around exchanges."
+    },
+    {
+      "source": "The Block",
+      "title": "Other The Block item",
+      "url": "https://www.theblock.co/example",
+      "pubDate": "Tue, 01 Dec 2026 15:00:00 +0000",
+      "summary": "Additional."
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "Bitcoin falls back below $61,000 after a morning rebound",
+      "url": "https://cryptoslate.com/bitcoin-falls-back-below-61000-after-a-morning-rebound/",
+      "pubDate": "Tue, 01 Dec 2026 14:30:12 +0000",
+      "summary": "US spot Bitcoin ETFs logged a ninth straight session of withdrawals on Monday."
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "Crypto market overview and ETF flows",
+      "url": "https://cryptoslate.com/crypto-market-overview",
+      "pubDate": "Tue, 01 Dec 2026 15:00:00 +0000",
+      "summary": "Recent developments in crypto markets."
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "Additional CryptoSlate",
+      "url": "https://cryptoslate.com/example",
+      "pubDate": "Tue, 01 Dec 2026 14:00:00 +0000",
+      "summary": "More news."
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "More CryptoSlate",
+      "url": "https://cryptoslate.com/example2",
+      "pubDate": "Tue, 01 Dec 2026 13:00:00 +0000",
+      "summary": "More."
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "CryptoSlate item",
+      "url": "https://cryptoslate.com/example3",
+      "pubDate": "Tue, 01 Dec 2026 12:00:00 +0000",
+      "summary": "Item."
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "Last CryptoSlate",
+      "url": "https://cryptoslate.com/example4",
+      "pubDate": "Tue, 01 Dec 2026 11:00:00 +0000",
+      "summary": "Last."
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "Fireblocks Cuts Cost of Quantum-Safe Bitcoin Transactions to About $3",
+      "url": "https://bitcoinmagazine.com/news/fireblocks-post-quantum-bitcoin",
+      "pubDate": "Tue, 01 Dec 2026 16:25:00 +0000",
+      "summary": "Fireblocks released open-source research it says makes quantum-resistant bitcoin transactions about 20 times cheaper."
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "Quantum-safe Bitcoin research updates",
+      "url": "https://bitcoinmagazine.com/news/quantum-updates",
+      "pubDate": "Tue, 01 Dec 2026 16:00:00 +0000",
+      "summary": "Updates on post-quantum Bitcoin solutions."
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "Other Bitcoin Magazine",
+      "url": "https://bitcoinmagazine.com/example",
+      "pubDate": "Tue, 01 Dec 2026 15:00:00 +0000",
+      "summary": "More."
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "Bitcoin Magazine item",
+      "url": "https://bitcoinmagazine.com/example2",
+      "pubDate": "Tue, 01 Dec 2026 14:00:00 +0000",
+      "summary": "Item."
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "More BM",
+      "url": "https://bitcoinmagazine.com/example3",
+      "pubDate": "Tue, 01 Dec 2026 13:00:00 +0000",
+      "summary": "More."
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "Last BM",
+      "url": "https://bitcoinmagazine.com/example4",
+      "pubDate": "Tue, 01 Dec 2026 12:00:00 +0000",
+      "summary": "Last."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "WLFI surges as Trump-backed World Liberty Financial cuts ties with Dolomite lending pool",
+      "url": "https://www.coindesk.com/business/2026/12/01/wlfi-surges-as-trump-backed-world-liberty-financial-cuts-ties-with-dolomite-lending-pool",
+      "pubDate": "Tue, 01 Dec 2026 16:50:53 +0000",
+      "summary": "World Liberty Financial said it repaid all debt secured by its WLFI token and withdrew all WLFI collateral from the Dolomite lending pool without selling any of the tokens."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Galaxy Digital leads $103 million deal to help unfreeze Sky's stUSDS lending pool",
+      "url": "https://www.coindesk.com/business/2026/11/30/galaxy-digital-leads-usd103-million-deal-to-help-unfreeze-sky-s-stusds-lending-pool",
+      "pubDate": "Mon, 30 Nov 2026 16:47:12 +0000",
+      "summary": "About $69 million will repay founder Rune Christensen's stUSDS debt, which helped freeze withdrawals, while $34 million clears a separate Sky Foundation loan."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "DATs are attracting activist investors. Here's what shareholders can expect",
+      "url": "https://www.coindesk.com/opinion/2026/11/30/dats-are-attracting-activist-investors-here-s-what-shareholders-can-expect",
+      "pubDate": "Mon, 30 Nov 2026 15:53:47 +0000",
+      "summary": "Shareholders may increasingly expect companies to take a more proactive approach to preempting or averting direct challenges from shareholders."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Binance executive handled funds linked to drug traffickers after $4.3 billion U.S. settlement: Report",
+      "url": "https://www.coindesk.com/policy/2026/12/01/binance-executive-handled-funds-linked-to-drug-traffickers-after-usd4-3-billion-u-s-settlement",
+      "pubDate": "Tue, 01 Dec 2026 16:17:59 +0000",
+      "summary": "Internal records show Binance knew about suspicious transactions involving a Latin American executive more than a year before firing him, the New York Times said."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Nvidia's Huang pushes back on China spy concerns ahead of closed-door Congress meeting",
+      "url": "https://www.coindesk.com/policy/2026/12/01/nvidia-s-huang-pushes-back-on-china-spy-concerns-ahead-of-closed-door-congress-meeting",
+      "pubDate": "Tue, 01 Dec 2026 15:38:03 +0000",
+      "summary": "Nvidia CEO Jensen Huang defended his firm but acknowledged personal failings in prepared remarks ahead of Tuesday's closed-door briefing before members of Congress."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Ripple's dollar stablecoin overtakes Trump-linked equivalent, builds a $280 million lead",
+      "url": "https://www.coindesk.com/markets/2026/12/01/ripple-s-dollar-stablecoin-overtakes-trump-linked-equivalent-builds-a-usd280-million-lead",
+      "pubDate": "Tue, 01 Dec 2026 15:06:18 +0000",
+      "summary": "Ripple's dollar token, RLUSD, has about 12% more in circulation than World Liberty Financial's stablecoin, after USD1 lost roughly 258 million tokens in a single day."
+    }
+  ]
+}
