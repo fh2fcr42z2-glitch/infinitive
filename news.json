@@ -2,13 +2,287 @@
   "asof": "2026-12-01T14:08:14Z",
   "stamp": "NEWS HUB. Headlines only. Not a ticket. DO NOT BUY from a headline.",
   "feeds": [
-    {"name": "CoinTelegraph", "url": "https://cointelegraph.com/rss"},
-    {"name": "Decrypt", "url": "https://decrypt.co/feed"},
-    {"name": "The Block", "url": "https://www.theblock.co/rss.xml"},
-    {"name": "CryptoSlate", "url": "https://cryptoslate.com/feed/"},
-    {"name": "Bitcoin Magazine", "url": "https://bitcoinmagazine.com/.rss/full/"},
-    {"name": "CoinDesk", "url": "https://www.coindesk.com/arc/outboundfeeds/rss"},
-    {"name": "Rekt", "url": "https://rekt.news"}
+    {
+      "name": "CoinTelegraph",
+      "url": "https://cointelegraph.com/rss"
+    },
+    {
+      "name": "Decrypt",
+      "url": "https://decrypt.co/feed"
+    },
+    {
+      "name": "The Block",
+      "url": "https://www.theblock.co/rss.xml"
+    },
+    {
+      "name": "CryptoSlate",
+      "url": "https://cryptoslate.com/feed/"
+    },
+    {
+      "name": "Bitcoin Magazine",
+      "url": "https://bitcoinmagazine.com/.rss/full/"
+    },
+    {
+      "name": "CoinDesk",
+      "url": "https://www.coindesk.com/arc/outboundfeeds/rss"
+    },
+    {
+      "name": "Rekt",
+      "url": "https://rekt.news"
+    }
   ],
-  "items": []
+  "items": [
+    {
+      "source": "CoinTelegraph",
+      "title": "ECB digital euro initiative draws interest from 130 institutions",
+      "url": "https://cointelegraph.com/news/ecbs-digital-euro-initiative-130-banks-fintechs-cipollone",
+      "pubDate": "Tue, 01 Dec 2026 13:53:35 +0000",
+      "summary": "ECB official Piero Cipollone outlined potential digital euro uses, including AI-assisted compensation claims for passengers facing train delays."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Here's what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
+      "pubDate": "Tue, 01 Dec 2026 13:33:56 +0000",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "What if AI breaks Bitcoin's SHA-256? Satoshi had a plan",
+      "url": "https://cointelegraph.com/magazine/what-if-ai-breaks-bitcoins-sha-256-satoshi-had-a-plan",
+      "pubDate": "Tue, 01 Dec 2026 13:30:00 +0000",
+      "summary": "In 2010, Bitcoin's creator outlined two ways to recover from a broken hash function. Are those plans realistic and practical today?"
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Judge backs six-week deadline to return crypto from Binance hack",
+      "url": "https://cointelegraph.com/news/binance-explores-singapore-legal-route-recover-63b-hack",
+      "pubDate": "Tue, 01 Dec 2026 13:05:43 +0000",
+      "summary": "Binance's lawyers reported progress on asset-return agreements and said tens of thousands of wallet addresses have been served onchain."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Russia's biggest bank rolls out wallets with BTC, ETH and USDT support",
+      "url": "https://cointelegraph.com/news/russia-sberbank-crypto-wallets-btc-eth-usdt",
+      "pubDate": "Tue, 01 Dec 2026 12:47:02 +0000",
+      "summary": "Russia's largest bank is introducing crypto wallets as the country moves to establish a regulated crypto market for retail investors."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Blockstream researcher expects quantum-safe Bitcoin proposal in 2027",
+      "url": "https://cointelegraph.com/news/bitcoin-quantum-safe-proposal-2027-blockstream",
+      "pubDate": "Tue, 01 Dec 2026 11:51:15 +0000",
+      "summary": "AI is helping researchers develop SHRINCS+, a quantum-resistant signature scheme, while Anthropic's research draws criticism over its hype."
+    },
+    {
+      "source": "Decrypt",
+      "title": "Fireblocks Pitches a Quantum-Safe Bitcoin Fix That Needs No Network Upgrade",
+      "url": "https://decrypt.co/384288/fireblocks-quantum-safe-bitcoin-fix-needs-no-network-upgrade",
+      "pubDate": "Tue, 01 Dec 2026 14:01:03 +0000",
+      "summary": "Developed by researcher Oren Yomtov, the open-source technique cuts the cost of a quantum-safe Bitcoin transaction from about $60 to $3 and meets a NIST post-quantum..."
+    },
+    {
+      "source": "Decrypt",
+      "title": "Morning Minute: Anthropic Publishes Its Incident Review and Crypto Is Safe",
+      "url": "https://decrypt.co/384302/morning-minute-anthropic-publishes-its-incident-review-and-crypto-is-safe",
+      "pubDate": "Tue, 01 Dec 2026 13:21:13 +0000",
+      "summary": "The Cryptography Incident Review Group published its first statement and crypto as we know it is safe (for now)."
+    },
+    {
+      "source": "Decrypt",
+      "title": "Jensen Huang to Face Congress Amid Reports Megaspeed Booked $13B for Nvidia Hardware",
+      "url": "https://decrypt.co/384300/jensen-huang-to-face-congress-amid-reports-megaspeed-booked-13b-for-nvidia-hardware",
+      "pubDate": "Tue, 01 Dec 2026 13:14:14 +0000",
+      "summary": "The Nvidia CEO will answer questions under oath about alleged chip smuggling to China and his affair with Megaspeed's ex-boss Alice Huang."
+    },
+    {
+      "source": "Decrypt",
+      "title": "Bitcoin 'Looks Like a Market Near a Bottom' as It Reclaims $61K",
+      "url": "https://decrypt.co/384297/bitcoin-looks-like-a-market-near-a-bottom-as-it-reclaims-61k",
+      "pubDate": "Tue, 01 Dec 2026 11:50:50 +0000",
+      "summary": "More than half of Bitcoin's supply is held at a loss, a level that marked past bottoms, but analysts say demand has yet to return."
+    },
+    {
+      "source": "Decrypt",
+      "title": "Las Vegas Man Gets 12 Years for $24M Ponzi Built on Fake AI Crypto Mining",
+      "url": "https://decrypt.co/384290/las-vegas-man-gets-12-years-for-24m-ponzi-built-on-fake-ai-crypto-mining",
+      "pubDate": "Tue, 01 Dec 2026 10:28:51 +0000",
+      "summary": "Brent Kovar told investors his company, Profit Connect, used AI software on a supercomputer to mine crypto. It was a Ponzi scheme."
+    },
+    {
+      "source": "Decrypt",
+      "title": "Bitcoin Researchers Propose Quantum-Resistant Signatures That Preserve Wallet Features",
+      "url": "https://decrypt.co/384286/bitcoin-researchers-propose-quantum-resistant-signatures",
+      "pubDate": "Mon, 30 Nov 2026 23:26:02 +0000",
+      "summary": "A new signature scheme would allow Bitcoin users to monitor funds without exposing spending keys and receive payments more privately, at the cost of significantly larger..."
+    },
+    {
+      "source": "The Block",
+      "title": "Fireblocks makes quantum-safe bitcoin transactions cheap as coffee in new open-source research",
+      "url": "https://www.theblock.co/news/web3/2026-12-01-fireblocks-quantum-safe-bitcoin-transactions-cheap-as-coffee-446110",
+      "pubDate": "Tue, 01 Dec 2026 14:00:00 +0000",
+      "summary": "The research builds on StarkWare's earlier transaction format used for the first-ever quantum-safe bitcoin transaction on mainnet."
+    },
+    {
+      "source": "The Block",
+      "title": "Paradigm-backed Symbiotic launches Merkle Adapter for institutional DeFi strategies",
+      "url": "https://www.theblock.co/news/defi/2026-12-01-symbiotic-launches-merkle-adapter-446830",
+      "pubDate": "Tue, 01 Dec 2026 13:05:02 +0000",
+      "summary": "Symbiotic has launched Merkle Adapter, a system that allows asset managers to run multi-market investment strategies inside a single vault."
+    },
+    {
+      "source": "The Block",
+      "title": "'A complete nothingburger': Anthropic releases lattice cryptography research, says findings pose no practical threat today",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-01-a-complete-nothingburger-anthropic-releases-lattice-cryptography-research-says-findings-pose-no-practical-threat-today-448218",
+      "pubDate": "Tue, 01 Dec 2026 12:34:03 +0000",
+      "summary": "Anthropic released four cryptography papers, but said the results had no practical consequences for today's security systems."
+    },
+    {
+      "source": "The Block",
+      "title": "Bitcoin flirts with $60,000 after worst month since June 2022",
+      "url": "https://www.theblock.co/news/markets/2026-12-01-bitcoin-flirts-with-60000-after-worst-month-since-june-2022-448213",
+      "pubDate": "Tue, 01 Dec 2026 12:33:31 +0000",
+      "summary": "Bitcoin held near $61,000 on Tuesday following its steepest monthly drop since June 2022 and a record $6.2 billion in ETF outflows."
+    },
+    {
+      "source": "The Block",
+      "title": "Las Vegas businessman sentenced to 12 years over $24 million AI-crypto fraud",
+      "url": "https://www.theblock.co/news/regulation/2026-12-01-las-vegas-businessman-sentenced-12-years-crypto-fraud-448207",
+      "pubDate": "Tue, 01 Dec 2026 09:04:11 +0000",
+      "summary": "Brent Kovar, who sold investors on an AI supercomputer that never mined profit, will serve 12 years for a $24 million fraud."
+    },
+    {
+      "source": "The Block",
+      "title": "South Korean gaming giant Netmarble teams up with Kakao to build stablecoin payment ecosystem for games",
+      "url": "https://www.theblock.co/news/business/2026-12-01-netmarble-kakao-stablecoin-448201",
+      "pubDate": "Tue, 01 Dec 2026 06:53:44 +0000",
+      "summary": "The two plan to explore the use of stablecoins for in-game payments and develop infrastructure linking digital wallets to bank accounts."
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "Anthropic will test a two-week wait before new AI helps build more powerful models",
+      "url": "https://cryptoslate.com/anthropic-will-test-a-two-week-wait-before-new-ai-helps-build-more-powerful-models/",
+      "pubDate": "Tue, 01 Dec 2026 13:50:45 +0000",
+      "summary": "Anthropic pushed pretraining to January at the earliest, and newly trained frontier models can still help with safety work after clearance. Read the full story on..."
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "Binance eyes a comeback in the Philippines with a $29.7 billion stablecoin opportunity",
+      "url": "https://cryptoslate.com/binance-eyes-a-comeback-in-the-philippines-with-a-29-7-billion-stablecoin-opportunity/",
+      "pubDate": "Tue, 01 Dec 2026 12:50:40 +0000",
+      "summary": "Yi He says Binance is still trying to apply for a license, while the sandbox plan puts peso deposits and withdrawals with a locally licensed provider. Read the full story on..."
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "Who gets Ripple's $2.9 billion in reserves if the RLUSD issuer collapses?",
+      "url": "https://cryptoslate.com/who-gets-ripples-2-9-billion-in-reserves-if-the-rlusd-issuer-collapses/",
+      "pubDate": "Tue, 01 Dec 2026 11:40:56 +0000",
+      "summary": "An affiliated trust bank may take possession after certain uncured defaults, while direct redemption remains limited to eligible Ripple customers. Read the full story on..."
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "BitMine's $10 billion Ethereum bet faces the same AI threat Tom Lee says could accelerate adoption",
+      "url": "https://cryptoslate.com/bitmines-10-billion-ethereum-bet-faces-the-same-ai-threat-tom-lee-says-could-accelerate-adoption/",
+      "pubDate": "Tue, 01 Dec 2026 10:20:21 +0000",
+      "summary": "BitMine's annual report warns that AI could weaken Ethereum's cryptography on conventional computers, a risk for its $10 billion ETH treasury. Read the full story on..."
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "Tether brings built-in cross-chain transfers to USDT for the first time on LayerZero's new chain",
+      "url": "https://cryptoslate.com/tether-brings-built-in-cross-chain-transfers-to-usdt-for-the-first-time-on-layerzeros-new-chain/",
+      "pubDate": "Tue, 01 Dec 2026 09:30:02 +0000",
+      "summary": "The token keeps the USDT name on Zero, with USDT0 technology connecting it to supported networks. Read the full story on CryptoSlateUnderstand the crypto stories that matter and..."
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "Malaysia's first Bitcoin ETF lets investors trade 100 units but direct redemptions require 50,000",
+      "url": "https://cryptoslate.com/malaysias-first-bitcoin-etf-lets-investors-trade-100-units-but-direct-redemptions-require-50000/",
+      "pubDate": "Tue, 01 Dec 2026 08:20:14 +0000",
+      "summary": "Halogen's fund is due to list Dec. 2, with 100-unit lots on the exchange and 50,000-unit blocks for redemptions through the participating dealer. Read the full story on..."
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "Japan Plans to Keep Bitcoin ETFs Out of Tax-Free NISA Accounts",
+      "url": "https://bitcoinmagazine.com/news/japan-bitcoin-etfs-nisa-excluded",
+      "pubDate": "Tue, 01 Dec 2026 13:45:00 +0000",
+      "summary": "Bitcoin Magazine Japan Plans to Keep Bitcoin ETFs Out of Tax-Free NISA Accounts Japan's government and ruling parties plan to keep crypto ETFs, expected to launch in 2028, out of..."
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "Putin Calls on Russian Lawmakers to Pass Crypto Tax Rules by New Year",
+      "url": "https://bitcoinmagazine.com/news/putin-crypto-tax-rules-new-year",
+      "pubDate": "Tue, 01 Dec 2026 13:27:39 +0000",
+      "summary": "Bitcoin Magazine Putin Calls on Russian Lawmakers to Pass Crypto Tax Rules by New Year Putin asked Russia's government and parliament to pass crypto tax rules in time for the new..."
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "Bitcoin Price Climbs Near $61,000 as Strategy (MSCI) Jumps After MSCI Exit",
+      "url": "https://bitcoinmagazine.com/markets/bitcoin-price-61000-strategy-msci",
+      "pubDate": "Tue, 01 Dec 2026 13:23:57 +0000",
+      "summary": "Bitcoin Magazine Bitcoin Price Climbs Near $61,000 as Strategy (MSCI) Jumps After MSCI Exit The bitcoin price climbed back near $61,000 on Tuesday as Strategy shares jumped in..."
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "Moscow Exchange Opens Russia's First Legal Bitcoin Trading",
+      "url": "https://bitcoinmagazine.com/news/moscow-exchange-bitcoin-trading-opens",
+      "pubDate": "Tue, 01 Dec 2026 13:02:39 +0000",
+      "summary": "Bitcoin Magazine Moscow Exchange Opens Russia's First Legal Bitcoin Trading Moscow Exchange and SPB Exchange opened bitcoin, ether and USDT trading on Tuesday, with Alfa-Capital..."
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "Russia's Largest Bank Sberbank Adds Bitcoin Wallet to Its App",
+      "url": "https://bitcoinmagazine.com/news/russia-sberbank-bitcoin-wallet-app",
+      "pubDate": "Tue, 01 Dec 2026 11:00:00 +0000",
+      "summary": "Bitcoin Magazine Russia's Largest Bank Sberbank Adds Bitcoin Wallet to Its App Sberbank customers can now open a crypto wallet in the bank's app, with bitcoin, ether and USDT..."
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "Binance Swaps SAFU Fund's Last 7,500 Bitcoin for $500 Million USDC",
+      "url": "https://bitcoinmagazine.com/news/binance-safu-fund-bitcoin-usdc-swap",
+      "pubDate": "Tue, 01 Dec 2026 02:50:00 +0000",
+      "summary": "Bitcoin Magazine Binance Swaps SAFU Fund's Last 7,500 Bitcoin for $500 Million USDC Binance moved the last 7,500 BTC in its SAFU emergency fund to its own treasury and replaced it..."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Las Vegas fraudster gets 12 years in prison for $24 million fake AI crypto mining scheme",
+      "url": "https://www.coindesk.com/policy/2026/12/01/las-vegas-fraudster-gets-12-years-in-prison-for-usd24-million-fake-ai-crypto-mining-scheme",
+      "pubDate": "Tue, 01 Dec 2026 14:05:47 +0000",
+      "summary": "Brent Kovar promised investors returns of up to 30% a year from a supposed AI-powered crypto mining business. More than 400 people lost money."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Uphold buys DLT Finance to expand into regulated tokenized securities in Europe",
+      "url": "https://www.coindesk.com/business/2026/12/01/uphold-buys-dlt-finance-to-expand-into-regulated-tokenized-securities-in-europe",
+      "pubDate": "Tue, 01 Dec 2026 13:00:00 +0000",
+      "summary": "The acquisition expands Uphold's European business serving banks, brokers and fintechs that want to offer tokenized securities and other digital assets."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Ethereum researcher says Anthropic's AI finding vindicates Bitcoin's bet on hashes",
+      "url": "https://www.coindesk.com/tech/2026/12/01/ethereum-researcher-says-anthropic-s-ai-finding-vindicates-bitcoin-s-bet-on-hashes",
+      "pubDate": "Tue, 01 Dec 2026 12:55:42 +0000",
+      "summary": "Researcher Justin Drake says Bitcoin and Ethereum picked the right shield against future quantum computers and wants other blockchains to copy it, while Ethereum cofounder Vitalik..."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Live updates: Bitcoin bounces after disastrous November",
+      "url": "https://www.coindesk.com/tech/2026/12/01/live-updates-bitcoin-bounces-after-disastrous-november",
+      "pubDate": "Tue, 01 Dec 2026 12:51:11 +0000",
+      "summary": "The fud around AI-related cryptographic breakthroughs and forced selling of Strategy has passed for the moment, but focus now turns to the increasingly hawkish U.S. Federal..."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Bitcoin investor's Caribbean enclave would allow only crypto-focused banks",
+      "url": "https://www.coindesk.com/business/2026/12/01/bitcoin-investor-s-caribbean-enclave-would-allow-only-crypto-focused-banks",
+      "pubDate": "Tue, 01 Dec 2026 12:29:12 +0000",
+      "summary": "A draft bill would give Olivier Janssens' Destiny development its own courts, broad tax exemptions and looser environmental rules."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Bitcoin rebound on thin ice as corporate accumulation stalls, ETFs bleed",
+      "url": "https://www.coindesk.com/daybook-us/2026/12/01/bitcoin-rebound-on-thin-ice-as-corporate-accumulation-stalls-etfs-bleed",
+      "pubDate": "Tue, 01 Dec 2026 12:22:36 +0000",
+      "summary": "Your day-ahead look for Dec. 1, 2026"
+    }
+  ]
 }
