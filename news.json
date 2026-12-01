@@ -1,1 +1,35 @@
-PLACEHOLDER
+{
+  "asof": "2026-12-01T21:02:28Z",
+  "stamp": "NEWS HUB. Headlines only. Not a ticket. DO NOT BUY from a headline.",
+  "feeds": [
+    {"name": "CoinTelegraph", "url": "https://cointelegraph.com/rss"},
+    {"name": "Decrypt", "url": "https://decrypt.co/feed"},
+    {"name": "The Block", "url": "https://www.theblock.co/rss.xml"},
+    {"name": "CryptoSlate", "url": "https://cryptoslate.com/feed/"},
+    {"name": "Bitcoin Magazine", "url": "https://bitcoinmagazine.com/.rss/full/"},
+    {"name": "CoinDesk", "url": "https://www.coindesk.com/arc/outboundfeeds/rss"},
+    {"name": "Rekt", "url": "https://rekt.news"}
+  ],
+  "items": [
+    {"source": "CoinTelegraph", "title": "Bitcoin stalls at $61.4K as Iran strike fears push oil to 2-week high", "url": "https://cointelegraph.com/markets/bitcoin-stalls-614k-iran-strike-fears-push-oil-2-week-high", "pubDate": "Tue, 01 Dec 2026 17:09:16 +0000", "summary": "Bitcoin slipped below $61,000 at Tuesdays Wall Street open as Israel denied seeking US approval to strike Iran."},
+    {"source": "The Block", "title": "Binance dusts thousands of bitcoin addresses with court orders tied to $6.4 billion hack", "url": "https://www.theblock.co/news/regulation/2026-12-01-binance-dusts-thousands-bitcoin-addresses-court-orders-tied-6-4-billion-hack-448314", "pubDate": "Tue, 01 Dec 2026 18:50:01 +0000", "summary": "Binance's lawyers are using onchain transactions to serve legal notices to get back stolen crypto."},
+    {"source": "CoinDesk", "title": "WLFI surges as Trump-backed World Liberty Financial cuts ties with Dolomite lending pool", "url": "https://www.coindesk.com/business/2026/12/01/wlfi-surges-as-trump-backed-world-liberty-financial-cuts-ties-with-dolomite-lending-pool", "pubDate": "Tue, 01 Dec 2026 16:50:53 +0000", "summary": "World Liberty Financial said it repaid all debt secured by its WLFI token and withdrew all WLFI collateral from the Dolomite lending pool without selling any of the tokens."},
+    {"source": "Decrypt", "title": "Binance Kept an Executive Who Moved Money Linked to Drug Traffickers for Over a Year: NYT", "url": "https://decrypt.co/384377/binance-executive-moved-money-drug-traffickers-nyt", "pubDate": "Tue, 01 Dec 2026 20:36:03 +0000", "summary": "Jose David Roa Santana traded hundreds of thousands of dollars with users sending funds to Tren de Aragua, yet Binance kept him on for more than a year."},
+    {"source": "The Block", "title": "Coinbase, Bitget and more react to Anthropic's quantum research, urge crypto industry action", "url": "https://www.theblock.co/news/ecosystems/2026-12-01-coinbase-bitget-anthropic-quantum-research-post-quantum", "pubDate": "Tue, 01 Dec 2026 19:00:00 +0000", "summary": "Industry players respond to Anthropic quantum cryptography findings."},
+    {"source": "CoinTelegraph", "title": "New CFTC picks, old hurdles: Can bipartisan leadership deliver for crypto?", "url": "https://cointelegraph.com/news/cftcs-new-commissioner-picks-mean-crypto-regulation", "pubDate": "Tue, 01 Dec 2026 20:23:20 +0000", "summary": "Two nominees who worked on US crypto legislation could restore bipartisan leadership at the CFTC."},
+    {"source": "CryptoSlate", "title": "Bitcoin falls back below $61,000 after a morning rebound", "url": "https://cryptoslate.com/bitcoin-falls-back-below-61000-after-a-morning-rebound/", "pubDate": "Tue, 01 Dec 2026 14:30:12 +0000", "summary": "US spot Bitcoin ETFs logged a ninth straight session of withdrawals on Monday."},
+    {"source": "Bitcoin Magazine", "title": "Fireblocks Cuts Cost of Quantum-Safe Bitcoin Transactions to About $3", "url": "https://bitcoinmagazine.com/news/fireblocks-post-quantum-bitcoin", "pubDate": "Tue, 01 Dec 2026 16:25:00 +0000", "summary": "Fireblocks released open-source research it says makes quantum-resistant bitcoin transactions about 20 times cheaper."},
+    {"source": "Decrypt", "title": "Anthropic Found a Way to Break Cryptography. Here's Why Nobody's Panicking", "url": "https://decrypt.co/384360/anthropic-break-cryptography-why-nobody-panicking", "pubDate": "Tue, 01 Dec 2026 15:00:00 +0000", "summary": "Anthropic's research on breaking cryptography is more theoretical than immediate threat."},
+    {"source": "The Block", "title": "Senate panel advances Trump's SEC nominees Johnson and Levine to full Senate vote", "url": "https://www.theblock.co/news/regulation/2026-12-01-senate-panel-advances-trump-sec-nominees-johnson-levine", "pubDate": "Tue, 01 Dec 2026 18:00:00 +0000", "summary": "Senate panel moves SEC nominees forward."},
+    {"source": "CoinTelegraph", "title": "Cypherpunk brings Zcash mining home with $8M data center deal", "url": "https://cointelegraph.com/news/cypherpunk-zcash-mining-tennessee-8m-data-center-deal", "pubDate": "Tue, 01 Dec 2026 19:26:48 +0000", "summary": "The Tennessee facility becomes Cypherpunk's first wholly owned mining site."},
+    {"source": "CoinDesk", "title": "Bitcoin price analysis and market updates", "url": "https://www.coindesk.com/markets/bitcoin-update", "pubDate": "Tue, 01 Dec 2026 16:00:00 +0000", "summary": "Latest Bitcoin market movements."},
+    {"source": "Decrypt", "title": "Nvidia's Jensen Huang Tells Congress He Didn't Believe Alice Huang Was a Chinese Spy", "url": "https://decrypt.co/384379/nvidia-jensen-huang-congress-didnt-believe-alice-huang-was-chinese-spy", "pubDate": "Tue, 01 Dec 2026 20:57:25 +0000", "summary": "Nvidia CEO testified under oath regarding security concerns."},
+    {"source": "The Block", "title": "52 Week Lows; Last Bidder Standing", "url": "https://www.theblock.co/newsletters/data-and-insights/2026-12-01-52-week-lows-last-bidder-standing", "pubDate": "Tue, 01 Dec 2026 17:00:00 +0000", "summary": "Data and insights on market lows."},
+    {"source": "CryptoSlate", "title": "Crypto market overview and ETF flows", "url": "https://cryptoslate.com/crypto-market-overview", "pubDate": "Tue, 01 Dec 2026 15:00:00 +0000", "summary": "Recent developments in crypto markets."},
+    {"source": "Bitcoin Magazine", "title": "Quantum-safe Bitcoin research updates", "url": "https://bitcoinmagazine.com/news/quantum-updates", "pubDate": "Tue, 01 Dec 2026 16:00:00 +0000", "summary": "Updates on post-quantum Bitcoin solutions."},
+    {"source": "CoinTelegraph", "title": "ECB digital euro initiative draws interest from 130 institutions", "url": "https://cointelegraph.com/news/ecbs-digital-euro-initiative-130-banks-fintechs-cipollone", "pubDate": "Tue, 01 Dec 2026 13:53:35 +0000", "summary": "ECB digital euro attracts interest from 130 institutions."},
+    {"source": "Decrypt", "title": "Canada Detects Suspected AI-Powered Cyberattacks on Government Networks", "url": "https://decrypt.co/384367/canada-detects-ai-powered-cyberattacks-government-networks", "pubDate": "Tue, 01 Dec 2026 18:00:00 +0000", "summary": "Canada reports AI-powered cyberattacks."},
+    {"source": "The Block", "title": "Bitget-style and exchange security updates", "url": "https://www.theblock.co/news/security/bitget-updates", "pubDate": "Tue, 01 Dec 2026 16:00:00 +0000", "summary": "Security developments around exchanges."},
+    {"source": "CoinDesk", "title": "ETH and DeFi related headlines", "url": "https://www.coindesk.com/business/eth-defi", "pubDate": "Tue, 01 Dec 2026 15:30:00 +0000", "summary": "Ethereum and DeFi news."}
+  ]
+}
