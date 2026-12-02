@@ -1,5 +1,5 @@
 {
-  "asof": "2026-12-02T21:02:14Z",
+  "asof": "2026-12-02T22:02:43Z",
   "stamp": "NEWS HUB. Headlines only. Not a ticket. DO NOT BUY from a headline.",
   "feeds": [
     "CoinTelegraph https://cointelegraph.com/rss",
@@ -13,45 +13,52 @@
   "items": [
     {
       "source": "CoinTelegraph",
+      "title": "NSA urges immediate shift to quantum-resistant security after AI breakthroughs",
+      "url": "https://cointelegraph.com/news/nsa-shift-quantum-resistant-security-ai-breakthroughs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Wed, 02 Dec 2026 21:46:10 +0000",
+      "summary": "The NSA is calling for immediate security upgrades after AI companies made new discoveries that could put existing cryptographic systems at risk."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Brazil probes former economy minister over alleged crypto Ponzi scheme: Report",
+      "url": "https://cointelegraph.com/news/brazil-probes-former-economy-minister-alleged-crypto-ponzi-scheme-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Wed, 02 Dec 2026 21:33:40 +0000",
+      "summary": "Former Economy Minister Paulo Guedes advised OnilX, a crypto investment firm under federal investigation for suspected fraud and money laundering."
+    },
+    {
+      "source": "CoinTelegraph",
       "title": "Why Coinbase took its stablecoin rewards case to the Fed",
-      "url": "https://cointelegraph.com/news/why-coinbase-stablecoin-rewards-case-fed",
+      "url": "https://cointelegraph.com/news/why-coinbase-stablecoin-rewards-case-fed?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "pubDate": "Wed, 02 Dec 2026 20:18:37 +0000",
       "summary": "Coinbase spent $129 million on USDC rewards in Q3 as its share of circulation rose to 30%. Its Circle deal explains the stakes."
     },
     {
       "source": "CoinTelegraph",
       "title": "Metaplanet expands into US as Bitcoin treasury firms face growing pressure",
-      "url": "https://cointelegraph.com/news/metaplanet-expands-us-bitcoin-treasury-market-superplanet",
+      "url": "https://cointelegraph.com/news/metaplanet-expands-us-bitcoin-treasury-market-superplanet?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "pubDate": "Wed, 02 Dec 2026 19:54:42 +0000",
-      "summary": "Metaplanet's US subsidiary, Superplanet, will trade on Nasdaq under the ticker SUPA from Thursday, with approximately $130 million in Bitcoin holdings."
+      "summary": "Metaplanet\u2019s US subsidiary, Superplanet, will trade on Nasdaq under the ticker SUPA from Thursday, with approximately $130 million in Bitcoin holdings."
     },
     {
       "source": "CoinTelegraph",
       "title": "South Korean parliament passes bill delaying crypto tax until 2029",
-      "url": "https://cointelegraph.com/news/south-korean-parliament-passes-bill-delaying-crypto-tax-until-2029",
+      "url": "https://cointelegraph.com/news/south-korean-parliament-passes-bill-delaying-crypto-tax-until-2029?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "pubDate": "Wed, 02 Dec 2026 19:13:27 +0000",
-      "summary": "The legislation marks the fourth postponement of South Korea's planned 22% crypto tax and introduces a three-year loss carryforward provision for investors."
+      "summary": "The legislation marks the fourth postponement of South Korea\u2019s planned 22% crypto tax and introduces a three-year loss carryforward provision for investors."
     },
     {
       "source": "CoinTelegraph",
       "title": "Frozen USD1 from Binance hack returned to exchange",
-      "url": "https://cointelegraph.com/news/frozen-usd1-binance-hack-returned-exchange",
+      "url": "https://cointelegraph.com/news/frozen-usd1-binance-hack-returned-exchange?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "pubDate": "Wed, 02 Dec 2026 17:41:57 +0000",
       "summary": "Etherscan data shows 27.82 million frozen USD1 moved from a wallet linked to the Binance hack to an address belonging to the exchange."
     },
     {
-      "source": "CoinTelegraph",
-      "title": "Bitcoin drops further below $60K as Nvidia chip controversy weighs on stocks",
-      "url": "https://cointelegraph.com/markets/bitcoin-drops-below-60k-nvidia-chip-controversy-weighs-stocks",
-      "pubDate": "Wed, 02 Dec 2026 17:10:07 +0000",
-      "summary": "Bitcoin fell to intraday low of $59,165 as tech stocks opened lower and traders reacted to developments at Nvidia."
-    },
-    {
-      "source": "CoinTelegraph",
-      "title": "EXCLUSIVE: How THORChain reopened Ether trading after the $1.5B Bybit hack",
-      "url": "https://cointelegraph.com/features/exclusive-how-thorchain-reopened-ether-trading-after-bybit-hack",
-      "pubDate": "Wed, 02 Dec 2026 15:00:00 +0000",
-      "summary": "Nodes registered to two wallets cast 11 of 19 votes to reopen Ether swaps as hackers moved stolen funds after the $1.5 billion Bybit hack. One of the two wallets was linked to co-founder Chad Barraford."
+      "source": "Decrypt",
+      "title": "The Record Bitcoin ETF Exodus Isn\u2019t Entirely What It Looks Like, Analysts Say",
+      "url": "https://decrypt.co/384446/record-bitcoin-etf-exodus-isnt-entirely-what-it-looks-like-analysts",
+      "pubDate": "Wed, 02 Dec 2026 21:16:04 +0000",
+      "summary": "Glassnode and Bitfinex each estimate that roughly 40% of the record ETF outflows reflects hedge funds unwinding a market-neutral \u201cbasis trade\u201d\u2014mechanical deleveraging, not a bearish bet on Bitcoin."
     },
     {
       "source": "Decrypt",
@@ -62,17 +69,17 @@
     },
     {
       "source": "Decrypt",
-      "title": "Bernie Sanders Calls AI a 'National Emergency', Demands Ban on Superintelligence",
+      "title": "Bernie Sanders Calls AI a \u2018National Emergency\u2019, Demands Ban on Superintelligence",
       "url": "https://decrypt.co/384441/bernie-sanders-ai-national-emergency-demands-ban-superintelligence",
       "pubDate": "Wed, 02 Dec 2026 19:18:03 +0000",
       "summary": "The Vermont senator wants to halt advanced AI development and permanently outlaw superintelligence, as some of the industry's biggest names acknowledge the risks of building machines smarter than humans."
     },
     {
       "source": "Decrypt",
-      "title": "Why the Clock Is Ticking on Trump's SEC Picks That Could Cement Crypto's Rules",
+      "title": "Why the Clock Is Ticking on Trump's SEC Picks That Could Cement Crypto\u2019s Rules",
       "url": "https://decrypt.co/384439/clock-ticking-trump-sec-picks-cement-crypto-rules",
       "pubDate": "Wed, 02 Dec 2026 18:36:03 +0000",
-      "summary": "Committee votes advanced Trump's SEC and CFTC picks, but the full Senate must confirm all four before the new Congress convenes in January-or the process resets, leaving crypto's rulemakers short-staffed."
+      "summary": "Committee votes advanced Trump\u2019s SEC and CFTC picks, but the full Senate must confirm all four before the new Congress convenes in January\u2014or the process resets, leaving crypto\u2019s rulemakers short-staffed."
     },
     {
       "source": "Decrypt",
@@ -89,22 +96,22 @@
       "summary": "Bitcoin slipped below $60,000 as Treasury yields climbed above 5%, while onchain data suggests that investors may be approaching capitulation without a clear sign of a sustained recovery just yet."
     },
     {
-      "source": "Decrypt",
-      "title": "Why GTA 6's Unofficial PC Ports Only Run Well on High-End Machines",
-      "url": "https://decrypt.co/384417/why-gta-6s-unofficial-pc-ports-only-run-well-on-high-end-machines",
-      "pubDate": "Wed, 02 Dec 2026 16:41:10 +0000",
-      "summary": "Amateur vibe coders have GTA 6 running on PC, but only on top-end rigs. Developers say real optimization could take much longer."
+      "source": "The Block",
+      "title": "\u2018Our focus right now is with the regulators,\u2019 Ripple\u2019s Alderoty says as crypto recalibrates its Washington strategy",
+      "url": "https://www.theblock.co/news/regulation/2026-12-02-our-focus-now-with-regulators-ripples-alderoty-says-crypto-recalibrates-washington-strategy-449554",
+      "pubDate": "Wed, 02 Dec 2026 21:42:20 +0000",
+      "summary": "Ripple Chief Legal Officer Stuart Alderoty said he is not rushing in with an agenda post-Clarity Act post November midterm elections."
     },
     {
       "source": "The Block",
-      "title": "California AG sues Kalshi, accusing the prediction market of putting 'a casino inside consumers' pockets'",
+      "title": "California AG sues Kalshi, accusing the prediction market of putting \u2018a casino inside consumers\u2019 pockets\u2019",
       "url": "https://www.theblock.co/news/regulation/2026-12-02-california-ag-sues-kalshi-accusing-prediction-market-putting-casino-inside-consumers-pockets-449540",
       "pubDate": "Wed, 02 Dec 2026 20:58:16 +0000",
       "summary": "The lawsuit points back to two 2022 propositions that would have legalized sports betting in California, both of which were voted down."
     },
     {
       "source": "The Block",
-      "title": "NSA urges faster post-quantum shift as crypto weighs Anthropic's lattice research",
+      "title": "NSA urges faster post-quantum shift as crypto weighs Anthropic\u2019s lattice research",
       "url": "https://www.theblock.co/news/ecosystems/2026-12-02-nsa-urges-faster-post-quantum-shift-as-crypto-weighs-anthropics-lattice-research-449534",
       "pubDate": "Wed, 02 Dec 2026 19:55:30 +0000",
       "summary": "The NSA urged U.S. national security systems to speed up the move to post-quantum cryptography and CNSA 2.0, days after Anthropic's lattice research."
@@ -118,7 +125,7 @@
     },
     {
       "source": "The Block",
-      "title": "Telegram adds Gram staking and AI agent, backs TON prediction market in 'new era' overhaul",
+      "title": "Telegram adds Gram staking and AI agent, backs TON prediction market in \u2018new era\u2019 overhaul",
       "url": "https://www.theblock.co/news/ecosystems/2026-12-02-telegram-adds-gram-staking-backs-ton-prediction-market-new-era-overhaul-449524",
       "pubDate": "Wed, 02 Dec 2026 19:10:50 +0000",
       "summary": "Telegram is growing its onchain ecosystem as TON shifts its focus toward Gram's utility."
@@ -131,53 +138,88 @@
       "summary": "B2C2 has secured a BitLicense for its U.S. business, opening its OTC spot trading services to New York institutions."
     },
     {
-      "source": "The Block",
-      "title": "GoMining buys first wholly owned US Bitcoin mine in Texas for $7 million",
-      "url": "https://www.theblock.co/news/business/2026-12-02-gomining-buys-texas-bitcoin-mining-facility-reeves-county-449514",
-      "pubDate": "Wed, 02 Dec 2026 17:10:01 +0000",
-      "summary": "GoMining paid $7M for the 17 MW Caprock Bitcoin mining site in Reeves County, Texas. It's the firm's first wholly owned U.S. facility."
-    },
-    {
       "source": "CryptoSlate",
       "title": "Trump-backed USD1 returns stolen millions to Binance while investors pull $331 million from the stablecoin",
       "url": "https://cryptoslate.com/trump-backed-usd1-returns-stolen-millions-to-binance-while-investors-pull-331-million-from-the-stablecoin/",
       "pubDate": "Wed, 02 Dec 2026 21:00:06 +0000",
-      "summary": "The first recipient sent the identical amount to an address Etherscan labels Binance 151 five minutes and 12 seconds later. Read the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+      "summary": "The first recipient sent the identical amount to an address Etherscan labels Binance 151 five minutes and 12 seconds later."
     },
     {
       "source": "CryptoSlate",
       "title": "World Liberty sacrificed $30 million in Ethereum value to unwind its risky WLFI borrowing strategy",
       "url": "https://cryptoslate.com/world-liberty-sacrificed-30-million-in-ethereum-value-to-unwind-its-risky-wlfi-borrowing-strategy/",
       "pubDate": "Wed, 02 Dec 2026 19:50:12 +0000",
-      "summary": "Existing WLFI users can still repay and withdraw, while World Liberty says $7.43 million in separate USD1 debt remains. Read the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+      "summary": "Existing WLFI users can still repay and withdraw, while World Liberty says $7.43 million in separate USD1 debt remains."
     },
     {
       "source": "CryptoSlate",
       "title": "How Bitcoin miners make more money by mining less Bitcoin",
       "url": "https://cryptoslate.com/how-bitcoin-miners-make-more-money-by-mining-less-bitcoin/",
       "pubDate": "Wed, 02 Dec 2026 18:30:10 +0000",
-      "summary": "A lower-power Antminer S21 Pro setting retains about three-quarters of stock computing speed and can cover higher electricity costs. Read the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+      "summary": "A lower-power Antminer S21 Pro setting retains about three-quarters of stock computing speed and can cover higher electricity costs."
     },
     {
       "source": "CryptoSlate",
-      "title": "XRP Ledger's lending delay put a second upgrade on hold",
+      "title": "XRP Ledger\u2019s lending delay put a second upgrade on hold",
       "url": "https://cryptoslate.com/xrp-ledgers-lending-delay-put-a-second-upgrade-on-hold/",
       "pubDate": "Wed, 02 Dec 2026 17:30:22 +0000",
-      "summary": "The XRP Ledger has put its built-in lending upgrade on hold after final checks turned up problems in the proposed software. Dec. 11 had been the earliest possible launch date. On Dec. 1, XRP Ledger Operations announced that validators were withdrawing support for the proposed Lending Protocol and Si"
+      "summary": "The XRP Ledger has put its built-in lending upgrade on hold after final checks turned up problems in the proposed software. Dec. 11 had been the earliest possible launch date. On Dec. 1, XRP Ledger Operations announced that validators were withdrawing suppo..."
     },
     {
       "source": "CryptoSlate",
       "title": "The US-China technology battle is expanding from AI chips to intelligent machines",
       "url": "https://cryptoslate.com/the-us-china-technology-battle-is-expanding-from-ai-chips-to-intelligent-machines/",
       "pubDate": "Wed, 02 Dec 2026 16:30:06 +0000",
-      "summary": "From Dec. 29, exporters will need a license for listed software specially designed for legged robots, even when the machines fall outside the hardware list. Read the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+      "summary": "From Dec. 29, exporters will need a license for listed software specially designed for legged robots, even when the machines fall outside the hardware list."
     },
     {
       "source": "CryptoSlate",
       "title": "AI agents are getting better at fixing problems but still struggle to follow basic safety rules",
       "url": "https://cryptoslate.com/ai-agents-are-getting-better-at-fixing-problems-but-still-struggle-to-follow-basic-safety-rules/",
       "pubDate": "Wed, 02 Dec 2026 15:10:43 +0000",
-      "summary": "Agents in Ocular AI's leading group repaired the fault and incurred a safety penalty in 173 of 264 attempts with detailed grades. Read the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+      "summary": "Agents in Ocular AI\u2019s leading group repaired the fault and incurred a safety penalty in 173 of 264 attempts with detailed grades."
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "FBI Warns Fake European Investors Are Draining Startups\u2019 Crypto",
+      "url": "https://bitcoinmagazine.com/news/fbi-fake-european-investors-startups",
+      "pubDate": "Wed, 02 Dec 2026 21:50:00 +0000",
+      "summary": "Bitcoin Magazine FBI Warns Fake European Investors Are Draining Startups\u2019 Crypto The FBI said scammers posing as European venture capitalists are courting U.S. tech startups for months, then demanding proof of crypto collateral worth at least 10% of the dea..."
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "BitGo\u2019s Ben Choy: Gulf Money \u201cVery Serious\u201d About Leading Bitcoin & Digital Assets",
+      "url": "https://bitcoinmagazine.com/videos/bitgos-ben-choy-gulf-money-very-serious-about-leading-bitcoin-digital-assets",
+      "pubDate": "Wed, 02 Dec 2026 20:05:45 +0000",
+      "summary": "\u25b6Bitcoin Magazine BitGo\u2019s Ben Choy: Gulf Money \u201cVery Serious\u201d About Leading Bitcoin & Digital Assets Why are Abu Dhabi and Dubai courting crypto firms? This post BitGo\u2019s Ben Choy: Gulf Money \u201cVery Serious\u201d About Leading Bitcoin & Digital Assets first appear..."
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "White House and NSA Say AI Isn\u2019t an Immediate Threat to Cryptography",
+      "url": "https://bitcoinmagazine.com/news/white-house-nsa-ai-cryptography-not-threat",
+      "pubDate": "Wed, 02 Dec 2026 17:33:54 +0000",
+      "summary": "Bitcoin Magazine White House and NSA Say AI Isn\u2019t an Immediate Threat to Cryptography The White House's cyber office, the NSA and CISA said recent AI discoveries affecting some cryptography do not pose an immediate and widespread threat, days after Anthropi..."
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "South Korea Starts Tracking Bitcoin Sent to Personal Wallets Thursday",
+      "url": "https://bitcoinmagazine.com/news/south-korea-bitcoin-transfers-personal",
+      "pubDate": "Wed, 02 Dec 2026 16:10:00 +0000",
+      "summary": "Bitcoin Magazine South Korea Starts Tracking Bitcoin Sent to Personal Wallets Thursday Starting Dec. 3, South Korean crypto exchanges must report bitcoin transfers to overseas exchanges and personal wallets to the Bank of Korea, which will share the data wi..."
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "Digital Real Estate Launches Extended Appendix As Online Library",
+      "url": "https://bitcoinmagazine.com/bitcoin-books/digital-real-estate-launches-extended-appendix-as-online-library",
+      "pubDate": "Wed, 02 Dec 2026 15:25:47 +0000",
+      "summary": "Bitcoin Magazine Digital Real Estate Launches Extended Appendix As Online Library Leon Wankum, author of the book \u201cDigital Real Estate: How Bitcoin is changing real estate development and investing\u201d has launched a free online archive of the book\u2019s extended ..."
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "CoinShares Sees Bitcoin Stuck Between $60,000 and $90,000 Until Inflation Eases",
+      "url": "https://bitcoinmagazine.com/markets/coinshares-2027-outlook-bitcoin",
+      "pubDate": "Wed, 02 Dec 2026 15:15:00 +0000",
+      "summary": "Bitcoin Magazine CoinShares Sees Bitcoin Stuck Between $60,000 and $90,000 Until Inflation Eases CoinShares' 2027 outlook expects bitcoin to trade broadly between $60,000 and $90,000 until inflation clearly falls, with Fed cuts or renewed whale buying neede..."
     },
     {
       "source": "CoinDesk",
@@ -205,7 +247,7 @@
       "title": "Crypto Long & Short: Stablecoin supply is flat, but payments are up 45%",
       "url": "https://www.coindesk.com/coindesk-indices/2026/12/02/crypto-long-and-short-stablecoin-supply-is-flat-but-payments-are-up-45",
       "pubDate": "Wed, 02 Dec 2026 16:00:00 +0000",
-      "summary": "Stablecoin supply barely moved in the first nine months of 2026, while onchain payments rose 45% to $482 billion. Raj Kamal of TransFi explains why that flow is so much harder to measure than supply, and sets out three questions allocators should ask before backing stablecoin payments growth."
+      "summary": "Stablecoin supply barely moved in the first nine months of 2026, while onchain payments rose 45% to $482 billion. Raj Kamal of TransFi explains why that flow is so much harder to measure than supply, and sets out three questions allocators should ask before..."
     },
     {
       "source": "CoinDesk",
