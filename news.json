@@ -1,1 +1,141 @@
-PLACEHOLDER_WILL_FAIL
+{
+  "asof": "2026-12-02T18:02:30Z",
+  "stamp": "NEWS HUB. Headlines only. Not a ticket. DO NOT BUY from a headline.",
+  "feeds": [
+    "CoinTelegraph https://cointelegraph.com/rss",
+    "Decrypt https://decrypt.co/feed",
+    "The Block https://www.theblock.co/rss.xml",
+    "CryptoSlate https://cryptoslate.com/feed/",
+    "Bitcoin Magazine https://bitcoinmagazine.com/.rss/full/",
+    "CoinDesk https://www.coindesk.com/arc/outboundfeeds/rss",
+    "Rekt https://rekt.news"
+  ],
+  "items": [
+    {
+      "source": "CoinTelegraph",
+      "title": "Frozen USD1 from Binance hack returned to exchange",
+      "url": "https://cointelegraph.com/news/frozen-usd1-binance-hack-returned-exchange",
+      "pubDate": "Wed, 02 Dec 2026 17:41:57 +0000",
+      "summary": "Etherscan data shows 27.82 million frozen USD1 moved from a wallet linked to the Binance hack to an address belonging to the exchange."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Bitcoin drops further below $60K as Nvidia chip controversy weighs on stocks",
+      "url": "https://cointelegraph.com/markets/bitcoin-drops-below-60k-nvidia-chip-controversy-weighs-stocks",
+      "pubDate": "Wed, 02 Dec 2026 17:10:07 +0000",
+      "summary": "Bitcoin fell to intraday low of $59,165 as tech stocks opened lower and traders reacted to developments at Nvidia."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "EXCLUSIVE: How THORChain reopened Ether trading after the $1.5B Bybit hack",
+      "url": "https://cointelegraph.com/features/exclusive-how-thorchain-reopened-ether-trading-after-bybit-hack",
+      "pubDate": "Wed, 02 Dec 2026 15:00:00 +0000",
+      "summary": "Nodes registered to two wallets cast 11 of 19 votes to reopen Ether swaps as hackers moved stolen funds after the $1.5 billion Bybit hack."
+    },
+    {
+      "source": "Decrypt",
+      "title": "You've Been Served: Binance Sends Court Orders to Hackers Using Bitcoin Dust",
+      "url": "https://decrypt.co/384432/binance-sends-court-orders-hackers-using-bitcoin-dust",
+      "pubDate": "Wed, 02 Dec 2026 17:36:03 +0000",
+      "summary": "The crypto exchange used tiny Bitcoin transactions to deliver legal notices to thousands of addresses linked to its October hack."
+    },
+    {
+      "source": "Decrypt",
+      "title": "Bitcoin Slips Below $60K as Extreme Fear Persists and Fed Rate Hike Looms",
+      "url": "https://decrypt.co/384419/bitcoin-price-slips-extreme-fear-persists-fed-rate-hike-looms",
+      "pubDate": "Wed, 02 Dec 2026 17:06:03 +0000",
+      "summary": "Bitcoin slipped below $60,000 as Treasury yields climbed above 5%, while onchain data suggests investors may be approaching capitulation."
+    },
+    {
+      "source": "The Block",
+      "title": "B2C2 wins BitLicense for New York OTC crypto trading",
+      "url": "https://www.theblock.co/news/regulation/2026-12-02-b2c2-wins-bitlicense-for-new-york-otc-crypto-trading-449011",
+      "pubDate": "Wed, 02 Dec 2026 18:00:00 +0000",
+      "summary": "B2C2 has secured a BitLicense for its U.S. business, opening its OTC spot trading services to New York institutions."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Binance CEO Teng apologizes for $6.3 billion North Korea hack, leaves safety fund timeline open",
+      "url": "https://www.coindesk.com/business/2026/12/02/binance-ceo-teng-apologizes-for-usd6-3-billion-north-korea-hack-leaves-safety-fund-timeline-open",
+      "pubDate": "Wed, 02 Dec 2026 16:54:36 +0000",
+      "summary": "While Binance says it has replaced the stolen assets and restored withdrawals, its SAFU emergency fund remains below the $1 billion target."
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "XRP Ledger's lending delay put a second upgrade on hold",
+      "url": "https://cryptoslate.com/xrp-ledgers-lending-delay-put-a-second-upgrade-on-hold/",
+      "pubDate": "Wed, 02 Dec 2026 17:30:22 +0000",
+      "summary": "The XRP Ledger has put its built-in lending upgrade on hold after final checks turned up problems in the proposed software."
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "CoinShares Sees Bitcoin Stuck Between $60,000 and $90,000 Until Inflation Eases",
+      "url": "https://bitcoinmagazine.com/markets/coinshares-2027-outlook-bitcoin",
+      "pubDate": "Wed, 02 Dec 2026 15:15:00 +0000",
+      "summary": "CoinShares' 2027 outlook expects bitcoin to trade broadly between $60,000 and $90,000 until inflation eases."
+    },
+    {
+      "source": "The Block",
+      "title": "Bitcoin could trade between $60,000 and $90,000 in 2027, CoinShares says",
+      "url": "https://www.theblock.co/news/markets/2026-12-02-bitcoin-could-trade-between-60000-and-90000-in-2027-coinshares-says-as-analysts-flag-recovery-hurdles-449016",
+      "pubDate": "Wed, 02 Dec 2026 13:43:27 +0000",
+      "summary": "CoinShares expects bitcoin to stay broadly within the $60,000 to $90,000 range in 2027 until inflation falls."
+    },
+    {
+      "source": "Decrypt",
+      "title": "FBI Warns Fake European VCs Are Luring US Startups Into Crypto Scams",
+      "url": "https://decrypt.co/384410/fbi-warns-fake-european-vcs-are-luring-us-startups-into-crypto-scams",
+      "pubDate": "Wed, 02 Dec 2026 11:56:48 +0000",
+      "summary": "Scammers posing as venture capitalists spend months negotiating deals, then ask founders in Europe to prove they hold crypto, the FBI said."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Bitcoin ETFs post worst month on record with $6.2B in outflows",
+      "url": "https://cointelegraph.com/markets/btc-etf-november-worst-month-6-2-billion-outflow",
+      "pubDate": "Tue, 01 Dec 2026 08:49:40 +0000",
+      "summary": "Record November outflows from US spot Bitcoin ETFs have led analysts to question whether investor demand will recover before year-end."
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "Bitcoin ETFs begin December with $314 million in outflows after record $6.2 billion investor exodus",
+      "url": "https://cryptoslate.com/bitcoin-etfs-begin-december-with-314-million-in-outflows-after-record-6-2-billion-investor-exodus/",
+      "pubDate": "Wed, 02 Dec 2026 11:00:02 +0000",
+      "summary": "An early reading pointed to an inflow, but BlackRock's fund more than offset gains at Fidelity and several smaller ETFs."
+    },
+    {
+      "source": "The Block",
+      "title": "Fidelity confirms Hyperliquid Fund trust filing, stays quiet on spot HYPE ETF plans",
+      "url": "https://www.theblock.co/news/markets/2026-12-01-fidelity-confirms-hyperliquid-fund-trust-filing-quiet-spot-hype-etf-plans-448272",
+      "pubDate": "Tue, 01 Dec 2026 16:29:19 +0000",
+      "summary": "Fidelity confirmed it registered a Delaware trust for Fidelity Hyperliquid Fund on Nov. 19 but declined to say if a spot HYPE ETF is coming."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Crypto Long & Short: Stablecoin supply is flat, but payments are up 45%",
+      "url": "https://www.coindesk.com/coindesk-indices/2026/12/02/crypto-long-and-short-stablecoin-supply-is-flat-but-payments-are-up-45",
+      "pubDate": "Wed, 02 Dec 2026 16:00:00 +0000",
+      "summary": "Stablecoin supply barely moved in the first nine months of 2026, while onchain payments rose 45% to $482 billion."
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "Congress Sends Trump a Bill Making Bitcoin Miners and Data Centers Pay Their Grid Costs",
+      "url": "https://bitcoinmagazine.com/news/congress-bill-bitcoin-miners-grid-costs",
+      "pubDate": "Wed, 02 Dec 2026 14:14:00 +0000",
+      "summary": "The permitting bill headed to President Trump requires bitcoin miners and data centers to pay their grid costs."
+    },
+    {
+      "source": "Decrypt",
+      "title": "What Happened to WLFI? Trump-Backed Token Halves in Weekend Plunge",
+      "url": "https://decrypt.co/384236/what-happened-to-wlfi-trump-backed-token-halves-in-weekend-plunge",
+      "pubDate": "Mon, 30 Nov 2026 10:29:56 +0000",
+      "summary": "World Liberty blamed Binance's automatic closure of WLFI futures positions for the crash, while Justin Sun accused insiders of cashing out."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "SBI-backed B2C2 wins New York crypto license as it expands on Wall Street",
+      "url": "https://www.coindesk.com/policy/2026/12/02/sbi-backed-b2c2-wins-new-york-crypto-license-as-it-expands-on-wall-street",
+      "pubDate": "Wed, 02 Dec 2026 15:36:49 +0000",
+      "summary": "The crypto trading firm secured New York approval seven months after receiving a MiCA license from Luxembourg to operate across the European Union."
+    }
+  ]
+}
