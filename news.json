@@ -1,1 +1,50 @@
-PLACEHOLDER
+{
+  "asof": "2026-12-02T04:02:55Z",
+  "stamp": "NEWS HUB. Headlines only. Not a ticket. DO NOT BUY from a headline.",
+  "feeds": [
+    {
+      "name": "CoinTelegraph",
+      "url": "https://cointelegraph.com/rss"
+    },
+    {
+      "name": "Decrypt",
+      "url": "https://decrypt.co/feed"
+    },
+    {
+      "name": "The Block",
+      "url": "https://www.theblock.co/rss.xml"
+    },
+    {
+      "name": "CryptoSlate",
+      "url": "https://cryptoslate.com/feed/"
+    },
+    {
+      "name": "Bitcoin Magazine",
+      "url": "https://bitcoinmagazine.com/.rss/full/"
+    },
+    {
+      "name": "CoinDesk",
+      "url": "https://www.coindesk.com/arc/outboundfeeds/rss"
+    },
+    {
+      "name": "Rekt",
+      "url": "https://rekt.news"
+    }
+  ],
+  "items": [
+    {
+      "source": "CoinTelegraph",
+      "title": "Amazon enters open-weight AI race with first frontier model, Ergo",
+      "url": "https://cointelegraph.com/news/amazon-enters-open-weight-ai-race-with-first-frontier-model-ergo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Wed, 02 Dec 2026 01:42:59 +0000",
+      "summary": "Amazon is entering an open-weight AI market that are being muscled in by Chinese players such as DeepSeek, Moonshot and Alibaba."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Warren Buffett, billionaire investor and Berkshire icon, dies at 96",
+      "url": "https://cointelegraph.com/news/warren-buffett-billionaire-investor-dies-at-96?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Tue, 01 Dec 2026 23:23:33 +0000",
+      "summary": "Buffett was a titan of finance and was dubbed the \"Oracle of Omaha\" for his decades of business success."
+    }
+  ]
+}
