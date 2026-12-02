@@ -79,7 +79,147 @@
       "title": "OpenAI Wants to Limit How Much Smarter AI Can Get Than Humans",
       "url": "https://decrypt.co/384375/openai-wants-limit-how-much-smarter-ai-than-humans",
       "pubDate": "Tue, 01 Dec 2026 22:36:03 +0000",
-      "summary": "The company is exploring ways to cap AI capabilities relative to human intelligence, according to internal discussions."
+      "summary": "The ChatGPT maker wants AI labs to agree on how far machines can surpass human intelligence and prove they can keep them under control before building even more powerful models."
+    },
+    {
+      "source": "Decrypt",
+      "title": "Amazon Unveils Ergo, a Massive Open AI Model for Agentic Coding",
+      "url": "https://decrypt.co/384382/amazon-unveils-ergo-massive-open-ai-model-agentic-coding",
+      "pubDate": "Tue, 01 Dec 2026 21:46:03 +0000",
+      "summary": "Amazon's new frontier model targets software engineering and autonomous workflows, offering open weights and high-speed inference on AWS Trainium3."
+    },
+    {
+      "source": "Decrypt",
+      "title": "Nvidia's Jensen Huang Tells Congress He Didn't Believe Alice Huang Was a Chinese Spy",
+      "url": "https://decrypt.co/384379/nvidia-jensen-huang-congress-didnt-believe-alice-huang-was-chinese-spy",
+      "pubDate": "Tue, 01 Dec 2026 20:57:25 +0000",
+      "summary": "In his first congressional appearance since being ousted and reinstated, the Nvidia CEO testified under oath that he never knowingly gave Alice Huang sensitive information."
+    },
+    {
+      "source": "The Block",
+      "title": "FBI warns fake European VCs are targeting US startups in crypto theft scheme",
+      "url": "https://www.theblock.co/news/regulation/2026-12-02-fbi-warns-fake-european-vcs-are-targeting-us-startups-in-crypto-theft-scheme-449026",
+      "pubDate": "Wed, 02 Dec 2026 14:55:14 +0000",
+      "summary": "The FBI warned that fake European venture capitalists are stealing cryptocurrency from U.S. startups through purported investment deals."
+    },
+    {
+      "source": "The Block",
+      "title": "NFTs and Gaming Explained",
+      "url": "https://www.theblock.co/learn/campus/nfts-and-gaming-explained-445490",
+      "pubDate": "Wed, 02 Dec 2026 14:43:45 +0000",
+      "summary": "NFTs and Gaming 101 explains what NFTs are and how they work, from non-fungibility and token standards like ERC-721 and ERC-1155 to marketplaces, metadata, royalties, soulbound tokens, and how NFTs power in-game items and Web3 game economies."
+    },
+    {
+      "source": "The Block",
+      "title": "StoneX raises Hut 8 price target to $183 on $7.2 billion AI data center lease",
+      "url": "https://www.theblock.co/news/business/2026-12-02-stonex-raises-hut-8-price-target-183-on-7-2-billion-ai-data-center-lease-449025",
+      "pubDate": "Wed, 02 Dec 2026 14:42:53 +0000",
+      "summary": "StoneX raised Hut 8's target to $183, citing a $7.2 billion AI deal and a favorable American Bitcoin transaction."
+    },
+    {
+      "source": "The Block",
+      "title": "Bitcoin could trade between $60,000 and $90,000 in 2027, CoinShares says, as analysts flag recovery hurdles",
+      "url": "https://www.theblock.co/news/markets/2026-12-02-bitcoin-could-trade-between-60000-and-90000-in-2027-coinshares-says-as-analysts-flag-recovery-hurdles-449016",
+      "pubDate": "Wed, 02 Dec 2026 13:43:27 +0000",
+      "summary": "CoinShares expects bitcoin to stay broadly within the $60,000 to $90,000 range in 2027 until inflation falls."
+    },
+    {
+      "source": "The Block",
+      "title": "FDIC chair says insurance fund should not cover uninsured stablecoin-issuing bank failures",
+      "url": "https://www.theblock.co/news/regulation/2026-12-02-fdic-chair-says-insurance-fund-should-not-cover-uninsured-stablecoin-issuing-bank-failures-449003",
+      "pubDate": "Wed, 02 Dec 2026 10:37:26 +0000",
+      "summary": "Travis Hill urged lawmakers to amend the GENIUS Act to clarify how the FDIC would handle failed uninsured banks issuing payment stablecoins."
+    },
+    {
+      "source": "The Block",
+      "title": "New York court adopts Kalshi's proposal limiting sports prediction markets to users 21 and older",
+      "url": "https://www.theblock.co/news/regulation/2026-12-02-new-york-court-adopts-kalshi-age-limit-448999",
+      "pubDate": "Wed, 02 Dec 2026 10:21:18 +0000",
+      "summary": "The partial restraining order applies only prospectively and leaves the broader dispute over state regulation of the platform unresolved."
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "Circle's USDC captures 95% of Europe's measurable regulated stablecoin market",
+      "url": "https://cryptoslate.com/circles-usdc-captures-95-of-europes-measurable-regulated-stablecoin-market/",
+      "pubDate": "Wed, 02 Dec 2026 14:00:46 +0000",
+      "summary": "The September snapshot put USDG at 3.77%, and Kraken's cash-out routes show where the two dollar tokens differ. Read the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "Coinbase's planned 15-minute Bitcoin bets could settle differently from Kalshi's",
+      "url": "https://cryptoslate.com/coinbases-planned-15-minute-bitcoin-bets-could-settle-differently-from-kalshis/",
+      "pubDate": "Wed, 02 Dec 2026 13:00:15 +0000",
+      "summary": "A filing schedules Dec. 10 for market making on nine contracts and leaves retail access and order routing open. Read the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "Bitcoin futures offered a $24 premium per coin. Borrowing could cost $156",
+      "url": "https://cryptoslate.com/bitcoin-futures-offered-a-24-premium-per-coin-borrowing-could-cost-156/",
+      "pubDate": "Wed, 02 Dec 2026 12:00:12 +0000",
+      "summary": "The Dec. 1 spread implied 0.64% annualized gross carry, below the 4.03% overnight dollar funding benchmark for Nov. 30. Read the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "Bitcoin ETFs begin December with $314 million in outflows after record $6.2 billion investor exodus",
+      "url": "https://cryptoslate.com/bitcoin-etfs-begin-december-with-314-million-in-outflows-after-record-6-2-billion-investor-exodus/",
+      "pubDate": "Wed, 02 Dec 2026 11:00:02 +0000",
+      "summary": "An early reading pointed to an inflow, but BlackRock's fund more than offset gains at Fidelity and several smaller ETFs. Read the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "Coinbase pushes for stablecoins to compete with Treasury bills as collateral on Wall Street",
+      "url": "https://cryptoslate.com/coinbase-pushes-for-stablecoins-to-compete-with-treasury-bills-as-collateral-on-wall-street/",
+      "pubDate": "Wed, 02 Dec 2026 09:50:21 +0000",
+      "summary": "Its Nov. 30 filing seeks a bank capital change that could make eligible tokens cheaper for some futures brokers to accept as margin. Read the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "A 12-hour Cosmos outage exposes why blockchain recovery does not guarantee access to crypto funds",
+      "url": "https://cryptoslate.com/a-12-hour-cosmos-outage-exposes-why-blockchain-recovery-does-not-guarantee-access-to-crypto-funds/",
+      "pubDate": "Wed, 02 Dec 2026 08:40:24 +0000",
+      "summary": "Around 18:17 UTC, Coinbase and Gemini still listed pauses on ATOM transfers, and Kraken warned that deposits and withdrawals could be delayed. Read the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Why crypto companies are rushing to get national bank status",
+      "url": "https://www.coindesk.com/news-analysis/2026/12/01/why-crypto-companies-are-rushing-to-get-national-bank-status",
+      "pubDate": "Wed, 02 Dec 2026 14:00:00 +0000",
+      "summary": ""
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Alpaca's FINRA approval could bring tokenized stocks to hundreds of brokers and fintechs",
+      "url": "https://www.coindesk.com/business/2026/12/02/alpaca-s-finra-approval-could-bring-tokenized-stocks-to-hundreds-of-brokers-and-fintechs",
+      "pubDate": "Wed, 02 Dec 2026 14:00:00 +0000",
+      "summary": ""
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Trump-linked USD1's administrator moves $28 million out of Binance hacker's wallet",
+      "url": "https://www.coindesk.com/markets/2026/12/02/trump-linked-usd1-s-administrator-moves-usd28-million-out-of-binance-hacker-s-wallet",
+      "pubDate": "Wed, 02 Dec 2026 13:45:23 +0000",
+      "summary": ""
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Live updates: Bitcoin holding near $60,000 with interest rates back on the rise",
+      "url": "https://www.coindesk.com/tech/2026/12/02/live-updates-bitcoin-holding-near-usd60-000-with-interest-rates-back-on-the-rise",
+      "pubDate": "Wed, 02 Dec 2026 13:09:40 +0000",
+      "summary": ""
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Bitcoin hobbled as U.S. 10-year yield tops 5%, Nasdaq, Nvidia stabilize",
+      "url": "https://www.coindesk.com/daybook-us/2026/12/02/bitcoin-hobbled-as-u-s-10-year-yield-tops-5-nasdaq-nvidia-stabilize",
+      "pubDate": "Wed, 02 Dec 2026 12:33:53 +0000",
+      "summary": ""
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Russia's top stock exchange logs only 50 crypto trades on first day",
+      "url": "https://www.coindesk.com/business/2026/12/02/russia-s-top-stock-exchange-logs-only-50-crypto-trades-on-day-one",
+      "pubDate": "Wed, 02 Dec 2026 12:09:21 +0000",
+      "summary": ""
     }
   ]
 }
