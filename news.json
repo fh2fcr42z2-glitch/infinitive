@@ -1,5 +1,5 @@
 {
-  "asof": "2026-12-02T18:02:30Z",
+  "asof": "2026-12-02T19:03:17Z",
   "stamp": "NEWS HUB. Headlines only. Not a ticket. DO NOT BUY from a headline.",
   "feeds": [
     "CoinTelegraph https://cointelegraph.com/rss",
@@ -30,56 +30,63 @@
       "title": "EXCLUSIVE: How THORChain reopened Ether trading after the $1.5B Bybit hack",
       "url": "https://cointelegraph.com/features/exclusive-how-thorchain-reopened-ether-trading-after-bybit-hack",
       "pubDate": "Wed, 02 Dec 2026 15:00:00 +0000",
-      "summary": "Nodes registered to two wallets cast 11 of 19 votes to reopen Ether swaps as hackers moved stolen funds after the $1.5 billion Bybit hack."
+      "summary": "Nodes registered to two wallets cast 11 of 19 votes to reopen Ether swaps as hackers moved stolen funds after the $1.5 billion Bybit hack. One of the two wallets was linked to co-founder Chad Barraford."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Here\u2019s what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
+      "pubDate": "Wed, 02 Dec 2026 13:50:25 +0000",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Bitcoin just touched the price level to go long again: Kaizen\u2019s Brian Jung",
+      "url": "https://cointelegraph.com/magazine/bitcoin-just-touched-the-price-level-to-go-long-again-kaizens-brian-jung",
+      "pubDate": "Wed, 02 Dec 2026 13:30:00 +0000",
+      "summary": "Kaizen\u2019s Brian Jung outlines the price he\u2019s going long on Bitcoin again, explains his interest in Hyperliquid and predicts social trading will shape the next cycle."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "At least a fifth of French adults have dabbled in crypto assets, AMF finds",
+      "url": "https://cointelegraph.com/news/french-crypto-adoption-amf-study-2026",
+      "pubDate": "Wed, 02 Dec 2026 12:38:26 +0000",
+      "summary": "Current crypto ownership in France has risen to 12%, while nearly a quarter of owners report falling victim to fraud, according to the AMF."
+    },
+    {
+      "source": "Decrypt",
+      "title": "Why the Clock Is Ticking on Trump's SEC Picks That Could Cement Crypto\u2019s Rules",
+      "url": "https://decrypt.co/384439/clock-ticking-trump-sec-picks-cement-crypto-rules",
+      "pubDate": "Wed, 02 Dec 2026 18:36:03 +0000",
+      "summary": "Committee votes advanced Trump\u2019s SEC and CFTC picks, but the full Senate must confirm all four before the new Congress convenes in January\u2014or the process resets, leaving crypto\u2019s rulemakers short-staffed."
     },
     {
       "source": "Decrypt",
       "title": "You've Been Served: Binance Sends Court Orders to Hackers Using Bitcoin Dust",
       "url": "https://decrypt.co/384432/binance-sends-court-orders-hackers-using-bitcoin-dust",
       "pubDate": "Wed, 02 Dec 2026 17:36:03 +0000",
-      "summary": "The crypto exchange used tiny Bitcoin transactions to deliver legal notices to thousands of addresses linked to its October hack."
+      "summary": "The crypto exchange used tiny Bitcoin transactions to deliver legal notices to thousands of addresses linked to its October hack, but a court order cannot move the stolen coins itself."
     },
     {
       "source": "Decrypt",
       "title": "Bitcoin Slips Below $60K as Extreme Fear Persists and Fed Rate Hike Looms",
       "url": "https://decrypt.co/384419/bitcoin-price-slips-extreme-fear-persists-fed-rate-hike-looms",
       "pubDate": "Wed, 02 Dec 2026 17:06:03 +0000",
-      "summary": "Bitcoin slipped below $60,000 as Treasury yields climbed above 5%, while onchain data suggests investors may be approaching capitulation."
+      "summary": "Bitcoin slipped below $60,000 as Treasury yields climbed above 5%, while onchain data suggests that investors may be approaching capitulation without a clear sign of a sustained recovery just yet."
     },
     {
-      "source": "The Block",
-      "title": "B2C2 wins BitLicense for New York OTC crypto trading",
-      "url": "https://www.theblock.co/news/regulation/2026-12-02-b2c2-wins-bitlicense-for-new-york-otc-crypto-trading-449011",
-      "pubDate": "Wed, 02 Dec 2026 18:00:00 +0000",
-      "summary": "B2C2 has secured a BitLicense for its U.S. business, opening its OTC spot trading services to New York institutions."
+      "source": "Decrypt",
+      "title": "Why GTA 6's Unofficial PC Ports Only Run Well on High-End Machines",
+      "url": "https://decrypt.co/384417/why-gta-6s-unofficial-pc-ports-only-run-well-on-high-end-machines",
+      "pubDate": "Wed, 02 Dec 2026 16:41:10 +0000",
+      "summary": "Amateur vibe coders have GTA 6 running on PC, but only on top-end rigs. Developers say real optimization could take much longer."
     },
     {
-      "source": "CoinDesk",
-      "title": "Binance CEO Teng apologizes for $6.3 billion North Korea hack, leaves safety fund timeline open",
-      "url": "https://www.coindesk.com/business/2026/12/02/binance-ceo-teng-apologizes-for-usd6-3-billion-north-korea-hack-leaves-safety-fund-timeline-open",
-      "pubDate": "Wed, 02 Dec 2026 16:54:36 +0000",
-      "summary": "While Binance says it has replaced the stolen assets and restored withdrawals, its SAFU emergency fund remains below the $1 billion target."
-    },
-    {
-      "source": "CryptoSlate",
-      "title": "XRP Ledger's lending delay put a second upgrade on hold",
-      "url": "https://cryptoslate.com/xrp-ledgers-lending-delay-put-a-second-upgrade-on-hold/",
-      "pubDate": "Wed, 02 Dec 2026 17:30:22 +0000",
-      "summary": "The XRP Ledger has put its built-in lending upgrade on hold after final checks turned up problems in the proposed software."
-    },
-    {
-      "source": "Bitcoin Magazine",
-      "title": "CoinShares Sees Bitcoin Stuck Between $60,000 and $90,000 Until Inflation Eases",
-      "url": "https://bitcoinmagazine.com/markets/coinshares-2027-outlook-bitcoin",
-      "pubDate": "Wed, 02 Dec 2026 15:15:00 +0000",
-      "summary": "CoinShares' 2027 outlook expects bitcoin to trade broadly between $60,000 and $90,000 until inflation eases."
-    },
-    {
-      "source": "The Block",
-      "title": "Bitcoin could trade between $60,000 and $90,000 in 2027, CoinShares says",
-      "url": "https://www.theblock.co/news/markets/2026-12-02-bitcoin-could-trade-between-60000-and-90000-in-2027-coinshares-says-as-analysts-flag-recovery-hurdles-449016",
-      "pubDate": "Wed, 02 Dec 2026 13:43:27 +0000",
-      "summary": "CoinShares expects bitcoin to stay broadly within the $60,000 to $90,000 range in 2027 until inflation falls."
+      "source": "Decrypt",
+      "title": "Morning Minute: Amazon and Google Release Open-Sourced Frontier AI on the Same Day",
+      "url": "https://decrypt.co/384414/morning-minute-amazon-and-google-release-open-sourced-frontier-ai-on-the-same-day",
+      "pubDate": "Wed, 02 Dec 2026 13:33:23 +0000",
+      "summary": "Both companies are opting to go open-source, with Amazon focused on agentic coding and Google focused on curing cancer."
     },
     {
       "source": "Decrypt",
@@ -89,46 +96,109 @@
       "summary": "Scammers posing as venture capitalists spend months negotiating deals, then ask founders in Europe to prove they hold crypto, the FBI said."
     },
     {
-      "source": "CoinTelegraph",
-      "title": "Bitcoin ETFs post worst month on record with $6.2B in outflows",
-      "url": "https://cointelegraph.com/markets/btc-etf-november-worst-month-6-2-billion-outflow",
-      "pubDate": "Tue, 01 Dec 2026 08:49:40 +0000",
-      "summary": "Record November outflows from US spot Bitcoin ETFs have led analysts to question whether investor demand will recover before year-end."
-    },
-    {
-      "source": "CryptoSlate",
-      "title": "Bitcoin ETFs begin December with $314 million in outflows after record $6.2 billion investor exodus",
-      "url": "https://cryptoslate.com/bitcoin-etfs-begin-december-with-314-million-in-outflows-after-record-6-2-billion-investor-exodus/",
-      "pubDate": "Wed, 02 Dec 2026 11:00:02 +0000",
-      "summary": "An early reading pointed to an inflow, but BlackRock's fund more than offset gains at Fidelity and several smaller ETFs."
+      "source": "The Block",
+      "title": "B2C2 wins BitLicense for New York OTC crypto trading",
+      "url": "https://www.theblock.co/news/regulation/2026-12-02-b2c2-wins-bitlicense-for-new-york-otc-crypto-trading-449011",
+      "pubDate": "Wed, 02 Dec 2026 18:00:00 +0000",
+      "summary": "B2C2 has secured a BitLicense for its U.S. business, opening its OTC spot trading services to New York institutions."
     },
     {
       "source": "The Block",
-      "title": "Fidelity confirms Hyperliquid Fund trust filing, stays quiet on spot HYPE ETF plans",
-      "url": "https://www.theblock.co/news/markets/2026-12-01-fidelity-confirms-hyperliquid-fund-trust-filing-quiet-spot-hype-etf-plans-448272",
-      "pubDate": "Tue, 01 Dec 2026 16:29:19 +0000",
-      "summary": "Fidelity confirmed it registered a Delaware trust for Fidelity Hyperliquid Fund on Nov. 19 but declined to say if a spot HYPE ETF is coming."
+      "title": "GoMining buys first wholly owned US Bitcoin mine in Texas for $7 million",
+      "url": "https://www.theblock.co/news/business/2026-12-02-gomining-buys-texas-bitcoin-mining-facility-reeves-county-449514",
+      "pubDate": "Wed, 02 Dec 2026 17:10:01 +0000",
+      "summary": "GoMining paid $7M for the 17 MW Caprock Bitcoin mining site in Reeves County, Texas. It's the firm's first wholly owned U.S. facility."
+    },
+    {
+      "source": "The Block",
+      "title": "Alpaca wins FINRA approval to custody and clear tokenized stocks",
+      "url": "https://www.theblock.co/news/regulation/2026-12-02-alpaca-finra-approval-custody-clear-tokenized-stocks-449510",
+      "pubDate": "Wed, 02 Dec 2026 16:50:18 +0000",
+      "summary": "Alpaca won FINRA approval to custody and clear digital asset securities, holding tokenized stocks and underlying shares for broker partners."
+    },
+    {
+      "source": "The Block",
+      "title": "Bitmine Chairman Tom Lee makes first open-market BMNR buy in 16 months",
+      "url": "https://www.theblock.co/news/markets/2026-12-02-bitmine-tom-lee-first-open-market-bmnr-buy-16-months-449036",
+      "pubDate": "Wed, 02 Dec 2026 15:21:15 +0000",
+      "summary": "Tom Lee, cofounder of Fundstrat and chairman of Bitmine, now holds roughly $10.3 million worth of BMNR common stock."
+    },
+    {
+      "source": "The Block",
+      "title": "FBI warns fake European VCs are targeting US startups in crypto theft scheme",
+      "url": "https://www.theblock.co/news/regulation/2026-12-02-fbi-warns-fake-european-vcs-are-targeting-us-startups-in-crypto-theft-scheme-449026",
+      "pubDate": "Wed, 02 Dec 2026 14:55:14 +0000",
+      "summary": "The FBI warned that fake European venture capitalists are stealing cryptocurrency from U.S. startups through purported investment deals."
+    },
+    {
+      "source": "The Block",
+      "title": "NFTs and Gaming Explained",
+      "url": "https://www.theblock.co/learn/campus/nfts-and-gaming-explained-445490",
+      "pubDate": "Wed, 02 Dec 2026 14:43:45 +0000",
+      "summary": "NFTs and Gaming 101 explains what NFTs are and how they work, from non-fungibility and token standards like ERC-721 and ERC-1155 to marketplaces, metadata, royalties, soulbound tokens, and how NFTs power in-game items and Web3 game economies."
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "How Bitcoin miners make more money by mining less Bitcoin",
+      "url": "https://cryptoslate.com/how-bitcoin-miners-make-more-money-by-mining-less-bitcoin/",
+      "pubDate": "Wed, 02 Dec 2026 18:30:10 +0000",
+      "summary": "A lower-power Antminer S21 Pro setting retains about three-quarters of stock computing speed and can cover higher electricity costs. Read the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "XRP Ledger\u2019s lending delay put a second upgrade on hold",
+      "url": "https://cryptoslate.com/xrp-ledgers-lending-delay-put-a-second-upgrade-on-hold/",
+      "pubDate": "Wed, 02 Dec 2026 17:30:22 +0000",
+      "summary": "The XRP Ledger has put its built-in lending upgrade on hold after final checks turned up problems in the proposed software. Dec. 11 had been the earliest possible launch date. On Dec. 1, XRP Ledger Operations announced that validators were withdrawing support for the proposed Lending Protocol and Single Asset Vault amendments to give developers\u2026 Read the full story on CryptoSlateUnderstand the cry"
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "The US-China technology battle is expanding from AI chips to intelligent machines",
+      "url": "https://cryptoslate.com/the-us-china-technology-battle-is-expanding-from-ai-chips-to-intelligent-machines/",
+      "pubDate": "Wed, 02 Dec 2026 16:30:06 +0000",
+      "summary": "From Dec. 29, exporters will need a license for listed software specially designed for legged robots, even when the machines fall outside the hardware list. Read the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "AI agents are getting better at fixing problems but still struggle to follow basic safety rules",
+      "url": "https://cryptoslate.com/ai-agents-are-getting-better-at-fixing-problems-but-still-struggle-to-follow-basic-safety-rules/",
+      "pubDate": "Wed, 02 Dec 2026 15:10:43 +0000",
+      "summary": "Agents in Ocular AI\u2019s leading group repaired the fault and incurred a safety penalty in 173 of 264 attempts with detailed grades. Read the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "Circle\u2019s USDC captures 95% of Europe\u2019s measurable regulated stablecoin market",
+      "url": "https://cryptoslate.com/circles-usdc-captures-95-of-europes-measurable-regulated-stablecoin-market/",
+      "pubDate": "Wed, 02 Dec 2026 14:00:46 +0000",
+      "summary": "The September snapshot put USDG at 3.77%, and Kraken\u2019s cash-out routes show where the two dollar tokens differ. Read the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "Coinbase\u2019s planned 15-minute Bitcoin bets could settle differently from Kalshi\u2019s",
+      "url": "https://cryptoslate.com/coinbases-planned-15-minute-bitcoin-bets-could-settle-differently-from-kalshis/",
+      "pubDate": "Wed, 02 Dec 2026 13:00:15 +0000",
+      "summary": "A filing schedules Dec. 10 for market making on nine contracts and leaves retail access and order routing open. Read the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Binance CEO Teng apologizes for $6.3 billion North Korea hack, leaves safety fund timeline open",
+      "url": "https://www.coindesk.com/business/2026/12/02/binance-ceo-teng-apologizes-for-usd6-3-billion-north-korea-hack-leaves-safety-fund-timeline-open",
+      "pubDate": "Wed, 02 Dec 2026 16:54:36 +0000",
+      "summary": "While Binance says it has replaced the stolen assets and restored withdrawals, its SAFU emergency fund remains below the $1 billion target."
     },
     {
       "source": "CoinDesk",
       "title": "Crypto Long & Short: Stablecoin supply is flat, but payments are up 45%",
       "url": "https://www.coindesk.com/coindesk-indices/2026/12/02/crypto-long-and-short-stablecoin-supply-is-flat-but-payments-are-up-45",
       "pubDate": "Wed, 02 Dec 2026 16:00:00 +0000",
-      "summary": "Stablecoin supply barely moved in the first nine months of 2026, while onchain payments rose 45% to $482 billion."
+      "summary": "Stablecoin supply barely moved in the first nine months of 2026, while onchain payments rose 45% to $482 billion. Raj Kamal of TransFi explains why that flow is so much harder to measure than supply, and sets out three questions allocators should ask before backing stablecoin payments growth."
     },
     {
-      "source": "Bitcoin Magazine",
-      "title": "Congress Sends Trump a Bill Making Bitcoin Miners and Data Centers Pay Their Grid Costs",
-      "url": "https://bitcoinmagazine.com/news/congress-bill-bitcoin-miners-grid-costs",
-      "pubDate": "Wed, 02 Dec 2026 14:14:00 +0000",
-      "summary": "The permitting bill headed to President Trump requires bitcoin miners and data centers to pay their grid costs."
-    },
-    {
-      "source": "Decrypt",
-      "title": "What Happened to WLFI? Trump-Backed Token Halves in Weekend Plunge",
-      "url": "https://decrypt.co/384236/what-happened-to-wlfi-trump-backed-token-halves-in-weekend-plunge",
-      "pubDate": "Mon, 30 Nov 2026 10:29:56 +0000",
-      "summary": "World Liberty blamed Binance's automatic closure of WLFI futures positions for the crash, while Justin Sun accused insiders of cashing out."
+      "source": "CoinDesk",
+      "title": "Dollar stablecoins lead in EU as 2/3 of MiCA-licensed stablecoins are inactive: EBA",
+      "url": "https://www.coindesk.com/policy/2026/12/02/dollar-stablecoins-lead-in-eu-as-2-3-of-mica-licensed-stablecoins-are-inactive-eba",
+      "pubDate": "Wed, 02 Dec 2026 15:52:58 +0000",
+      "summary": "Circle's USDC dominates Europe's regulated stablecoin market, with over 95% of total capitalization, while all euro tokens combined hold roughly 1%."
     },
     {
       "source": "CoinDesk",
@@ -136,6 +206,20 @@
       "url": "https://www.coindesk.com/policy/2026/12/02/sbi-backed-b2c2-wins-new-york-crypto-license-as-it-expands-on-wall-street",
       "pubDate": "Wed, 02 Dec 2026 15:36:49 +0000",
       "summary": "The crypto trading firm secured New York approval seven months after receiving a MiCA license from Luxembourg to operate across the European Union."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Why crypto companies are rushing to get national bank status",
+      "url": "https://www.coindesk.com/news-analysis/2026/12/01/why-crypto-companies-are-rushing-to-get-national-bank-status",
+      "pubDate": "Wed, 02 Dec 2026 14:00:00 +0000",
+      "summary": "Fifteen crypto firms are still vying for the nationwide status of U.S. bank charters just as stablecoin issuance, custody and regulation are being ironed out."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Alpaca's FINRA approval could bring tokenized stocks to hundreds of brokers and fintechs",
+      "url": "https://www.coindesk.com/business/2026/12/02/alpaca-s-finra-approval-could-bring-tokenized-stocks-to-hundreds-of-brokers-and-fintechs",
+      "pubDate": "Wed, 02 Dec 2026 14:00:00 +0000",
+      "summary": "The brokerage firm holds over $4 billion in shares backing tokenized equities. Now it can handle digital securities directly."
     }
   ]
 }
