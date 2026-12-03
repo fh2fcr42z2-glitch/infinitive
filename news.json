@@ -1,5 +1,5 @@
 {
-  "asof": "2026-12-03T13:04:35Z",
+  "asof": "2026-12-03T14:10:13Z",
   "stamp": "NEWS HUB. Headlines only. Not a ticket. DO NOT BUY from a headline.",
   "feeds": [
     "CoinTelegraph https://cointelegraph.com/rss",
@@ -13,6 +13,20 @@
   "items": [
     {
       "source": "CoinTelegraph",
+      "title": "Crypto teams set timelines for quantum defenses after NSA warning",
+      "url": "https://cointelegraph.com/news/crypto-protocols-accelerate-post-quantum-upgrades-nsa-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Thu, 03 Dec 2026 13:46:01 +0000",
+      "summary": "Solana is targeting March 2027 for quantum-resistant recovery keys, while Injective plans to adopt NIST-standardized, lattice-based cryptography."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Here\u2019s what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Thu, 03 Dec 2026 13:15:52 +0000",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
+    },
+    {
+      "source": "CoinTelegraph",
       "title": "Bitcoin falls to 28-month low of $52K on quantum, AI security fears",
       "url": "https://cointelegraph.com/markets/bitcoin-crashes-28-month-low-52-crypto-diverges-security-risk?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "pubDate": "Thu, 03 Dec 2026 12:02:13 +0000",
@@ -20,10 +34,10 @@
     },
     {
       "source": "CoinTelegraph",
-      "title": "Quantum fears flare as 650 BTC moves after nearly 17 years of dormancy",
+      "title": "Quantum fears flare as 800 BTC moves after nearly 17 years of dormancy",
       "url": "https://cointelegraph.com/news/bitcoin-miner-moves-300-btc-17-years-of-dormancy-cryptographic-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "pubDate": "Thu, 03 Dec 2026 11:23:21 +0000",
-      "summary": "Whale Alert flagged 13 addresses holding 50 BTC each, and analysts said some transfers may have been a precaution against future quantum attacks."
+      "summary": "Whale Alert flagged 16 addresses holding 50 BTC each, and analysts said some transfers may have been a precaution against future quantum attacks."
     },
     {
       "source": "CoinTelegraph",
@@ -40,18 +54,25 @@
       "summary": "Bitcoin fell to $55,768 before rebounding above $57,000 as crypto liquidations hit $580 million in the four hours to 8 a.m. UTC on Thursday."
     },
     {
-      "source": "CoinTelegraph",
-      "title": "Here\u2019s what happened in crypto today",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Thu, 03 Dec 2026 06:00:00 +0000",
-      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
+      "source": "Decrypt",
+      "title": "Polygon Brings Its Cross-Border Payments Stack to Coinbase\u2019s Base",
+      "url": "https://decrypt.co/384023/polygon-cross-border-payments-stack-coinbase-base",
+      "pubDate": "Thu, 03 Dec 2026 14:01:03 +0000",
+      "summary": "Businesses paying sellers abroad can now send USDC on Base or deliver local currency to bank accounts through a single integration, as Polygon extends its payments platform to the Coinbase-incubated network."
     },
     {
-      "source": "CoinTelegraph",
-      "title": "Ex-White House crypto adviser leaves door open to partial CLARITY revival",
-      "url": "https://cointelegraph.com/news/ex-white-house-crypto-adviser-leaves-door-open-to-partial-clarity-revival?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Thu, 03 Dec 2026 05:46:06 +0000",
-      "summary": "Patrick Witt, who helped negotiate the CLARITY Act, said chances of shipping parts of the stalled crypto bill are \u201cless likely than not\u201d but not zero."
+      "source": "Decrypt",
+      "title": "ApeCoin Drops to Record Low After ApeChain Exploit Conjures 268M APE",
+      "url": "https://decrypt.co/384472/apecoin-drops-to-record-low-after-apechain-exploit-conjures-268m-ape",
+      "pubDate": "Thu, 03 Dec 2026 13:52:44 +0000",
+      "summary": "An attacker doubled a balance of 1 APE 28 times in a single transaction, bridging out 138 million tokens before ApeChain was paused."
+    },
+    {
+      "source": "Decrypt",
+      "title": "Morning Minute: Bitcoin Plummets as The NSA Warns Post-Quantum Crypto Needed Now",
+      "url": "https://decrypt.co/384468/morning-minute-bitcoin-plummets-as-the-nsa-warns-post-quantum-crypto-needed-now",
+      "pubDate": "Thu, 03 Dec 2026 13:19:41 +0000",
+      "summary": "Bitcoin has fallen 15% overnight to new multi-year lows in the wake of the latest warning about AI-powered threats to cryptography."
     },
     {
       "source": "Decrypt",
@@ -75,25 +96,18 @@
       "summary": "Bitcoin crashed by more than 11% on the day after tech giants and U.S. agencies urged a faster move to quantum-resistant encryption."
     },
     {
-      "source": "Decrypt",
-      "title": "'You Did This to Yourself': Four Brits Charged Over LA-Area Crypto Kidnapping",
-      "url": "https://decrypt.co/384452/you-did-this-to-yourself-four-brits-charged-over-la-area-crypto-kidnapping",
-      "pubDate": "Thu, 03 Dec 2026 09:20:35 +0000",
-      "summary": "Prosecutors say the men pistol-whipped and tased a cash-for-crypto dealer, then raided his home. One is a fugitive believed to be in the UK."
+      "source": "The Block",
+      "title": "Wintermute joins Alpaca network to mint and redeem tokenized US equities 24/7",
+      "url": "https://www.theblock.co/news/business/2026-12-03-wintermute-joins-alpaca-network-to-mint-and-redeem-tokenized-us-equities-24-7-449634",
+      "pubDate": "Thu, 03 Dec 2026 14:05:02 +0000",
+      "summary": "Wintermute is expanding its role in tokenized equities with 24/7 minting and redemption through Alpaca's trading infrastructure."
     },
     {
-      "source": "Decrypt",
-      "title": "OpenAI\u2019s GPT-6.2 Astra Cracked the UK\u2019s Toughest Hacking Test in Five Hours for $50",
-      "url": "https://decrypt.co/384448/openai-gpt-6-2-astra-cracked-uk-toughest-hacking-test",
-      "pubDate": "Wed, 02 Dec 2026 22:46:05 +0000",
-      "summary": "The UK government\u2019s toughest simulated hacking challenge took five months to build. OpenAI\u2019s latest model beat it in just over five hours."
-    },
-    {
-      "source": "Decrypt",
-      "title": "NSA Urges Immediate Switch to Post-Quantum Cryptography After AI Discoveries",
-      "url": "https://decrypt.co/384450/nsa-urges-post-quantum-cryptography-ai-discoveries",
-      "pubDate": "Wed, 02 Dec 2026 22:16:02 +0000",
-      "summary": "The U.S. intelligence agency is accelerating its push for quantum-resistant security after AI companies privately disclosed cryptographic discoveries, though officials say existing encryption faces no immediate, widespread threat from AI."
+      "source": "The Block",
+      "title": "Lido expands into lending with checks for stolen crypto collateral",
+      "url": "https://www.theblock.co/news/defi/2026-12-03-lido-lend-checks-stolen-crypto-collateral-449643",
+      "pubDate": "Thu, 03 Dec 2026 14:00:00 +0000",
+      "summary": "Lido has launched a lending platform that aims to stop users from borrowing against stolen crypto and address liquidity risks."
     },
     {
       "source": "The Block",
@@ -118,24 +132,17 @@
     },
     {
       "source": "The Block",
-      "title": "Bitcoin OG miner addresses wake up from 17-year dormancy as analysts link activity to AI-quantum concerns",
+      "title": "Bitcoin OG addresses wake up from decade-plus dormancy as analysts link activity to AI-quantum concerns",
       "url": "https://www.theblock.co/news/defi/2026-12-03-bitcoin-og-miners-wake-up-from-17-year-dormancy-ai-quantum-449608",
       "pubDate": "Thu, 03 Dec 2026 09:55:28 +0000",
       "summary": "Analysts linked the wave of transfers to the ongoing discussions of a potential AI-quantum computing threat to crypto."
     },
     {
-      "source": "The Block",
-      "title": "Trump Media borrowed $450 million from Coinbase and Blockchain.com to pay off $883.5 million in debt: filing",
-      "url": "https://www.theblock.co/news/business/2026-12-03-trump-media-borrowed-450-million-from-coinbase-and-blockchain-com-to-pay-off-883-5-million-in-debt-filing-449605",
-      "pubDate": "Thu, 03 Dec 2026 06:54:20 +0000",
-      "summary": "The loan comes ahead of Trump Media's proposed all-stock merger with fusion energy company TAE Technologies."
-    },
-    {
-      "source": "The Block",
-      "title": "CryptoQuant warns of $50,000 bitcoin, OCC plans to examine World Liberty\u2019s USD1, and more",
-      "url": "https://www.theblock.co/newsletters/the-daily/2026-12-03-cryptoquant-50000-bitcoin-occ-world-liberty-usd1-more-crypto-news-449566",
-      "pubDate": "Thu, 03 Dec 2026 05:40:00 +0000",
-      "summary": "In today's newsletter, CryptoQuant warns of $50,000 bitcoin; OCC plans to examine World Liberty's USD1; and more."
+      "source": "CryptoSlate",
+      "title": "Why a stronger yen could put pressure on Bitcoin",
+      "url": "https://cryptoslate.com/why-a-stronger-yen-could-put-pressure-on-bitcoin/",
+      "pubDate": "Thu, 03 Dec 2026 13:10:03 +0000",
+      "summary": "A sharp yen rebound would raise the dollar cost of repaying unhedged yen debt and could push borrowers to sell assets for cash. Read the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
     },
     {
       "source": "CryptoSlate",
@@ -173,95 +180,46 @@
       "summary": "European banks report limited visibility into supplier plans, while Bitcoin\u2019s draft proposals leave open how to handle older coins. Read the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
     },
     {
-      "source": "CryptoSlate",
-      "title": "Ethereum could let 305,000 ETH leave staking each day under its next major upgrade",
-      "url": "https://cryptoslate.com/ethereum-could-let-305000-eth-leave-staking-each-day-under-its-next-major-upgrade/",
-      "pubDate": "Thu, 03 Dec 2026 08:40:02 +0000",
-      "summary": "The Dec. 15 Hoodi test includes a higher validator exit limit that could cut roughly a week from the queue for a comparable wave of new requests. Read the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+      "source": "CoinDesk",
+      "title": "Sequoia backs new crypto trading platform Twilight",
+      "url": "https://www.coindesk.com/business/2026/12/03/sequoia-backs-new-crypto-trading-platform-twilight",
+      "pubDate": "Thu, 03 Dec 2026 14:00:00 +0000",
+      "summary": ""
     },
     {
-      "source": "Bitcoin Magazine",
-      "title": "Strategy Stock Plunges 18% to Lowest Since Early 2024 as Bitcoin Crashes",
-      "url": "https://bitcoinmagazine.com/news/strategy-stock-plunges-18-bitcoin-crash",
-      "pubDate": "Thu, 03 Dec 2026 12:55:28 +0000",
-      "summary": "Bitcoin Magazine Strategy Stock Plunges 18% to Lowest Since Early 2024 as Bitcoin Crashes Strategy shares fell about 18% in premarket trading Thursday to a new 52-week low as bitcoin's crash left the company's 852,500 BTC worth roughly $20 billion less than it paid. This post Str"
-    },
-    {
-      "source": "Bitcoin Magazine",
-      "title": "Apple, Google and OpenAI Back NSA\u2019s Urgent Push for Post-Quantum Encryption",
-      "url": "https://bitcoinmagazine.com/news/tech-giants-back-nsa-post-quantum-push",
-      "pubDate": "Thu, 03 Dec 2026 12:46:07 +0000",
-      "summary": "Bitcoin Magazine Apple, Google and OpenAI Back NSA&#8217;s Urgent Push for Post-Quantum Encryption Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle backed a U.S. government call to move to post-quantum cryptography as soon as possible, renewing questions"
-    },
-    {
-      "source": "Bitcoin Magazine",
-      "title": "Bitcoin Price Crashes 15% to $50,800 as Quantum Fears Spread",
-      "url": "https://bitcoinmagazine.com/markets/bitcoin-price-crashes-quantum-fears",
-      "pubDate": "Thu, 03 Dec 2026 12:41:09 +0000",
-      "summary": "Bitcoin Magazine Bitcoin Price Crashes 15% to $50,800 as Quantum Fears Spread The bitcoin price crashed about 15% to its lowest level since August 2024 on Thursday after U.S. security agencies and Big Tech urged a fast move to post-quantum cryptography. This post Bitcoin Price Cr"
-    },
-    {
-      "source": "Bitcoin Magazine",
-      "title": "Fundstrat\u2019s Sean Farrell BTC Market Outlook: \u201cI Don\u2019t Want to be a Late Bear\u201d",
-      "url": "https://bitcoinmagazine.com/videos/fundstrats-sean-farrell-btc-market-outlook-i-dont-want-to-be-a-late-bear",
-      "pubDate": "Wed, 02 Dec 2026 23:00:15 +0000",
-      "summary": "&#9654;Bitcoin Magazine Fundstrat\u2019s Sean Farrell BTC Market Outlook: \u201cI Don\u2019t Want to be a Late Bear\u201d Why did Bitcoin fall so hard in November? This post Fundstrat\u2019s Sean Farrell BTC Market Outlook: \u201cI Don\u2019t Want to be a Late Bear\u201d first appeared on Bitcoin Magazine and is writte"
-    },
-    {
-      "source": "Bitcoin Magazine",
-      "title": "Redstone\u2019s Marcin Ka\u017amierczak: Wall St. Moving On-Chain Starts With Bitcoin",
-      "url": "https://bitcoinmagazine.com/videos/redstones-marcin-kazmierczak-wall-st-moving-on-chain-starts-with-bitcoin",
-      "pubDate": "Wed, 02 Dec 2026 22:09:30 +0000",
-      "summary": "&#9654;Bitcoin Magazine Redstone\u2019s Marcin Ka\u017amierczak: Wall St. Moving On-Chain Starts With Bitcoin DTCC, BlackRock and Nasdaq are all moving assets on-chain. This post Redstone\u2019s Marcin Ka\u017amierczak: Wall St. Moving On-Chain Starts With Bitcoin first appeared on Bitcoin Magazine "
-    },
-    {
-      "source": "Bitcoin Magazine",
-      "title": "FBI Warns Fake European Investors Are Draining Startups\u2019 Crypto",
-      "url": "https://bitcoinmagazine.com/news/fbi-fake-european-investors-startups",
-      "pubDate": "Wed, 02 Dec 2026 21:50:00 +0000",
-      "summary": "Bitcoin Magazine FBI Warns Fake European Investors Are Draining Startups&#8217; Crypto The FBI said scammers posing as European venture capitalists are courting U.S. tech startups for months, then demanding proof of crypto collateral worth at least 10% of the deal and stealing th"
+      "source": "CoinDesk",
+      "title": "Polygon brings payments to rival Base, even though its POL token gets no fees",
+      "url": "https://www.coindesk.com/business/2026/12/03/polygon-brings-payments-to-rival-base-even-though-its-pol-token-gets-no-fees",
+      "pubDate": "Thu, 03 Dec 2026 13:45:02 +0000",
+      "summary": ""
     },
     {
       "source": "CoinDesk",
       "title": "As bitcoin wilts, there\u2019s one crypto-market sector that\u2019s forging ahead",
       "url": "https://www.coindesk.com/daybook-us/2026/12/03/as-bitcoin-wilts-there-s-one-crypto-market-sector-that-s-forging-ahead",
       "pubDate": "Thu, 03 Dec 2026 12:38:49 +0000",
-      "summary": "Your day-ahead look for Dec. 3, 2026"
+      "summary": ""
     },
     {
       "source": "CoinDesk",
       "title": "Zcash moves closer to quantum-safe transactions with new upgrade targeted in weeks",
       "url": "https://www.coindesk.com/tech/2026/12/03/zcash-developers-line-up-quantum-resistant-upgrades-as-nsa-urges-faster-shift",
       "pubDate": "Thu, 03 Dec 2026 12:10:56 +0000",
-      "summary": "Zcash developers say their new quantum-resistant signature system can approve transactions on a hardware wallet in just 24 seconds, compared with nearly 11 minutes for an existing alternative. They aim to bring it to the network within weeks, as U.S. officials urge faster prepara"
+      "summary": ""
     },
     {
       "source": "CoinDesk",
       "title": "Bitcoin sinks to lowest since 2024 as NSA and Cloudflare warnings stoke cryptography fears",
       "url": "https://www.coindesk.com/markets/2026/12/03/bitcoin-sinks-to-lowest-since-2024-as-nsa-and-cloudflare-warnings-stoke-cryptography-fears",
       "pubDate": "Thu, 03 Dec 2026 11:48:26 +0000",
-      "summary": "Bitcoin (BTC) has slumped 9.8% since midnight UTC to $53,100 after hitting the lowest level since August 2024 as concerns over the cryptography securing crypto grow."
+      "summary": ""
     },
     {
       "source": "CoinDesk",
       "title": "South Korea delays crypto income tax for fourth time",
       "url": "https://www.coindesk.com/business/2026/12/03/south-korea-delays-crypto-income-tax-for-fourth-time",
       "pubDate": "Thu, 03 Dec 2026 11:18:48 +0000",
-      "summary": "Investors have two more tax-free years and a new rule letting them carry annual net losses forward for three years once the 22% levy takes effect in 2029."
-    },
-    {
-      "source": "CoinDesk",
-      "title": "U.S. government urges faster move to quantum-resistant encryption, bitcoin crashes to $52,000",
-      "url": "https://www.coindesk.com/markets/2026/12/03/u-s-government-urges-faster-move-to-quantum-resistant-encryption-bitcoin-crashes-to-usd52-000",
-      "pubDate": "Thu, 03 Dec 2026 10:27:34 +0000",
-      "summary": "Prominent industry participants such as Hunter Beast and Bit Paynet said they sold some of their BTC holdings."
-    },
-    {
-      "source": "CoinDesk",
-      "title": "Live updates: Bitcoin nosedives below $53,000 as U.S. issues quantum warning",
-      "url": "https://www.coindesk.com/markets/2026/12/03/live-updates-bitcoin-nosedives-below-usd53-000-as-quantum-fears-grip-crypto",
-      "pubDate": "Thu, 03 Dec 2026 10:00:49 +0000",
-      "summary": "More than $1.4 billion in leveraged bets were wiped out after an NSA warning about AI-found cryptography flaws and moves from Satoshi-era wallets rattled traders."
+      "summary": ""
     }
   ]
 }
