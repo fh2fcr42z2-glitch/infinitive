@@ -1,1 +1,225 @@
-PLACEHOLDER
+{
+  "asof": "2026-12-03T20:02:07Z",
+  "stamp": "NEWS HUB. Headlines only. Not a ticket. DO NOT BUY from a headline.",
+  "feeds": [
+    "CoinTelegraph https://cointelegraph.com/rss",
+    "Decrypt https://decrypt.co/feed",
+    "The Block https://www.theblock.co/rss.xml",
+    "CryptoSlate https://cryptoslate.com/feed/",
+    "Bitcoin Magazine https://bitcoinmagazine.com/.rss/full/",
+    "CoinDesk https://www.coindesk.com/arc/outboundfeeds/rss",
+    "Rekt https://rekt.news"
+  ],
+  "items": [
+    {
+      "source": "CoinTelegraph",
+      "title": "Crypto stocks plunge as cybersecurity shares rally on AI security fears",
+      "url": "https://cointelegraph.com/news/crypto-stocks-plunge-cybersecurity-shares-rally-ai-security-fears",
+      "pubDate": "Thu, 03 Dec 2026 18:49:01 +0000",
+      "summary": "Crypto stocks fell sharply while cybersecurity and quantum computing shares rallied as investors weighed the security risks posed by advances in AI."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Trump Media reveals Bitcoin loan terms as sell-off pressures collateral",
+      "url": "https://cointelegraph.com/news/trump-media-reveals-bitcoin-backed-loan-terms-as-btc-plunges-12",
+      "pubDate": "Thu, 03 Dec 2026 18:06:57 +0000",
+      "summary": "The company disclosed Coinbase and Blockchain.com as the lenders behind its Bitcoin-backed financing amid a sell-off that is putting its collateral under pressure."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Who gets paid when stablecoins reach Jamaica?",
+      "url": "https://cointelegraph.com/news/who-gets-paid-when-stablecoins-reach-jamaica",
+      "pubDate": "Thu, 03 Dec 2026 17:21:49 +0000",
+      "summary": "Stablecoins can make it cheaper to send money home. For families in Jamaica, the savings could come down to the exchange rate and the fee to cash out."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Bitcoin bounces 8% from $50.7K low as analyst lays out key support levels",
+      "url": "https://cointelegraph.com/markets/bitcoin-bounces-50k-analyst-lays-out-key-support-levels",
+      "pubDate": "Thu, 03 Dec 2026 16:54:43 +0000",
+      "summary": "Selling pressure on Bitcoin eased after Thursday s Wall Street open, allowing BTC/USD to return to $55,000 following a drop to 28-month lows."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Sky co-founder resigns as foundation director after liquidity crunch",
+      "url": "https://cointelegraph.com/news/sky-co-founder-steps-down-foundation-director-liquidity-crisis",
+      "pubDate": "Thu, 03 Dec 2026 14:19:39 +0000",
+      "summary": "Rune Christensen is moving into an advisory role after acknowledging that his borrowing made it harder for depositors to withdraw funds."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Crypto teams set timelines for quantum defenses after NSA warning",
+      "url": "https://cointelegraph.com/news/crypto-protocols-accelerate-post-quantum-upgrades-nsa-warning",
+      "pubDate": "Thu, 03 Dec 2026 13:46:01 +0000",
+      "summary": "Solana is targeting March 2027 for quantum-resistant recovery keys, while Injective plans to adopt NIST-standardized, lattice-based cryptography."
+    },
+    {
+      "source": "Decrypt",
+      "title": "Elon Musk Says Bitcoin Is 'Safe for Now': What Does That Mean Exactly?",
+      "url": "https://decrypt.co/384526/elon-musk-bitcoin-safe-for-now-what-does-that-mean-exactly",
+      "pubDate": "Thu, 03 Dec 2026 19:38:02 +0000",
+      "summary": "A cryptic tweet from Elon Musk followed warnings from the U.S. government and tech giants about cryptography. Here's what is known about the potential threat to Bitcoin and its security."
+    },
+    {
+      "source": "Decrypt",
+      "title": "What Is Lattice-Based Cryptography? Inside Post-Quantum Security",
+      "url": "https://decrypt.co/resources/what-is-lattice-based-cryptography-inside-post-quantum-security",
+      "pubDate": "Thu, 03 Dec 2026 18:36:02 +0000",
+      "summary": "Lattice-based cryptography underpins new standards built to resist quantum computers. Here's how it works and why AI put it in the spotlight."
+    },
+    {
+      "source": "Decrypt",
+      "title": "Satoshi-Era Bitcoin Stirs: Oldest-Ever Dormant Coins Move as Market Panics",
+      "url": "https://decrypt.co/384507/satoshi-era-bitcoin-stirs-oldest-ever-dormant-coins-move",
+      "pubDate": "Thu, 03 Dec 2026 18:04:54 +0000",
+      "summary": "Early Bitcoin mining rewards worth $47 million moved Thursday, but Galaxy Research identified a common link among the wallets that has nothing to do with advances in AI."
+    },
+    {
+      "source": "Decrypt",
+      "title": "Bitcoin Crashes to Two-Year Low: It s Not Just AI and Quantum Fears",
+      "url": "https://decrypt.co/384492/bitcoin-price-crashes-two-year-low-ai-quantum-fears",
+      "pubDate": "Thu, 03 Dec 2026 16:58:47 +0000",
+      "summary": "Bitcoin is suffering its sharpest daily sell-off in four years, breaking a historically significant support zone even as long-term holders accumulate at levels not seen since the FTX collapse."
+    },
+    {
+      "source": "Decrypt",
+      "title": "This Week, Crypto Remembered What Its Name Means",
+      "url": "https://decrypt.co/384485/this-week-crypto-remembered-what-its-name-means",
+      "pubDate": "Thu, 03 Dec 2026 16:31:02 +0000",
+      "summary": "StarkWare CEO Eli Ben-Sasson on what Anthropic's lattice research and the NSA's warning mean for the field crypto is named after."
+    },
+    {
+      "source": "Decrypt",
+      "title": "Polygon Brings Its Cross-Border Payments Stack to Coinbase s Base",
+      "url": "https://decrypt.co/384023/polygon-cross-border-payments-stack-coinbase-base",
+      "pubDate": "Thu, 03 Dec 2026 14:01:03 +0000",
+      "summary": "Businesses paying sellers abroad can now send USDC on Base or deliver local currency to bank accounts through a single integration, as Polygon extends its payments platform to the Coinbase-incubated network."
+    },
+    {
+      "source": "The Block",
+      "title": "No need to panic : CZ, Saylor and crypto leaders push back against post-quantum fears as bitcoin tumbles",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-03-cz-saylor-crypto-leaders-push-back-post-quantum-fears-bitcoin-449700",
+      "pubDate": "Thu, 03 Dec 2026 17:56:30 +0000",
+      "summary": "Bitcoin fell 15% after an NSA post-quantum cryptography warning. Saylor, CZ, the Winklevoss twins say it's a call to prepare, not a breach."
+    },
+    {
+      "source": "The Block",
+      "title": "SEC Chair Atkins signals broader tokenized securities rulemaking in coming months",
+      "url": "https://www.theblock.co/news/regulation/2026-12-03-sec-chair-atkins-signals-broader-tokenized-securities-rulemaking-in-coming-months-449709",
+      "pubDate": "Thu, 03 Dec 2026 17:50:49 +0000",
+      "summary": "SEC Chair Paul Atkins has signalled that his agency is preparing to advance broader rulemaking for tokenized securities."
+    },
+    {
+      "source": "The Block",
+      "title": "StarkWare pitches quantum-resistant vault to replace Ethereum as Starknet s settlement layer",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-03-starkware-pitches-quantum-resistant-vault-replace-ethereum-starknets-settlement-layer-449655",
+      "pubDate": "Thu, 03 Dec 2026 16:30:00 +0000",
+      "summary": "Starknet would continue to run its apps, with STRK serving as the only token across both layers."
+    },
+    {
+      "source": "The Block",
+      "title": "Sky co-founder Rune Christensen resigns from foundation board, stays on as advisor",
+      "url": "https://www.theblock.co/news/defi/2026-12-03-sky-co-founder-rune-christensen-resigns-from-foundation-board-stays-on-advisor-449690",
+      "pubDate": "Thu, 03 Dec 2026 16:14:36 +0000",
+      "summary": "Sky co-founder Rune Christensen resigned from the Sky Frontier Foundation board but will remain an advisor."
+    },
+    {
+      "source": "The Block",
+      "title": "Tokenized Gold Keeps Adding Ounces as the Price Falls",
+      "url": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-03-tokenized-gold-keeps-adding-ounces-price-falls-448304",
+      "pubDate": "Thu, 03 Dec 2026 16:00:00 +0000",
+      "summary": "OKXICE Opens for Trading OKXICE, the JV between OKX and Intercontinental Exchange, opened round-the-clock trading of tokenized U.S. stocks to eligible U.S. investors on Nov 23. Six stocks are currently live with another 113 confirmed..."
+    },
+    {
+      "source": "The Block",
+      "title": "Figure stock trades at 40% discount to fintech peers, William Blair says in Outperform initiation",
+      "url": "https://www.theblock.co/news/business/2026-12-03-william-blair-initiates-figure-technology-figr-outperform-35-target-449670",
+      "pubDate": "Thu, 03 Dec 2026 15:43:24 +0000",
+      "summary": "William Blair initiated Figure at Outperform, citing its Provenance blockchain, Connect channel growth and a 40% discount to fintech peers."
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "AI is exposing embarrassing mistakes in the tests designed to measure its intelligence",
+      "url": "https://cryptoslate.com/ai-is-exposing-embarrassing-mistakes-in-the-tests-designed-to-measure-its-intelligence/",
+      "pubDate": "Thu, 03 Dec 2026 19:00:12 +0000",
+      "summary": "A University of Colorado Boulder preprint examined 69 unanimous disagreements with the MMLU answer key and left six unresolved. Read the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The..."
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "An AI trained on 168,000 surgeries just outperformed doctors at a critical medical task",
+      "url": "https://cryptoslate.com/an-ai-trained-on-168000-surgeries-just-outperformed-doctors-at-a-critical-medical-task/",
+      "pubDate": "Thu, 03 Dec 2026 17:40:25 +0000",
+      "summary": "ORacle's average forecast error was 13.3%, compared with 18.3% for anesthesiologists across 192 scenarios from recorded surgeries. Read the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get..."
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "Cloudflare rockets 17% as Adam Back refutes Bitcoin investors fears of an impending cryptography breakthrough",
+      "url": "https://cryptoslate.com/cloudflare-rockets-17-as-adam-back-refutes-bitcoin-investors-fears-of-an-impending-cryptography-breakthrough/",
+      "pubDate": "Thu, 03 Dec 2026 17:14:38 +0000",
+      "summary": "Back said readers misread an older table. US agencies urged faster upgrades while assessing no immediate and widespread threat to the cryptography at issue. Read the full story on CryptoSlateUnderstand the crypto stories that matter and..."
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "Bitcoin wallet recovery could become easier without changing a single network rule",
+      "url": "https://cryptoslate.com/bitcoin-wallet-recovery-could-become-easier-without-changing-a-single-network-rule/",
+      "pubDate": "Thu, 03 Dec 2026 16:30:33 +0000",
+      "summary": "A Dec. 1 proposal shows how a shared format could make equivalent multisig backups easier to compare during a restore. Read the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst..."
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "FDIC chair asks who pays to wind down an uninsured bank that issues stablecoins",
+      "url": "https://cryptoslate.com/fdic-chair-asks-who-pays-to-wind-down-an-uninsured-bank-that-issues-stablecoins/",
+      "pubDate": "Thu, 03 Dec 2026 15:10:08 +0000",
+      "summary": "FDIC Chair Travis Hill says the GENIUS Act leaves open who funds the wind-down of an uninsured national bank that issues stablecoins. Read the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next...."
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "CME Bitcoin futures open interest hit a three-year low as offshore positions swelled",
+      "url": "https://cryptoslate.com/cme-bitcoin-futures-open-interest-hit-a-three-year-low-as-offshore-positions-swelled/",
+      "pubDate": "Thu, 03 Dec 2026 14:10:06 +0000",
+      "summary": "Open interest grew just 4.2% across the remaining venues in Bitfinex s November 24 to December 2 comparison. Read the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+    },
+    {
+      "source": "CoinDesk",
+      "title": "CFTC proposes new protections for retail investors as it embraces prediction markets",
+      "url": "https://www.coindesk.com/policy/2026/12/03/cftc-proposes-new-protections-for-retail-investors-as-it-embraces-prediction-markets",
+      "pubDate": "Thu, 03 Dec 2026 18:27:37 +0000",
+      "summary": "The U.S. derivatives regulator has historically only dealt with institutions but is now proposing protections for regular people's direct financial exposure."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Bitcoin slid on a cryptography warning that never said which systems were at risk",
+      "url": "https://www.coindesk.com/business/2026/12/03/bitcoin-slid-on-a-cryptography-warning-that-never-said-which-systems-were-at-risk",
+      "pubDate": "Thu, 03 Dec 2026 17:03:38 +0000",
+      "summary": "Cryptographers and industry leaders emphasized that blockchain assets face no immediate threat, viewing Thursday's selloff as an overreaction."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Crypto for Advisors: Crypto markets priced Anthropic before Wall Street did",
+      "url": "https://www.coindesk.com/coindesk-indices/2026/12/03/crypto-for-advisors-crypto-markets-priced-anthropic-before-wall-street-did",
+      "pubDate": "Thu, 03 Dec 2026 16:00:00 +0000",
+      "summary": ""
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Bitcoin's quantum fears are getting ahead of the evidence: Longtime cypherpunk Jameson Lopp",
+      "url": "https://www.coindesk.com/tech/2026/12/03/bitcoin-s-quantum-fears-are-getting-ahead-of-the-evidence-casa-s-jameson-lopp-says",
+      "pubDate": "Thu, 03 Dec 2026 15:26:36 +0000",
+      "summary": "The Bitcoin security advocate says AI may accelerate cryptographic breakthroughs, but he cautioned against buying into unproven claims."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Saylor's Strategy has the cash to survive bitcoin's plunge, but the real test comes in September 2027",
+      "url": "https://www.coindesk.com/markets/2026/12/03/saylor-s-strategy-is-feeling-the-heat-but-its-real-test-comes-in-september-2027",
+      "pubDate": "Thu, 03 Dec 2026 14:32:11 +0000",
+      "summary": "The company s $4.5 billion cash reserve can cover the potential payout, but a weak share price could make early repayment more attractive to bondholders."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Sequoia backs new crypto trading tech platform Twilight",
+      "url": "https://www.coindesk.com/business/2026/12/03/sequoia-backs-new-crypto-trading-platform-twilight",
+      "pubDate": "Thu, 03 Dec 2026 14:00:00 +0000",
+      "summary": "The new cryptocurrency market infrastructure play built by the former CTO of Brevan Howard Digital, has emerged from stealth with $5.3 million."
+    }
+  ]
+}
