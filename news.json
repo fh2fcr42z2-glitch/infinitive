@@ -1,1 +1,29 @@
-PLACEHOLDER_TO_BE_REPLACED
+{
+  "asof": "2026-12-04T17:03:56Z",
+  "stamp": "NEWS HUB. Headlines only. Not a ticket. DO NOT BUY from a headline.",
+  "feeds": [
+    "CoinTelegraph https://cointelegraph.com/rss",
+    "Decrypt https://decrypt.co/feed",
+    "The Block https://www.theblock.co/rss.xml",
+    "CryptoSlate https://cryptoslate.com/feed/",
+    "Bitcoin Magazine https://bitcoinmagazine.com/.rss/full/",
+    "CoinDesk https://www.coindesk.com/arc/outboundfeeds/rss",
+    "Rekt https://rekt.news"
+  ],
+  "items": [
+    {
+      "source": "CoinTelegraph",
+      "title": "Espresso clocks 17-second average in quantum-resistant Bitcoin test",
+      "url": "https://cointelegraph.com/news/espresso-clocks-average-quantum-resistant-bitcoin-test",
+      "pubDate": "Fri, 04 Dec 2026 16:00:00 +0000",
+      "summary": "Across five MacBook Pro tests, Espresso timed only the puzzle-solving step for spending protected Bitcoin, excluding final signing and confirmation."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Hyperliquid's post-quantum technical proposal expected in Q1 2027",
+      "url": "https://cointelegraph.com/news/hyperliquid-post-quantum-technical-proposal-q1-2027",
+      "pubDate": "Fri, 04 Dec 2026 13:49:00 +0000",
+      "summary": "Hyperliquid is the latest crypto protocol to accelerate its post-quantum security shift after warnings from US security agencies about AI's emerging threat to encryption systems."
+    }
+  ]
+}
