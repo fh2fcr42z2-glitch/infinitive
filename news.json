@@ -1,5 +1,5 @@
 {
-  "asof": "2026-12-04T04:02:00Z",
+  "asof": "2026-12-04T04:03:19Z",
   "stamp": "NEWS HUB. Headlines only. Not a ticket. DO NOT BUY from a headline.",
   "feeds": [
     "CoinTelegraph https://cointelegraph.com/rss",
@@ -11,47 +11,23 @@
     "Rekt https://rekt.news"
   ],
   "items": [
-    {
-      "source": "CoinTelegraph",
-      "title": "Trump signs law making data centers pay their own grid costs",
-      "url": "https://cointelegraph.com/news/trump-signs-law-making-data-centers-pay-their-own-grid-costs",
-      "pubDate": "Fri, 04 Dec 2026 00:37:19 +0000",
-      "summary": "The law covers AI data centers and crypto mining sites and follows a pledge from Big Tech firms in March to cover the cost of their energy demands."
-    },
-    {
-      "source": "CoinTelegraph",
-      "title": "Metaplanet expands to US and plunges 15%, Nvidia's Chinese chips: Asia Express",
-      "url": "https://cointelegraph.com/magazine/metaplanet-expands-to-us-and-plunges-15-nvidias-chinese-chips-asia-express",
-      "pubDate": "Thu, 03 Dec 2026 22:27:13 +0000",
-      "summary": "Japan's Metaplanet launched a subsidiary in the US just as Bitcoin crashed to new lows. Nvidia boss tells Senators he believes its chips are being smuggled into China."
-    },
-    {
-      "source": "CoinTelegraph",
-      "title": "Here's what happened in crypto today",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
-      "pubDate": "Thu, 03 Dec 2026 22:21:25 +0000",
-      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
-    },
-    {
-      "source": "CoinTelegraph",
-      "title": "Upbit parent co-founder tenders resignation over regulatory hurdles",
-      "url": "https://cointelegraph.com/news/upbit-parent-cofounder-tenders-resignation-regulatory-hurdles",
-      "pubDate": "Thu, 03 Dec 2026 22:10:02 +0000",
-      "summary": "Dunamu's Kim Hyung-nyon cited excessive regulation and delays in the company's planned merger as reasons for submitting his resignation."
-    },
-    {
-      "source": "CoinTelegraph",
-      "title": "STRK jumps over 40% as Starknet unveils quantum-resistant L1 plans, adds Nikita Bier",
-      "url": "https://cointelegraph.com/news/strk-jumps-starknet-quantum-resistant-l1-nikita-bier",
-      "pubDate": "Thu, 03 Dec 2026 21:58:24 +0000",
-      "summary": "Starknet targets a Q1 2027 mainnet launch for its quantum-resistant L1."
-    },
-    {
-      "source": "CoinTelegraph",
-      "title": "Coinbase declares Code Red as quantum fears could reshape crypto investing",
-      "url": "https://cointelegraph.com/news/coinbase-declares-code-red-speed-up-quantum-security-upgrades",
-      "pubDate": "Thu, 03 Dec 2026 21:09:19 +0000",
-      "summary": "Coinbase is accelerating quantum security upgrades."
-    }
+    {"source": "CoinTelegraph", "title": "Trump signs law making data centers pay their own grid costs", "url": "https://cointelegraph.com/news/trump-signs-law-making-data-centers-pay-their-own-grid-costs", "pubDate": "Fri, 04 Dec 2026 00:37:19 +0000", "summary": "The law covers AI data centers and crypto mining sites."},
+    {"source": "CoinTelegraph", "title": "STRK jumps over 40% as Starknet unveils quantum-resistant L1 plans", "url": "https://cointelegraph.com/news/strk-jumps-starknet-quantum-resistant-l1-nikita-bier", "pubDate": "Thu, 03 Dec 2026 21:58:24 +0000", "summary": "Starknet targets Q1 2027 mainnet for quantum-resistant L1."},
+    {"source": "CoinTelegraph", "title": "Coinbase declares Code Red as quantum fears could reshape crypto investing", "url": "https://cointelegraph.com/news/coinbase-declares-code-red-speed-up-quantum-security-upgrades", "pubDate": "Thu, 03 Dec 2026 21:09:19 +0000", "summary": "Coinbase accelerating quantum security upgrades."},
+    {"source": "Decrypt", "title": "Your Coins Are Fine? OpenAI and Anthropic Haven't Broken RSA Encryption: Report", "url": "https://decrypt.co/384540/your-coins-are-fine-openai-anthropic-havent-broken-encryption", "pubDate": "Thu, 03 Dec 2026 22:06:03 +0000", "summary": "RSA-2048 remains intact according to briefed people."},
+    {"source": "Decrypt", "title": "Code Red: Coinbase CEO Orders Employees to Accelerate Post-Quantum Protections", "url": "https://decrypt.co/384535/code-red-coinbase-ceo-orders-employees-accelerate-post-quantum", "pubDate": "Thu, 03 Dec 2026 21:16:02 +0000", "summary": "Coinbase making quantum-resistant security top priority."},
+    {"source": "Decrypt", "title": "Zcash Pumps as Bitcoin Crashes, With a Quantum-Safe Upgrade Due in Weeks", "url": "https://decrypt.co/384534/zcash-pumps-bitcoin-crashes-quantum-safe-upgrade", "pubDate": "Thu, 03 Dec 2026 20:36:28 +0000", "summary": "ZEC up as Bitcoin plunged."},
+    {"source": "The Block", "title": "Mark Cuban says BTC and most of crypto have lost their way", "url": "https://www.theblock.co/news/markets/2026-12-03-mark-cuban-says-bitcoin-crypto-lost-their-way-449720", "pubDate": "Thu, 03 Dec 2026 22:13:44 +0000", "summary": "Crypto dominated by DeFi, speculation and memecoins."},
+    {"source": "The Block", "title": "JPMorgan says bitcoin short covering has begun after extreme bearish positioning", "url": "https://www.theblock.co/news/markets/2026-12-03-jpmorgan-bitcoin-short-covering-after-extreme-bearish-positioning-449739", "pubDate": "Thu, 03 Dec 2026 20:46:17 +0000", "summary": "Short covering could help bitcoin recover."},
+    {"source": "CryptoSlate", "title": "ApeChain remains halted nearly 24 hours after exploit as KuCoin suspends ApeCoin transfers", "url": "https://cryptoslate.com/apechain-remains-halted-nearly-24-hours-after-exploit/", "pubDate": "Thu, 03 Dec 2026 21:15:00 +0000", "summary": "ApeChain halted after exploit. KuCoin suspends transfers."},
+    {"source": "CryptoSlate", "title": "South Korea delays its 22% crypto tax until 2029 but transaction reporting starts in 2027", "url": "https://cryptoslate.com/south-korea-delays-its-22-crypto-tax-until-2029-but-transaction-reporting-starts-in-2027/", "pubDate": "Fri, 04 Dec 2026 02:10:59 +0000", "summary": "Tax delayed to 2029, reporting from 2027."},
+    {"source": "CoinDesk", "title": "Bitcoin Core developers promise quantum fix proposals by end of January 2027", "url": "https://www.coindesk.com/markets/2026/12/03/bitcoin-core-developers-promise-quantum-fix-proposals-by-end-january-2027", "pubDate": "Thu, 03 Dec 2026 21:42:27 +0000", "summary": "Post-quantum signatures top priority."},
+    {"source": "CoinDesk", "title": "Bitcoin slid on a cryptography warning that never said which systems were at risk", "url": "https://www.coindesk.com/business/2026/12/03/bitcoin-slid-on-a-cryptography-warning-that-never-said-which-systems-were-at-risk", "pubDate": "Thu, 03 Dec 2026 17:03:38 +0000", "summary": "Selloff viewed as overreaction; no immediate threat."},
+    {"source": "CoinDesk", "title": "Saylor's Strategy has the cash to survive bitcoin's plunge, but the real test comes in September 2027", "url": "https://www.coindesk.com/markets/2026/12/03/saylor-s-strategy-is-feeling-the-heat-but-its-real-test-comes-in-september-2027", "pubDate": "Thu, 03 Dec 2026 14:32:11 +0000", "summary": "$4.5B cash reserve can cover potential payout."},
+    {"source": "CoinTelegraph", "title": "Metaplanet expands to US and plunges 15%", "url": "https://cointelegraph.com/magazine/metaplanet-expands-to-us-and-plunges-15-nvidias-chinese-chips-asia-express", "pubDate": "Thu, 03 Dec 2026 22:27:13 +0000", "summary": "Japan's Metaplanet launched US subsidiary as Bitcoin crashed."},
+    {"source": "Decrypt", "title": "Quantum computing fears hit crypto markets", "url": "https://decrypt.co/384534/zcash-pumps-bitcoin-crashes-quantum-safe-upgrade", "pubDate": "Thu, 03 Dec 2026 20:36:28 +0000", "summary": "Bitcoin crashed on quantum concerns."},
+    {"source": "The Block", "title": "Crypto markets react to quantum computing discussions", "url": "https://www.theblock.co/news/markets/2026-12-03-jpmorgan-bitcoin-short-covering-after-extreme-bearish-positioning-449739", "pubDate": "Thu, 03 Dec 2026 20:46:17 +0000", "summary": "Bearish positioning extreme."},
+    {"source": "CryptoSlate", "title": "Exploit on ApeChain leads to halt", "url": "https://cryptoslate.com/apechain-remains-halted-nearly-24-hours-after-exploit/", "pubDate": "Thu, 03 Dec 2026 21:15:00 +0000", "summary": "Chain halted after exploit."},
+    {"source": "CoinDesk", "title": "Post-quantum upgrades prioritized by Bitcoin developers", "url": "https://www.coindesk.com/markets/2026/12/03/bitcoin-core-developers-promise-quantum-fix-proposals-by-end-january-2027", "pubDate": "Thu, 03 Dec 2026 21:42:27 +0000", "summary": "Proposals by end of January 2027."}
   ]
 }
