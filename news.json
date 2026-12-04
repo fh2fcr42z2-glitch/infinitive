@@ -1,1 +1,57 @@
-PLACEHOLDER
+{
+  "asof": "2026-12-04T04:02:00Z",
+  "stamp": "NEWS HUB. Headlines only. Not a ticket. DO NOT BUY from a headline.",
+  "feeds": [
+    "CoinTelegraph https://cointelegraph.com/rss",
+    "Decrypt https://decrypt.co/feed",
+    "The Block https://www.theblock.co/rss.xml",
+    "CryptoSlate https://cryptoslate.com/feed/",
+    "Bitcoin Magazine https://bitcoinmagazine.com/.rss/full/",
+    "CoinDesk https://www.coindesk.com/arc/outboundfeeds/rss",
+    "Rekt https://rekt.news"
+  ],
+  "items": [
+    {
+      "source": "CoinTelegraph",
+      "title": "Trump signs law making data centers pay their own grid costs",
+      "url": "https://cointelegraph.com/news/trump-signs-law-making-data-centers-pay-their-own-grid-costs",
+      "pubDate": "Fri, 04 Dec 2026 00:37:19 +0000",
+      "summary": "The law covers AI data centers and crypto mining sites and follows a pledge from Big Tech firms in March to cover the cost of their energy demands."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Metaplanet expands to US and plunges 15%, Nvidia's Chinese chips: Asia Express",
+      "url": "https://cointelegraph.com/magazine/metaplanet-expands-to-us-and-plunges-15-nvidias-chinese-chips-asia-express",
+      "pubDate": "Thu, 03 Dec 2026 22:27:13 +0000",
+      "summary": "Japan's Metaplanet launched a subsidiary in the US just as Bitcoin crashed to new lows. Nvidia boss tells Senators he believes its chips are being smuggled into China."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Here's what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
+      "pubDate": "Thu, 03 Dec 2026 22:21:25 +0000",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Upbit parent co-founder tenders resignation over regulatory hurdles",
+      "url": "https://cointelegraph.com/news/upbit-parent-cofounder-tenders-resignation-regulatory-hurdles",
+      "pubDate": "Thu, 03 Dec 2026 22:10:02 +0000",
+      "summary": "Dunamu's Kim Hyung-nyon cited excessive regulation and delays in the company's planned merger as reasons for submitting his resignation."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "STRK jumps over 40% as Starknet unveils quantum-resistant L1 plans, adds Nikita Bier",
+      "url": "https://cointelegraph.com/news/strk-jumps-starknet-quantum-resistant-l1-nikita-bier",
+      "pubDate": "Thu, 03 Dec 2026 21:58:24 +0000",
+      "summary": "Starknet targets a Q1 2027 mainnet launch for its quantum-resistant L1."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Coinbase declares Code Red as quantum fears could reshape crypto investing",
+      "url": "https://cointelegraph.com/news/coinbase-declares-code-red-speed-up-quantum-security-upgrades",
+      "pubDate": "Thu, 03 Dec 2026 21:09:19 +0000",
+      "summary": "Coinbase is accelerating quantum security upgrades."
+    }
+  ]
+}
