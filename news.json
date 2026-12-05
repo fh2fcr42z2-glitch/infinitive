@@ -10,5 +10,14 @@
     "CoinDesk https://www.coindesk.com/arc/outboundfeeds/rss",
     "Rekt https://rekt.news"
   ],
-  "items": []
+  "items": [
+    {"source": "CoinTelegraph", "title": "Why Metaplanet might sell Bitcoin to buy back its stock", "url": "https://cointelegraph.com/news/why-metaplanet-might-sell-bitcoin-to-buy-back-its-stock", "pubDate": "Fri, 04 Dec 2026 22:46:06 +0000", "summary": "Headline only."},
+    {"source": "CoinTelegraph", "title": "Bitcoin exchange inflows reach highest level since FTX collapse", "url": "https://cointelegraph.com/news/bitcoin-exchange-inflows-hit-four-year-high-investor-losses", "pubDate": "Fri, 04 Dec 2026 20:15:03 +0000", "summary": "Headline only."},
+    {"source": "Decrypt", "title": "Trump Media Could Get Rekt as Bitcoin Breaches Estimated Loan Liquidation Levels", "url": "https://decrypt.co/384617/trump-media-could-get-rekt-bitcoin-breaches-estimated-loan-liquidation", "pubDate": "Fri, 04 Dec 2026 22:06:02 +0000", "summary": "Bitcoin index fell below estimated liquidation."},
+    {"source": "Decrypt", "title": "Bitcoin Crashes Below $50K as Crypto Fear Hits Record Low", "url": "https://decrypt.co/384578/bitcoin-price-crashes-below-50k-crypto-fear-hits-record-low", "pubDate": "Fri, 04 Dec 2026 18:44:59 +0000", "summary": "Crypto winter deepens with quantum fears."},
+    {"source": "The Block", "title": "Bitcoin falls under $49,000", "url": "https://www.theblock.co/news/markets/bitcoin-falls-under-49000", "pubDate": "Fri, 04 Dec 2026 19:15:59 +0000", "summary": "Liquidations top $1B."},
+    {"source": "The Block", "title": "Bitget reports exploit on one of its trading pairs, pauses withdrawals", "url": "https://www.theblock.co/news/bitget-exploit-pauses-withdrawals", "pubDate": "Fri, 04 Dec 2026 18:00:00 +0000", "summary": "Exchange investigates potential vulnerability."},
+    {"source": "CryptoSlate", "title": "Bitcoin breaks below $50,000", "url": "https://cryptoslate.com/bitcoin-breaks-below-50000", "pubDate": "Fri, 04 Dec 2026 20:00:48 +0000", "summary": "Record capitulation."},
+    {"source": "CryptoSlate", "title": "Michael Saylor wants Bitcoin to permanently freeze lost coins in quantum security upgrade", "url": "https://cryptoslate.com/michael-saylor-wants-bitcoin-to-permanently-freeze-lost-coins-in-quantum-security-upgrade/", "pubDate": "Fri, 04 Dec 2026 20:30:40 +0000", "summary": "Quantum transition discussion."}
+  ]
 }
