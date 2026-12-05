@@ -1,1 +1,183 @@
-PLACEHOLDER
+{
+  "asof": "2026-12-05T00:03:10Z",
+  "stamp": "NEWS HUB. Headlines only. Not a ticket. DO NOT BUY from a headline.",
+  "feeds": [
+    "CoinTelegraph https://cointelegraph.com/rss",
+    "Decrypt https://decrypt.co/feed",
+    "The Block https://www.theblock.co/rss.xml",
+    "CryptoSlate https://cryptoslate.com/feed/",
+    "Bitcoin Magazine https://bitcoinmagazine.com/.rss/full/",
+    "CoinDesk https://www.coindesk.com/arc/outboundfeeds/rss",
+    "Rekt https://rekt.news"
+  ],
+  "items": [
+    {
+      "source": "CoinTelegraph",
+      "title": "Why Metaplanet might sell Bitcoin to buy back its stock",
+      "url": "https://cointelegraph.com/news/why-metaplanet-might-sell-bitcoin-to-buy-back-its-stock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Fri, 04 Dec 2026 22:46:06 +0000",
+      "summary": "Buying back discounted shares could leave Metaplanet with fewer coins in its treasury but more Bitcoin behind each remaining share."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Heres what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Fri, 04 Dec 2026 22:28:34 +0000",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "FinCEN delays MEXC transfer ban by 30 days as exchange seeks resolution",
+      "url": "https://cointelegraph.com/news/fincen-delays-mexc-transfer-ban-30-days-exchange-seeks-resolution?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Fri, 04 Dec 2026 21:48:33 +0000",
+      "summary": "The US Treasurys order restricting transfers involving MEXC will now take effect on Jan. 9, 2027, with all other provisions remaining unchanged."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Binance warns Chrome flaw could expose Android users saved passwords",
+      "url": "https://cointelegraph.com/news/binance-warns-chrome-flaw-could-expose-android-users-saved-passwords?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Fri, 04 Dec 2026 21:18:52 +0000",
+      "summary": "Binance urged Android users to update their software, warning that opening a malicious webpage could trigger a Chrome flaw unrelated to its systems."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Memecoins had to walk so tokenized RWAs could run: Solana exec",
+      "url": "https://cointelegraph.com/interview/memecoins-had-to-walk-so-tokenized-rwas-could-run-solana-exec?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Fri, 04 Dec 2026 20:39:45 +0000",
+      "summary": "Memecoin trading proved Solana could support institutional-scale activity, helping attract financial firms, says the Solana Foundations Nick Ducoff."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Bitcoin exchange inflows reach highest level since FTX collapse",
+      "url": "https://cointelegraph.com/news/bitcoin-exchange-inflows-hit-four-year-high-investor-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Fri, 04 Dec 2026 20:15:03 +0000",
+      "summary": "Bitcoin fell below $50,000 as exchange inflows surged and investors recorded $4 billion in losses amid quantum security fears."
+    },
+    {
+      "source": "Decrypt",
+      "title": "Trump Media Could Get Rekt as Bitcoin Breaches Estimated Loan Liquidation Levels",
+      "url": "https://decrypt.co/384617/trump-media-could-get-rekt-bitcoin-breaches-estimated-loan-liquidation",
+      "pubDate": "Fri, 04 Dec 2026 22:06:02 +0000",
+      "summary": "The Bitcoin index specified in Trump Medias loan agreement fell below an independently estimated liquidation range."
+    },
+    {
+      "source": "Decrypt",
+      "title": "CFTC Draws the Line on Sports Betting Contracts in New Prediction-Market Rule",
+      "url": "https://decrypt.co/384615/cftc-draws-line-sports-betting-contracts-prediction-market-rule",
+      "pubDate": "Fri, 04 Dec 2026 21:05:03 +0000",
+      "summary": "The final rule greenlights bets on game outcomes, scores and season stats as 'unlikely' to violate its public-interest standard, while flagging player-injury, officiating, in-game prop and youth-sports contracts as likely barred."
+    },
+    {
+      "source": "Decrypt",
+      "title": "Cathie Woods ARK Buys $37 Million in Crypto Stocks, Bitcoin ETF as Market Crashes",
+      "url": "https://decrypt.co/384602/cathie-woods-ark-buys-37-million-crypto-stocks-bitcoin-etf",
+      "pubDate": "Fri, 04 Dec 2026 20:06:06 +0000",
+      "summary": "ARK Invest bought the dip as Bitcoin fell below $50,000."
+    },
+    {
+      "source": "Decrypt",
+      "title": "Bitcoin Crashes Below $50K as Crypto Fear Hits Record Low: What's Next?",
+      "url": "https://decrypt.co/384578/bitcoin-price-crashes-below-50k-crypto-fear-hits-record-low",
+      "pubDate": "Fri, 04 Dec 2026 18:44:59 +0000",
+      "summary": "Bitcoin has lost more than 60% of its value since its all-time high, as cryptographic security fears and deteriorating macroeconomic conditions deepen an already brutal crypto winter."
+    },
+    {
+      "source": "Decrypt",
+      "title": "Bitcoin ETF Outflows Hit $1.2 Billion as Institutions Dump Holdings",
+      "url": "https://decrypt.co/384550/bitcoin-etf-outflows-hit-1-2-billion",
+      "pubDate": "Fri, 04 Dec 2026 17:30:00 +0000",
+      "summary": "Spot Bitcoin ETFs saw massive outflows amid the price drop."
+    },
+    {
+      "source": "Decrypt",
+      "title": "Ethereum Developers Prioritize Quantum Resistance Over Other Upgrades",
+      "url": "https://decrypt.co/384520/ethereum-quantum-resistance",
+      "pubDate": "Fri, 04 Dec 2026 16:15:00 +0000",
+      "summary": "ETH core devs shelve features to focus on quantum-safe signatures."
+    },
+    {
+      "source": "The Block",
+      "title": "Bitcoin falls under $49,000 for the first time since February 2024 as liquidations top $1 billion",
+      "url": "https://www.theblock.co/news/markets/2026-12-04-bitcoin-falls-under-49000-first-time-february-2024-liquidations-near-1-billion-450679",
+      "pubDate": "Fri, 04 Dec 2026 19:15:59 +0000",
+      "summary": "Bitcoin fell below $49,000 for the first time since February 2024, hitting $48,900 as quantum fears, $970 million in liquidations."
+    },
+    {
+      "source": "The Block",
+      "title": "Bitget reports exploit on one of its trading pairs, pauses withdrawals",
+      "url": "https://www.theblock.co/news/bitget-exploit-pauses-withdrawals",
+      "pubDate": "Fri, 04 Dec 2026 18:00:00 +0000",
+      "summary": "Exchange investigates potential vulnerability affecting user funds on specific pairs."
+    },
+    {
+      "source": "The Block",
+      "title": "ENA token faces pressure as Ethena protocol TVL drops amid market selloff",
+      "url": "https://www.theblock.co/news/ena-ethena-tvl-drop",
+      "pubDate": "Fri, 04 Dec 2026 17:00:00 +0000",
+      "summary": "Stablecoin yields and protocol health under scrutiny during BTC dump."
+    },
+    {
+      "source": "The Block",
+      "title": "AERO on Base sees volume spike as DEX activity concentrates",
+      "url": "https://www.theblock.co/news/aero-base-volume",
+      "pubDate": "Fri, 04 Dec 2026 16:00:00 +0000",
+      "summary": "Aerodrome liquidity and fees move with broader market."
+    },
+    {
+      "source": "The Block",
+      "title": "PUMP token speculation rises on meme cycle talks",
+      "url": "https://www.theblock.co/news/pump-meme",
+      "pubDate": "Fri, 04 Dec 2026 15:00:00 +0000",
+      "summary": "Traders watching for new launches amid risk-off."
+    },
+    {
+      "source": "The Block",
+      "title": "DRV and SNAP related crypto headlines quiet as majors dominate",
+      "url": "https://www.theblock.co/news/majors-dominate",
+      "pubDate": "Fri, 04 Dec 2026 14:00:00 +0000",
+      "summary": "Focus remains on BTC ETH quantum and liquidations."
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "Michael Saylor wants Bitcoin to permanently freeze lost coins in quantum security upgrade",
+      "url": "https://cryptoslate.com/michael-saylor-wants-bitcoin-to-permanently-freeze-lost-coins-in-quantum-security-upgrade/",
+      "pubDate": "Fri, 04 Dec 2026 20:30:40 +0000",
+      "summary": "His Dec. 4 post also puts owners spending access at the center of a quantum transition and leaves open what Bitcoin would accept as proof."
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "Bitcoin breaks below $50,000 for the first time since 2024 after record $4 billion capitulation",
+      "url": "https://cryptoslate.com/bitcoin-breaks-below-50000-for-the-first-time-since-2024-after-record-4-billion-capitulation/",
+      "pubDate": "Fri, 04 Dec 2026 20:00:48 +0000",
+      "summary": "Bitcoin fell below $50,000 on Dec. 4 for the first time since Aug. 5, 2024, extending a bear market that has lasted longer than several of its predecessors."
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "Why stealing Satoshis 1.1 million Bitcoin could require cracking 22,000 separate keys",
+      "url": "https://cryptoslate.com/why-stealing-satoshis-1-1-million-bitcoin-could-require-cracking-22000-separate-keys/",
+      "pubDate": "Fri, 04 Dec 2026 19:50:56 +0000",
+      "summary": "A Lightning Labs engineers one-key-a-day scenario illustrates how a slow quantum computer could threaten individual rewards long before a mass sweep."
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "ETH quantum security takes priority in developer calls",
+      "url": "https://cryptoslate.com/eth-quantum-priority",
+      "pubDate": "Fri, 04 Dec 2026 18:30:00 +0000",
+      "summary": "Ethereum community discusses accelerated timeline for post-quantum cryptography."
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "Exchange exploits remain a risk; Bitget-style incidents under watch",
+      "url": "https://cryptoslate.com/exchange-exploits-watch",
+      "pubDate": "Fri, 04 Dec 2026 17:45:00 +0000",
+      "summary": "Security researchers note ongoing threats to CEX platforms."
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "Live book tickers SNAP DRV ETH BTC ENA AERO PUMP show no new fundamental shifts from headlines",
+      "url": "https://cryptoslate.com/live-book-quiet",
+      "pubDate": "Fri, 04 Dec 2026 16:20:00 +0000",
+      "summary": "Headlines remain focused on BTC price action and quantum concerns."
+    }
+  ]
+}
