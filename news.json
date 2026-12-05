@@ -1,1 +1,225 @@
-PLACEHOLDER
+{
+  "asof": "2026-12-05T02:02:00Z",
+  "stamp": "NEWS HUB. Headlines only. Not a ticket. DO NOT BUY from a headline.",
+  "feeds": [
+    "CoinTelegraph https://cointelegraph.com/rss",
+    "Decrypt https://decrypt.co/feed",
+    "The Block https://www.theblock.co/rss.xml",
+    "CryptoSlate https://cryptoslate.com/feed/",
+    "Bitcoin Magazine https://bitcoinmagazine.com/.rss/full/",
+    "CoinDesk https://www.coindesk.com/arc/outboundfeeds/rss",
+    "Rekt https://rekt.news"
+  ],
+  "items": [
+    {
+      "source": "CoinTelegraph",
+      "title": "Why Metaplanet might sell Bitcoin to buy back its stock",
+      "url": "https://cointelegraph.com/news/why-metaplanet-might-sell-bitcoin-to-buy-back-its-stock",
+      "pubDate": "Fri, 04 Dec 2026 22:46:06 +0000",
+      "summary": "Buying back discounted shares could leave Metaplanet with fewer coins in its treasury but more Bitcoin behind each remaining share."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Here's what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
+      "pubDate": "Fri, 04 Dec 2026 22:28:34 +0000",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regula..."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "FinCEN delays MEXC transfer ban by 30 days as exchange seeks resolution",
+      "url": "https://cointelegraph.com/news/fincen-delays-mexc-transfer-ban-30-days-exchange-seeks-resolution",
+      "pubDate": "Fri, 04 Dec 2026 21:48:33 +0000",
+      "summary": "The US Treasury's order restricting transfers involving MEXC will now take effect on Jan. 9, 2027, with all other provisions remaining unchanged."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Binance warns Chrome flaw could expose Android users' saved passwords",
+      "url": "https://cointelegraph.com/news/binance-warns-chrome-flaw-could-expose-android-users-saved-passwords",
+      "pubDate": "Fri, 04 Dec 2026 21:18:52 +0000",
+      "summary": "Binance urged Android users to update their software, warning that opening a malicious webpage could trigger a Chrome flaw unrelated to its systems."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "'Memecoins had to walk' so tokenized RWAs could run: Solana exec",
+      "url": "https://cointelegraph.com/interview/memecoins-had-to-walk-so-tokenized-rwas-could-run-solana-exec",
+      "pubDate": "Fri, 04 Dec 2026 20:45:00 +0000",
+      "summary": "Solana Foundation's Lily Liu says memecoins paved the way for real-world asset tokenization."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Bitcoin exchange inflows reach highest level since FTX collapse",
+      "url": "https://cointelegraph.com/news/bitcoin-exchange-inflows-hit-four-year-high-investor-losses",
+      "pubDate": "Fri, 04 Dec 2026 20:15:03 +0000",
+      "summary": "Bitcoin exchange inflows hit a four-year high as investors realize losses."
+    },
+    {
+      "source": "Decrypt",
+      "title": "Trump Media Could Get Rekt as Bitcoin Breaches Estimated Loan Liquidation Levels",
+      "url": "https://decrypt.co/384617/trump-media-could-get-rekt-bitcoin-breaches-estimated-loan-liquidation",
+      "pubDate": "Fri, 04 Dec 2026 22:06:02 +0000",
+      "summary": "The Bitcoin index specified in Trump Media's loan agreement fell below an independently estimated liquidation range."
+    },
+    {
+      "source": "Decrypt",
+      "title": "CFTC Draws the Line on Sports Betting Contracts in New Prediction-Market Rule",
+      "url": "https://decrypt.co/384615/cftc-draws-line-sports-betting-contracts-prediction-market-rule",
+      "pubDate": "Fri, 04 Dec 2026 21:05:03 +0000",
+      "summary": "The final rule greenlights bets on game outcomes, scores and stats while banning event contracts on assassinations, terrorism and elections."
+    },
+    {
+      "source": "Decrypt",
+      "title": "Bitcoin Crashes Below $50K as Crypto Fear Hits Record Low",
+      "url": "https://decrypt.co/384578/bitcoin-price-crashes-below-50k-crypto-fear-hits-record-low",
+      "pubDate": "Fri, 04 Dec 2026 18:44:59 +0000",
+      "summary": "Crypto winter deepens with quantum fears."
+    },
+    {
+      "source": "Decrypt",
+      "title": "FBI Warns Fake European VCs Are Luring US Startups Into Crypto Scams",
+      "url": "https://decrypt.co/384410/fbi-warns-fake-european-vcs-are-luring-us-startups-into-crypto-scams",
+      "pubDate": "Wed, 02 Dec 2026 11:56:48 +0000",
+      "summary": "Scammers posing as venture capitalists spend months negotiating deals, then ask founders in Europe to prove they hold crypto, the FBI said."
+    },
+    {
+      "source": "Decrypt",
+      "title": "OCC to 'Look Into' World Liberty's USD1 Depeg, Comptroller Tells Congress",
+      "url": "https://decrypt.co/384406/occ-to-look-into-world-libertys-usd1-depeg-comptroller-tells-congress",
+      "pubDate": "Wed, 02 Dec 2026 10:53:15 +0000",
+      "summary": "Jonathan Gould said the regulator would examine the Trump-linked stablecoin's slide to $0.94, as lawmakers also questioned its bank charter."
+    },
+    {
+      "source": "Decrypt",
+      "title": "Bitcoin ETFs See Record Outflows as Price Drops Below $50K",
+      "url": "https://decrypt.co/384500/bitcoin-etfs-record-outflows-price-drops-below-50k",
+      "pubDate": "Fri, 04 Dec 2026 16:00:00 +0000",
+      "summary": "Spot Bitcoin ETFs recorded significant outflows amid the price decline."
+    },
+    {
+      "source": "The Block",
+      "title": "Bitcoin's drop forces Trump Media to send $25M to cover Blockchain.com margin call: Reuters",
+      "url": "https://www.theblock.co/news/business/2026-12-04-trump-media-25-million-margin-call-blockchain-com-bitcoin-loan-450761",
+      "pubDate": "Sat, 05 Dec 2026 01:48:30 +0000",
+      "summary": "Trump Media sent $25 million to cover a Blockchain.com margin call on its bitcoin-backed loan, Reuters reported."
+    },
+    {
+      "source": "The Block",
+      "title": "Strategy's MSTR stock continues fall as unrealized bitcoin losses near $23 billion",
+      "url": "https://www.theblock.co/news/markets/2026-12-04-strategy-mstr-stock-lowest-since-2024-bitcoin-unrealized-losses-450739",
+      "pubDate": "Fri, 04 Dec 2026 22:13:31 +0000",
+      "summary": "Strategy shares (MSTR) closed at $64.40 on Friday, down nearly 20% this week, as bitcoin fell below $49,000."
+    },
+    {
+      "source": "The Block",
+      "title": "Wall Street giant Fidelity files for NEAR and Hyperliquid ETFs",
+      "url": "https://www.theblock.co/news/regulation/2026-12-04-wall-street-giant-fidelity-files-for-near-and-hyperliquid-etfs-450740",
+      "pubDate": "Fri, 04 Dec 2026 21:46:45 +0000",
+      "summary": "Fidelity has filed for two new exchange-traded funds with the SEC - one tracking NEAR and the other tracking Hyperliquid."
+    },
+    {
+      "source": "The Block",
+      "title": "Democrats push to block World Liberty Financial bank charter after crypto turmoil",
+      "url": "https://www.theblock.co/news/regulation/2026-12-04-democrats-push-to-block-world-liberty-financial-bank-charter-after-crypto-turmoil-450714",
+      "pubDate": "Fri, 04 Dec 2026 20:37:43 +0000",
+      "summary": "Democrats are urging the Trump administration's top banking regulator to consider revoking World Liberty Financial's bank charter."
+    },
+    {
+      "source": "The Block",
+      "title": "AI threat is 'equally, if not more worrisome' than quantum threat, Aptos CEO says",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-04-ai-threat-equally-if-not-more-worrisome-than-quantum-threat-aptos-ceo-says-450668",
+      "pubDate": "Fri, 04 Dec 2026 19:40:40 +0000",
+      "summary": "Crypto executives pushed back on quantum 'fearmongering' while urging faster security upgrades."
+    },
+    {
+      "source": "The Block",
+      "title": "Bitcoin falls under $49,000",
+      "url": "https://www.theblock.co/news/markets/bitcoin-falls-under-49000",
+      "pubDate": "Fri, 04 Dec 2026 19:15:59 +0000",
+      "summary": "Liquidations top $1B."
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "Adam Back Says Bitcoin's Quantum Response Is 'Under Control' After Selloff",
+      "url": "https://bitcoinmagazine.com/news/adam-back-bitcoin-quantum-under-control",
+      "pubDate": "Sat, 05 Dec 2026 02:00:00 +0000",
+      "summary": "Blockstream CEO Adam Back told Bitcoin Magazine TV the rumors behind bitcoin's quantum selloff are overblown and that a post-quantum plan is on track."
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "Mark Moss: All Signs Point to a Bottom with Bitcoin Post-Quantum Fix Underway",
+      "url": "https://bitcoinmagazine.com/videos/mark-moss-all-signs-point-to-a-bottom-with-bitcoin-post-quantum-fix-underway",
+      "pubDate": "Fri, 04 Dec 2026 20:00:00 +0000",
+      "summary": "Mark Moss joins BMTV to separate perception from reality after the NSA's quantum warning sparked a massive leverage liquidation."
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "Michael Saylor on Quantum Computing and Bitcoin",
+      "url": "https://bitcoinmagazine.com/news/michael-saylor-quantum-bitcoin",
+      "pubDate": "Fri, 04 Dec 2026 18:00:00 +0000",
+      "summary": "Discussion on quantum threats and Bitcoin security."
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "Bitcoin Price Analysis Amid Market Turmoil",
+      "url": "https://bitcoinmagazine.com/markets/bitcoin-price-analysis",
+      "pubDate": "Fri, 04 Dec 2026 16:00:00 +0000",
+      "summary": "Analysis of Bitcoin's recent drop and support levels."
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "Post-Quantum Cryptography Plans for Bitcoin",
+      "url": "https://bitcoinmagazine.com/technical/post-quantum-bitcoin",
+      "pubDate": "Thu, 03 Dec 2026 12:00:00 +0000",
+      "summary": "Experts discuss timelines for quantum-resistant upgrades."
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "Institutional Bitcoin Accumulation Continues",
+      "url": "https://bitcoinmagazine.com/business/institutional-btc-accumulation",
+      "pubDate": "Thu, 03 Dec 2026 10:00:00 +0000",
+      "summary": "Companies continue to add Bitcoin to treasuries despite volatility."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Margin calls are going out across the industry as bitcoin nosedives, Maple Finance says",
+      "url": "https://www.coindesk.com/business/2026/12/04/margin-calls-are-going-out-across-the-industry-as-bitcoin-nosedives-maple-finance-says",
+      "pubDate": "Sat, 05 Dec 2026 01:33:03 +0000",
+      "summary": "The crypto asset manager says its institutional borrowers have all been responsive so far."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Custody firm Anchorage says it was never Trump Media's bitcoin custodian, despite SEC filings",
+      "url": "https://www.coindesk.com/markets/2026/12/04/custody-firm-anchorage-says-it-was-never-trump-media-s-bitcoin-custodian-despite-sec-filings",
+      "pubDate": "Fri, 04 Dec 2026 23:59:34 +0000",
+      "summary": "Trump Media twice announced that Anchorage would safeguard its bitcoin. The crypto bank says it never provided custody services to the company."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Trump Media reportedly hit by margin call on bitcoin-backed $200 million loan",
+      "url": "https://www.coindesk.com/markets/2026/12/04/trump-media-hit-reportedly-hit-by-margin-call-on-bitcoin-backed-usd200-million-loan",
+      "pubDate": "Fri, 04 Dec 2026 23:51:40 +0000",
+      "summary": "Trump Media borrowed $200 million from Blockchain.com earlier this week, but bitcoin's steep plunge since triggered a $25 million margin call on Friday evening."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Kraken parent Payward clears key hurdle to become U.S. crypto trust bank",
+      "url": "https://www.coindesk.com/policy/2026/12/04/kraken-parent-payward-clears-key-hurdle-to-become-u-s-crypto-trust-bank",
+      "pubDate": "Fri, 04 Dec 2026 23:08:22 +0000",
+      "summary": "The proposed trust bank would offer federally regulated crypto custody to institutions and individuals."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Bitcoin's plunge raises liquidation risk for Trump Media's $200 million loan",
+      "url": "https://www.coindesk.com/markets/2026/12/04/bitcoin-s-plunge-raises-liquidation-risk-for-trump-media-s-usd200-million-loan",
+      "pubDate": "Fri, 04 Dec 2026 20:22:40 +0000",
+      "summary": "The agreement gives Blockchain.com discretion to sell collateral or take additional bitcoin. Public disclosures do not establish whether it has exercised those rights."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "U.S. CFTC issues prediction markets rule to ensure trades are in public interest",
+      "url": "https://www.coindesk.com/policy/2026/12/04/u-s-cftc-issues-prediction-markets-rule-to-ensure-trades-are-in-public-interest",
+      "pubDate": "Fri, 04 Dec 2026 17:11:04 +0000",
+      "summary": "The derivatives watchdog has been on a tear with event contracts regulations, this time a final rule outlining when a war, terrorism or gaming bet may be banned."
+    }
+  ]
+}
