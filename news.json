@@ -1,5 +1,5 @@
 {
-  "asof": "2026-12-06T22:02:05Z",
+  "asof": "2026-12-06T23:16:25Z",
   "stamp": "NEWS HUB. Headlines only. Not a ticket. DO NOT BUY from a headline.",
   "feeds": [
     "CoinTelegraph https://cointelegraph.com/rss",
@@ -54,46 +54,52 @@
       "summary": "Espresso Systems unveiled an experimental method that it says lets Bitcoin holders lock coins against future quantum attacks without a network upgrade."
     },
     {
-      "title": "Tornado Cash Users Told to Calmly Withdraw Funds as Ethereum Foundation Flags BN254 Flaw",
+      "title": "Tornado Cash Users Told to 'Calmly' Withdraw Funds as Ethereum Foundation Flags BN254 Flaw",
       "url": "https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw",
       "pubDate": "Sun, 06 Dec 2026 15:18:20 +0000",
       "summary": "The Ethereum Foundation says a curve used by Tornado Cash and other privacy tools is insecure, even against non-quantum attackers."
     },
     {
       "title": "What Is Amazon Ergo? The Open-Weights AI Model Built for Coding",
-      "url": "https://decrypt.co/384640/amazon-ergo-open-weights-ai-model-coding",
+      "url": "https://decrypt.co/resources/what-is-amazon-ergo-the-open-weights-ai-model-built-for-coding",
       "pubDate": "Sun, 06 Dec 2026 14:01:02 +0000",
-      "summary": "Amazon released an open-weights model aimed at coding tasks."
+      "summary": "Amazon Ergo is a 1.1-trillion-parameter open-weights AI model for software engineering and AI agents. Here's how it works and what it can do."
     },
     {
-      "title": "AI-Found Cryptography Weaknesses Not an Immediate Threat, Say Anthropic and OpenAI",
-      "url": "https://decrypt.co/384620/ai-cryptography-weaknesses-not-immediate-threat-anthropic-openai",
+      "title": "AI-Found Cryptography Weaknesses Not an 'Immediate Threat,' Say Anthropic and OpenAI",
+      "url": "https://decrypt.co/384652/ai-found-cryptography-weaknesses-not-an-immediate-threat-say-anthropic-and-openai",
       "pubDate": "Sun, 06 Dec 2026 11:37:58 +0000",
-      "summary": "The labs said the issues they found are not an immediate threat to the public."
+      "summary": "The AI firms say their discoveries don't affect post-quantum standards, as Bitcoin holders lock in a record $9 billion in losses in two days."
     },
     {
-      "title": "Ripple CEO Says 2028 No Longer Soon Enough for Quantum-Safe XRP",
-      "url": "https://decrypt.co/384580/ripple-ceo-2028-no-longer-soon-enough-quantum-safe-xrp",
+      "title": "Ripple CEO Says 2028 'No Longer Soon Enough' for Quantum-Safe XRP",
+      "url": "https://decrypt.co/384641/ripple-ceo-2028-no-longer-soon-enough-quantum-safe-xrp",
       "pubDate": "Sat, 05 Dec 2026 17:01:02 +0000",
-      "summary": "Brad Garlinghouse commented on the timeline for quantum-resistant upgrades."
+      "summary": "Ripple is speeding up its plan to protect the XRP Ledger from future quantum computers, making it a top priority for 2027."
     },
     {
       "title": "If an AI Helps Hack Your Company, Who Pays? Big Companies Don't Really Know",
-      "url": "https://decrypt.co/384570/ai-helps-hack-company-who-pays",
+      "url": "https://decrypt.co/384639/if-ai-helps-hack-your-company-who-pays-big-companies",
       "pubDate": "Sat, 05 Dec 2026 16:01:02 +0000",
-      "summary": "Liability questions around AI-assisted breaches remain unsettled."
+      "summary": "As AI makes cyberattacks cheaper and faster, businesses are questioning whether the companies developing these powerful models should also bear some financial responsibility for the damage they help cause."
     },
     {
-      "title": "NSA weighs restrictions on AI-powered cryptography research as Google, OpenAI and Anthropic report findings",
-      "url": "https://www.theblock.co/news/policy/2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research-as-google-openai-and-anthropic-report-findings-450820",
+      "title": "Saylor says Bitcoin remains secure against quantum threats, hints at Strategy BTC purchase",
+      "url": "https://www.theblock.co/news/business/2026-12-06-michael-saylor-strategy-bitcoin-purchase-quantum-transition-450824",
+      "pubDate": "Sun, 06 Dec 2026 22:39:01 +0000",
+      "summary": "Saylor says Bitcoin's cryptography remains secure against quantum threats and backs an optional \"Quantum Transition,\" while hinting at more BTC buys."
+    },
+    {
+      "title": "NSA weighs restrictions on AI-powered cryptography research as Google, OpenAI and Anthropic pause work: Reuters",
+      "url": "https://www.theblock.co/news/regulation/2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research-as-google-openai-and-anthropic-pause-work-reuters-450823",
       "pubDate": "Sun, 06 Dec 2026 21:53:21 +0000",
-      "summary": "The agency is considering limits amid disclosures of AI-discovered cryptographic weaknesses."
+      "summary": "The report follows OpenAI and Anthropic's disclosure on Saturday that their unreleased models found weaknesses in some internet cryptography."
     },
     {
-      "title": "Vitalik Buterin says cryptography behind Ethereum's validators is no longer comfortably safe",
+      "title": "Vitalik Buterin says cryptography behind Ethereum's validators is 'no longer comfortably safe'",
       "url": "https://www.theblock.co/news/defi/2026-12-06-vitalik-buterin-says-cryptography-behind-ethereums-validators-is-no-longer-comfortably-safe-450816",
       "pubDate": "Sun, 06 Dec 2026 20:13:40 +0000",
-      "summary": "Buterin said whisper networks point to elliptic curves, the math behind most crypto signatures, having been significantly weakened."
+      "summary": "Buterin said \"whisper networks\" point to elliptic curves, the math behind most crypto signatures, having been \"significantly weakened.\""
     },
     {
       "title": "Ethereum Foundation says widely used cryptography is weak, urges Tornado Cash users to withdraw funds",
@@ -114,10 +120,40 @@
       "summary": "Experts have attributed most of the transfers to a single early miner and not Bitcoin's mysterious creator Satoshi Nakamoto."
     },
     {
-      "title": "Kraken parent Payward wins conditional OCC approval for national trust bank",
-      "url": "https://www.theblock.co/news/business/2026-12-05-kraken-parent-payward-wins-conditional-occ-approval-for-national-trust-bank-450777",
-      "pubDate": "Sat, 05 Dec 2026 16:46:36 +0000",
-      "summary": "The Bank Policy Institute opposed Payward's application in a June comment letter."
+      "title": "Kraken clears a federal hurdle to offer fund managers a second US custody option",
+      "url": "https://cryptoslate.com/kraken-clears-a-federal-hurdle-to-offer-fund-managers-a-second-us-custody-option/",
+      "pubDate": "Sun, 06 Dec 2026 22:10:21 +0000",
+      "summary": "Payward says it received conditional OCC approval for a trust company that would join Kraken's Wyoming bank as a custody option for Prime clients."
+    },
+    {
+      "title": "Base's quantum-security plan puts wallet signatures and Ethereum withdrawals on separate timelines",
+      "url": "https://cryptoslate.com/bases-quantum-security-plan-puts-wallet-signatures-and-ethereum-withdrawals-on-separate-timelines/",
+      "pubDate": "Sun, 06 Dec 2026 21:10:09 +0000",
+      "summary": "Base targets early 2027 for new account signatures, while its standard bridge still relies on proofs and a separate payout on Ethereum."
+    },
+    {
+      "title": "Bitcoin miners confirmed a quantum-resistant test payment without a network upgrade",
+      "url": "https://cryptoslate.com/bitcoin-miners-confirmed-a-quantum-resistant-test-payment-without-a-network-upgrade/",
+      "pubDate": "Sun, 06 Dec 2026 20:40:07 +0000",
+      "summary": "Espresso's SegWit spend went through ordinary relay, and its 17-second laptop benchmark came from a separate test of the legacy design."
+    },
+    {
+      "title": "BitGo CEO says he found no evidence of a US government cryptography briefing",
+      "url": "https://cryptoslate.com/bitgo-ceo-says-he-found-no-evidence-of-a-us-government-cryptography-briefing/",
+      "pubDate": "Sun, 06 Dec 2026 20:10:56 +0000",
+      "summary": "Mike Belshe said the offices BitGo contacted were unaware of a briefing, while OpenAI and Anthropic said they reported findings to US officials."
+    },
+    {
+      "title": "Rocket Pool's staked Ether hit a 7% discount as Aave liquidators ran short of exits",
+      "url": "https://cryptoslate.com/rocket-pools-staked-ether-hit-a-7-discount-as-aave-liquidators-ran-short-of-exits/",
+      "pubDate": "Sun, 06 Dec 2026 19:10:17 +0000",
+      "summary": "One rETH-backed loan stayed eligible for liquidation for about five hours while a market maker helped clear far larger wrapped Ether trades."
+    },
+    {
+      "title": "Bitcoin's $8.6 billion Christmas options expiry carries a downside premium",
+      "url": "https://cryptoslate.com/bitcoins-8-6-billion-christmas-options-expiry-carries-a-downside-premium/",
+      "pubDate": "Sun, 06 Dec 2026 18:10:07 +0000",
+      "summary": "Calls led open interest on Deribit, while puts about 20% below Bitcoin's price carried 32 percentage points more implied volatility than comparable calls."
     }
   ]
 }
