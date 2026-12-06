@@ -1,5 +1,5 @@
 {
-  "asof": "2026-12-06T21:03:30Z",
+  "asof": "2026-12-06T22:02:05Z",
   "stamp": "NEWS HUB. Headlines only. Not a ticket. DO NOT BUY from a headline.",
   "feeds": [
     "CoinTelegraph https://cointelegraph.com/rss",
@@ -12,70 +12,40 @@
   ],
   "items": [
     {
-      "title": "Bitcoin miners confirmed a quantum-resistant test payment without a network upgrade",
-      "url": "https://cryptoslate.com/bitcoin-miners-confirmed-a-quantum-resistant-test-payment-without-a-network-upgrade/",
-      "pubDate": "Sun, 06 Dec 2026 20:40:07 +0000",
-      "summary": "Espresso's SegWit spend went through ordinary relay, and its 17-second laptop benchmark came from a separate test of the legacy design."
+      "title": "Here's what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
+      "pubDate": "Sun, 06 Dec 2026 14:20:00 +0000",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
     },
     {
-      "title": "Vitalik Buterin says cryptography behind Ethereum's validators is no longer comfortably safe",
-      "url": "https://www.theblock.co/news/defi/2026-12-06-vitalik-buterin-says-cryptography-behind-ethereums-validators-is-no-longer-comfortably-safe-450816",
-      "pubDate": "Sun, 06 Dec 2026 20:13:40 +0000",
-      "summary": "Buterin said whisper networks point to elliptic curves, the math behind most crypto signatures, having been significantly weakened."
+      "title": "Payward wins conditional OCC approval for US national trust bank",
+      "url": "https://cointelegraph.com/news/payward-wins-conditional-occ-approval-for-us-national-trust-bank",
+      "pubDate": "Sun, 06 Dec 2026 14:08:00 +0000",
+      "summary": "The conditional approval marks progress toward establishing a federally regulated, bank-level custody offering under OCC oversight."
     },
     {
-      "title": "BitGo CEO says he found no evidence of a US government cryptography briefing",
-      "url": "https://cryptoslate.com/bitgo-ceo-says-he-found-no-evidence-of-a-us-government-cryptography-briefing/",
-      "pubDate": "Sun, 06 Dec 2026 20:10:56 +0000",
-      "summary": "Mike Belshe said the offices BitGo contacted were unaware of a briefing, while OpenAI and Anthropic said they reported findings to US officials."
+      "title": "France's DeFi liability proposal could leave platforms paying",
+      "url": "https://cointelegraph.com/opinion/frances-defi-liability-proposal-could-leave-platforms-paying",
+      "pubDate": "Sun, 06 Dec 2026 14:00:00 +0000",
+      "summary": "France's proposed DeFi rules could make licensed crypto platforms liable for protocol failures, pushing European users towards less regulated access."
     },
     {
-      "title": "Unpacking the way AI threats to cryptography were disclosed: State of Crypto",
-      "url": "https://www.coindesk.com/policy/2026/12/06/unpacking-the-way-ai-threats-to-cryptography-were-disclosed-state-of-crypto",
-      "pubDate": "Sun, 06 Dec 2026 19:30:00 +0000",
-      "summary": "For a few hours - twice - the sky was falling on encryption. Turns out digital armageddon may not be immediate, but it's still likely imminent."
+      "title": "Meta has cut 1.5M teen accounts following Australia social media ban: Reuters",
+      "url": "https://cointelegraph.com/news/meta-has-cut-15m-teen-accounts-following-australia-social-media-ban-reuters",
+      "pubDate": "Sun, 06 Dec 2026 10:40:00 +0000",
+      "summary": "Regulations went into effect last December to address concerns about children's health."
     },
     {
-      "title": "Rocket Pool's staked Ether hit a 7% discount as Aave liquidators ran short of exits",
-      "url": "https://cryptoslate.com/rocket-pools-staked-ether-hit-a-7-discount-as-aave-liquidators-ran-short-of-exits/",
-      "pubDate": "Sun, 06 Dec 2026 19:10:17 +0000",
-      "summary": "One rETH-backed loan stayed eligible for liquidation for about five hours while a market maker helped clear far larger wrapped Ether trades."
+      "title": "OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat",
+      "url": "https://cointelegraph.com/news/openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat",
+      "pubDate": "Sun, 06 Dec 2026 07:40:00 +0000",
+      "summary": "The AI companies said mathematical weaknesses have always existed and backed faster transition to post-quantum cryptography."
     },
     {
-      "title": "Bitcoin's $8.6 billion Christmas options expiry carries a downside premium",
-      "url": "https://cryptoslate.com/bitcoins-8-6-billion-christmas-options-expiry-carries-a-downside-premium/",
-      "pubDate": "Sun, 06 Dec 2026 18:10:07 +0000",
-      "summary": "Calls led open interest on Deribit, while puts about 20% below Bitcoin's price carried 32 percentage points more implied volatility than comparable calls."
-    },
-    {
-      "title": "Rich Dad Poor Dad Author Robert Kiyosaki Dumps Bitcoin Over AI Fears",
-      "url": "https://bitcoinmagazine.com/news/robert-kiyosaki-out-of-crypto-ai",
-      "pubDate": "Sun, 06 Dec 2026 18:00:00 +0000",
-      "summary": "The Rich Dad Poor Dad author said he sold all his crypto after being told AI could hack it."
-    },
-    {
-      "title": "Ethereum Foundation says widely used cryptography is weak, urges Tornado Cash users to withdraw funds",
-      "url": "https://www.theblock.co/news/ecosystems/2026-12-06-ethereum-foundation-says-widely-used-cryptography-is-weak-urges-tornado-cash-users-to-withdraw-funds-450811",
-      "pubDate": "Sun, 06 Dec 2026 17:14:44 +0000",
-      "summary": "The foundation urged Tornado Cash users to withdraw their funds over the coming weeks but said regular ETH holders don't need to do anything."
-    },
-    {
-      "title": "Long-term Bitcoin holders accounted for nearly a third of Saturday's on-chain losses",
-      "url": "https://cryptoslate.com/long-term-bitcoin-holders-accounted-for-nearly-a-third-of-saturdays-on-chain-losses/",
-      "pubDate": "Sun, 06 Dec 2026 17:10:14 +0000",
-      "summary": "Glassnode's Dec. 5 breakdown puts about 30% of the $7.08 billion in estimated realized losses in its long-term-holder cohort."
-    },
-    {
-      "title": "Peak fear: Bitcoin VIX surged way past its peak during the FTX collapse",
-      "url": "https://www.coindesk.com/markets/2026/12/06/peak-fear-bitcoin-vix-surged-way-past-its-peak-during-the-ftx-collapse-this-week",
-      "pubDate": "Sun, 06 Dec 2026 16:31:23 +0000",
-      "summary": "Bitcoin's fear gauge, BVIV, hit an all-time high as quantum-security fears spark a panic selloff and forced selling deepens the crash."
-    },
-    {
-      "title": "Bitcoin Price Rebounds Above $47,000 a Day After Flirting With $40,000",
-      "url": "https://bitcoinmagazine.com/markets/bitcoin-price-rebounds-46000",
-      "pubDate": "Sun, 06 Dec 2026 16:09:43 +0000",
-      "summary": "Bitcoin price held above $46,000 Sunday morning, about 13% above Saturday's low near $40,880, after a short squeeze."
+      "title": "Binance announces post-quantum upgrade for blockchain security",
+      "url": "https://cointelegraph.com/news/binance-announces-post-quantum-upgrade-for-blockchain-security",
+      "pubDate": "Sat, 05 Dec 2026 14:23:00 +0000",
+      "summary": "The plan includes a cold-wallet migration and at least $10 million for blockchain security work."
     },
     {
       "title": "This a16z-Backed Project Says It Can Shield Bitcoin From Quantum Attacks Today-With a Laptop",
@@ -90,16 +60,64 @@
       "summary": "The Ethereum Foundation says a curve used by Tornado Cash and other privacy tools is insecure, even against non-quantum attackers."
     },
     {
-      "title": "Here's what happened in crypto today",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
-      "pubDate": "Sun, 06 Dec 2026 14:20:00 +0000",
-      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
+      "title": "What Is Amazon Ergo? The Open-Weights AI Model Built for Coding",
+      "url": "https://decrypt.co/384640/amazon-ergo-open-weights-ai-model-coding",
+      "pubDate": "Sun, 06 Dec 2026 14:01:02 +0000",
+      "summary": "Amazon released an open-weights model aimed at coding tasks."
     },
     {
-      "title": "Payward wins conditional OCC approval for US national trust bank",
-      "url": "https://cointelegraph.com/news/payward-wins-conditional-occ-approval-for-us-national-trust-bank",
-      "pubDate": "Sun, 06 Dec 2026 14:08:00 +0000",
-      "summary": "The conditional approval marks progress toward establishing a federally regulated, bank-level custody offering under OCC oversight."
+      "title": "AI-Found Cryptography Weaknesses Not an Immediate Threat, Say Anthropic and OpenAI",
+      "url": "https://decrypt.co/384620/ai-cryptography-weaknesses-not-immediate-threat-anthropic-openai",
+      "pubDate": "Sun, 06 Dec 2026 11:37:58 +0000",
+      "summary": "The labs said the issues they found are not an immediate threat to the public."
+    },
+    {
+      "title": "Ripple CEO Says 2028 No Longer Soon Enough for Quantum-Safe XRP",
+      "url": "https://decrypt.co/384580/ripple-ceo-2028-no-longer-soon-enough-quantum-safe-xrp",
+      "pubDate": "Sat, 05 Dec 2026 17:01:02 +0000",
+      "summary": "Brad Garlinghouse commented on the timeline for quantum-resistant upgrades."
+    },
+    {
+      "title": "If an AI Helps Hack Your Company, Who Pays? Big Companies Don't Really Know",
+      "url": "https://decrypt.co/384570/ai-helps-hack-company-who-pays",
+      "pubDate": "Sat, 05 Dec 2026 16:01:02 +0000",
+      "summary": "Liability questions around AI-assisted breaches remain unsettled."
+    },
+    {
+      "title": "NSA weighs restrictions on AI-powered cryptography research as Google, OpenAI and Anthropic report findings",
+      "url": "https://www.theblock.co/news/policy/2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research-as-google-openai-and-anthropic-report-findings-450820",
+      "pubDate": "Sun, 06 Dec 2026 21:53:21 +0000",
+      "summary": "The agency is considering limits amid disclosures of AI-discovered cryptographic weaknesses."
+    },
+    {
+      "title": "Vitalik Buterin says cryptography behind Ethereum's validators is no longer comfortably safe",
+      "url": "https://www.theblock.co/news/defi/2026-12-06-vitalik-buterin-says-cryptography-behind-ethereums-validators-is-no-longer-comfortably-safe-450816",
+      "pubDate": "Sun, 06 Dec 2026 20:13:40 +0000",
+      "summary": "Buterin said whisper networks point to elliptic curves, the math behind most crypto signatures, having been significantly weakened."
+    },
+    {
+      "title": "Ethereum Foundation says widely used cryptography is weak, urges Tornado Cash users to withdraw funds",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-06-ethereum-foundation-says-widely-used-cryptography-is-weak-urges-tornado-cash-users-to-withdraw-funds-450811",
+      "pubDate": "Sun, 06 Dec 2026 17:14:44 +0000",
+      "summary": "The foundation urged Tornado Cash users to withdraw their funds over the coming weeks but said regular ETH holders don't need to do anything."
+    },
+    {
+      "title": "OpenAI, Anthropic say their AI models found weaknesses in internet cryptography as Binance, River move coins",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-05-openai-anthropic-say-their-ai-models-found-weaknesses-in-internet-cryptography-as-binance-river-move-coins-450786",
+      "pubDate": "Sat, 05 Dec 2026 21:31:28 +0000",
+      "summary": "The labs said the U.S. government's post-quantum standards aren't affected and the weaknesses pose no immediate threat to the public."
+    },
+    {
+      "title": "$414 million of the earliest bitcoin ever mined started moving for the first time this week",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-05-414-million-of-the-earliest-bitcoin-ever-mined-started-moving-for-the-first-time-this-week-450781",
+      "pubDate": "Sat, 05 Dec 2026 19:26:21 +0000",
+      "summary": "Experts have attributed most of the transfers to a single early miner and not Bitcoin's mysterious creator Satoshi Nakamoto."
+    },
+    {
+      "title": "Kraken parent Payward wins conditional OCC approval for national trust bank",
+      "url": "https://www.theblock.co/news/business/2026-12-05-kraken-parent-payward-wins-conditional-occ-approval-for-national-trust-bank-450777",
+      "pubDate": "Sat, 05 Dec 2026 16:46:36 +0000",
+      "summary": "The Bank Policy Institute opposed Payward's application in a June comment letter."
     }
   ]
 }
