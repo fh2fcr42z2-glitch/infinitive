@@ -1,1 +1,147 @@
-PLACEHOLDER
+{
+  "asof": "2026-12-06T13:03:38Z",
+  "stamp": "NEWS HUB. Headlines only. Not a ticket. DO NOT BUY from a headline.",
+  "feeds": [
+    "CoinTelegraph https://cointelegraph.com/rss",
+    "Decrypt https://decrypt.co/feed",
+    "The Block https://www.theblock.co/rss.xml",
+    "CryptoSlate https://cryptoslate.com/feed/",
+    "Bitcoin Magazine https://bitcoinmagazine.com/.rss/full/",
+    "CoinDesk https://www.coindesk.com/arc/outboundfeeds/rss",
+    "Rekt https://rekt.news"
+  ],
+  "items": [
+    {
+      "title": "OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat",
+      "url": "https://cointelegraph.com/news/openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat",
+      "pubDate": "Sun, 06 Dec 2026 07:40:00 +0000",
+      "summary": "The AI companies said mathematical weaknesses have always existed and backed faster transition to post-quantum cryptography."
+    },
+    {
+      "title": "AI-Found Cryptography Weaknesses Not an 'Immediate Threat,' Say Anthropic and OpenAI",
+      "url": "https://decrypt.co/384652/ai-found-cryptography-weaknesses-not-an-immediate-threat-say-anthropic-and-openai",
+      "pubDate": "Sun, 06 Dec 2026 11:37:58 +0000",
+      "summary": "The AI firms say their discoveries don't affect post-quantum standards, as Bitcoin holders lock in a record $9 billion in losses in two days."
+    },
+    {
+      "title": "OpenAI, Anthropic say their AI models found weaknesses in internet cryptography as Binance, River move coins",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-05-openai-anthropic-say-their-ai-models-found-weaknesses-in-internet-cryptography-as-binance-river-move-coins-450786",
+      "pubDate": "Sat, 05 Dec 2026 21:31:28 +0000",
+      "summary": "The labs said the U.S. government's post-quantum standards aren't affected and the weaknesses pose no immediate threat to the public."
+    },
+    {
+      "title": "Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat",
+      "url": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
+      "pubDate": "Sat, 05 Dec 2026 17:56:00 +0000",
+      "summary": "OpenAI researcher Dan Roberts and Chief Research Officer Mark Chen confirmed that underlying mathematical weaknesses in internet encryption are not new."
+    },
+    {
+      "title": "Anthropic, OpenAI Say AI-Found Encryption Flaws Pose No Immediate Threat",
+      "url": "https://bitcoinmagazine.com/news/anthropic-openai-encryption-no-threat",
+      "pubDate": "Sat, 05 Dec 2026 19:48:22 +0000",
+      "summary": "Anthropic and OpenAI said the cryptography weaknesses their AI models found are not an immediate threat."
+    },
+    {
+      "title": "Bitcoin's drop below $50,000 tests Nakamoto's new hedge on its Kraken loan",
+      "url": "https://cryptoslate.com/bitcoins-drop-below-50000-tests-nakamotos-new-hedge-on-its-kraken-loan/",
+      "pubDate": "Sun, 06 Dec 2026 12:05:47 +0000",
+      "summary": "Nakamoto doubled its Bitcoin put coverage before the selloff, and Kraken's daily valuation determines how much the options can help on the loan."
+    },
+    {
+      "title": "Trump Media sent $25 million to cover a margin call on its Bitcoin-backed loan, Reuters reports",
+      "url": "https://cryptoslate.com/trump-media-sent-25-million-to-cover-a-margin-call-on-its-bitcoin-backed-loan-reuters-reports/",
+      "pubDate": "Sun, 06 Dec 2026 07:30:39 +0000",
+      "summary": "Blockchain.com's agreement gives the Truth Social parent 12 hours to restore its loan-to-value ratio to 74% or lower after notice."
+    },
+    {
+      "title": "Trump Media Reportedly Pays $25 Million to Cover Bitcoin Loan Margin Call",
+      "url": "https://bitcoinmagazine.com/news/trump-media-margin-call-bitcoin-loan",
+      "pubDate": "Sat, 05 Dec 2026 01:50:00 +0000",
+      "summary": "Trump Media sent $25 million to Blockchain.com to meet a margin call on its $200 million bitcoin-backed loan."
+    },
+    {
+      "title": "Bitcoin falls below $42,000, leaving leveraged traders and bitcoin-backed borrowers exposed",
+      "url": "https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed",
+      "pubDate": "Sat, 05 Dec 2026 02:11:09 +0000",
+      "summary": "The Fear & Greed index hit an 8 - extreme fear - as vague cryptography scares and dropping tech stocks pulled down crypto prices."
+    },
+    {
+      "title": "Bitcoin Price Flash Crash Sends BTC Toward $42,000 in Under an Hour",
+      "url": "https://bitcoinmagazine.com/markets/bitcoin-price-flash-crash-42000",
+      "pubDate": "Sat, 05 Dec 2026 01:29:51 +0000",
+      "summary": "The bitcoin price plunged about 13% in roughly 35 minutes on Friday evening, briefly falling toward $42,000."
+    },
+    {
+      "title": "Binance announces post-quantum upgrade for blockchain security",
+      "url": "https://cointelegraph.com/news/binance-announces-post-quantum-upgrade-for-blockchain-security",
+      "pubDate": "Sat, 05 Dec 2026 14:23:00 +0000",
+      "summary": "The plan includes a cold-wallet migration and at least $10 million for blockchain security work."
+    },
+    {
+      "title": "$414 million of the earliest bitcoin ever mined started moving for the first time this week",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-05-414-million-of-the-earliest-bitcoin-ever-mined-started-moving-for-the-first-time-this-week-450781",
+      "pubDate": "Sat, 05 Dec 2026 19:26:21 +0000",
+      "summary": "Experts have attributed most of the transfers to a single early miner and not Bitcoin's mysterious creator Satoshi Nakamoto."
+    },
+    {
+      "title": "You've Been Served: Binance Sends Court Orders to Hackers Using Bitcoin Dust",
+      "url": "https://decrypt.co/384432/binance-sends-court-orders-hackers-using-bitcoin-dust",
+      "pubDate": "Wed, 02 Dec 2026 17:36:03 +0000",
+      "summary": "The crypto exchange used tiny Bitcoin transactions to deliver legal notices to thousands of addresses linked to its October hack."
+    },
+    {
+      "title": "Bitcoin ETFs shed $716 million as volume spikes amid 'largest capitulation day ever'",
+      "url": "https://www.theblock.co/news/markets/2026-12-04-bitcoin-etfs-shed-716-million-as-volume-spikes-amid-largest-capitulation-day-ever-450147",
+      "pubDate": "Fri, 04 Dec 2026 11:31:59 +0000",
+      "summary": "The bitcoin ETFs witnessed one of the highest trading days in their history, generating over $10 billion in volume."
+    },
+    {
+      "title": "Quantum scare makes bitcoin nearly 3 times more risky than gold",
+      "url": "https://www.coindesk.com/markets/2026/12/04/quantum-scare-makes-bitcoin-nearly-3-times-more-risky-than-gold",
+      "pubDate": "Fri, 04 Dec 2026 06:48:07 +0000",
+      "summary": "Bitcoin's volatility premium over gold has surged to its widest level since April 2025 as traders price in an unproven quantum risk."
+    },
+    {
+      "title": "Nearly 7 million bitcoin face a quantum threat. Here's what a cryptography break could mean",
+      "url": "https://www.coindesk.com/tech/2026/12/04/could-someone-steal-your-bitcoin-without-your-keys-the-math-behind-the-nsa-warning",
+      "pubDate": "Fri, 04 Dec 2026 06:05:43 +0000",
+      "summary": "Roughly 6.9 million BTC, including Satoshi Nakamoto's early coins, had exposed public keys."
+    },
+    {
+      "title": "Adam Back Says Bitcoin's Quantum Response Is 'Under Control' After Selloff",
+      "url": "https://bitcoinmagazine.com/news/adam-back-bitcoin-quantum-under-control",
+      "pubDate": "Sat, 05 Dec 2026 02:00:00 +0000",
+      "summary": "Blockstream CEO Adam Back told Bitcoin Magazine TV the rumors behind bitcoin's quantum selloff are overblown."
+    },
+    {
+      "title": "UTXO Management Just Locked Bitcoin in a Post-Quantum Vault",
+      "url": "https://bitcoinmagazine.com/videos/utxo-management-just-locked-bitcoin-in-a-post-quantum-vault",
+      "pubDate": "Fri, 04 Dec 2026 22:00:06 +0000",
+      "summary": "UTXO Management locked Bitcoin in a post-quantum vault on mainnet and got it back out."
+    },
+    {
+      "title": "Ripple CEO Says 2028 'No Longer Soon Enough' for Quantum-Safe XRP",
+      "url": "https://decrypt.co/384641/ripple-ceo-2028-no-longer-soon-enough-quantum-safe-xrp",
+      "pubDate": "Sat, 05 Dec 2026 17:01:02 +0000",
+      "summary": "Ripple leadership accelerates quantum resistance timeline amid industry-wide cryptography concerns."
+    },
+    {
+      "title": "BlackRock's Bitcoin ETF shrank 16.5 times faster than its gold fund during November's selloff",
+      "url": "https://cryptoslate.com/blackrocks-bitcoin-etf-lost-129m-shares-in-a-month-as-gold-held-on/",
+      "pubDate": "Sun, 06 Dec 2026 08:40:52 +0000",
+      "summary": "Both Bitcoin and gold experienced selloffs throughout November, leaving investors in two of Wall Street's flagship commodity funds nursing painful paper losses."
+    },
+    {
+      "title": "Twenty One Capital (XXI) Passes Metaplanet as Second-Largest Public Bitcoin Holder",
+      "url": "https://bitcoinmagazine.com/news/twenty-one-capital-xxi-second-bitcoin",
+      "pubDate": "Sat, 05 Dec 2026 02:30:00 +0000",
+      "summary": "Twenty One Capital bought 100.98 bitcoin for $5 million on Friday, its second buy in two days."
+    },
+    {
+      "title": "Eclair's Lightning security patch requires Bitcoin Core 32.x",
+      "url": "https://cryptoslate.com/eclairs-lightning-security-patch-requires-bitcoin-core-32-x/",
+      "pubDate": "Sat, 05 Dec 2026 18:20:37 +0000",
+      "summary": "Eclair 0.14.8 fixes a crash during payment cleanup after a restart and follows a patch for bugs that could force channels to close."
+    }
+  ]
+}
