@@ -1,1 +1,87 @@
-PLACEHOLDER
+{
+  "asof": "2026-12-06T19:01:50Z",
+  "stamp": "NEWS HUB. Headlines only. Not a ticket. DO NOT BUY from a headline.",
+  "feeds": [
+    "CoinTelegraph https://cointelegraph.com/rss",
+    "Decrypt https://decrypt.co/feed",
+    "The Block https://www.theblock.co/rss.xml",
+    "CryptoSlate https://cryptoslate.com/feed/",
+    "Bitcoin Magazine https://bitcoinmagazine.com/feed",
+    "CoinDesk https://www.coindesk.com/arc/outboundfeeds/rss",
+    "Rekt https://rekt.news"
+  ],
+  "items": [
+    {
+      "title": "Bitcoin's $8.6 billion Christmas options expiry carries a downside premium",
+      "url": "https://cryptoslate.com/bitcoins-8-6-billion-christmas-options-expiry-carries-a-downside-premium/",
+      "pubDate": "Sun, 06 Dec 2026 18:10:07 +0000",
+      "summary": "Calls led open interest on Deribit, while puts about 20% below Bitcoin's price carried 32 percentage points more implied volatility than comparable calls."
+    },
+    {
+      "title": "Rich Dad Poor Dad Author Robert Kiyosaki Dumps Bitcoin Over AI Fears",
+      "url": "https://bitcoinmagazine.com/news/robert-kiyosaki-out-of-crypto-ai",
+      "pubDate": "Sun, 06 Dec 2026 18:00:00 +0000",
+      "summary": "The Rich Dad Poor Dad author said he sold all his crypto after being told AI could hack it."
+    },
+    {
+      "title": "Ethereum Foundation says widely used cryptography is weak, urges Tornado Cash users to withdraw funds",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-06-ethereum-foundation-says-widely-used-cryptography-is-weak-urges-tornado-cash-users-to-withdraw-funds-450811",
+      "pubDate": "Sun, 06 Dec 2026 17:14:44 +0000",
+      "summary": "The foundation urged Tornado Cash users to withdraw their funds over the coming weeks but said regular ETH holders don't need to do anything."
+    },
+    {
+      "title": "Long-term Bitcoin holders accounted for nearly a third of Saturday's on-chain losses",
+      "url": "https://cryptoslate.com/long-term-bitcoin-holders-accounted-for-nearly-a-third-of-saturdays-on-chain-losses/",
+      "pubDate": "Sun, 06 Dec 2026 17:10:14 +0000",
+      "summary": "Glassnode's Dec. 5 breakdown puts about 30% of the $7.08 billion in estimated realized losses in its long-term-holder cohort."
+    },
+    {
+      "title": "Peak fear: Bitcoin VIX surged way past its peak during the FTX collapse",
+      "url": "https://www.coindesk.com/markets/2026/12/06/peak-fear-bitcoin-vix-surged-way-past-its-peak-during-the-ftx-collapse-this-week",
+      "pubDate": "Sun, 06 Dec 2026 16:31:23 +0000",
+      "summary": "Bitcoin's fear gauge, BVIV, hit an all-time high as quantum-security fears spark a panic selloff and forced selling deepens the crash."
+    },
+    {
+      "title": "Bitcoin Price Rebounds Above $47,000 a Day After Flirting With $40,000",
+      "url": "https://bitcoinmagazine.com/markets/bitcoin-price-rebounds-46000",
+      "pubDate": "Sun, 06 Dec 2026 16:09:43 +0000",
+      "summary": "The bitcoin price held above $46,000 Sunday morning, about 13% above Saturday's low near $40,880, after a short squeeze."
+    },
+    {
+      "title": "This a16z-Backed Project Says It Can Shield Bitcoin From Quantum Attacks Today-With a Laptop",
+      "url": "https://decrypt.co/384650/a16z-espresso-shield-bitcoin-quantum-attacks",
+      "pubDate": "Sun, 06 Dec 2026 16:01:03 +0000",
+      "summary": "Espresso Systems unveiled an experimental method that it says lets Bitcoin holders lock coins against future quantum attacks without a network upgrade."
+    },
+    {
+      "title": "Tornado Cash Users Told to 'Calmly' Withdraw Funds as Ethereum Foundation Flags BN254 Flaw",
+      "url": "https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw",
+      "pubDate": "Sun, 06 Dec 2026 15:18:20 +0000",
+      "summary": "The Ethereum Foundation says a curve used by Tornado Cash and other privacy tools is insecure, even against non-quantum attackers."
+    },
+    {
+      "title": "OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat",
+      "url": "https://cointelegraph.com/news/openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat",
+      "pubDate": "Sun, 06 Dec 2026 07:40:00 +0000",
+      "summary": "The AI companies said mathematical weaknesses have always existed and backed faster transition to post-quantum cryptography."
+    },
+    {
+      "title": "Payward wins conditional OCC approval for US national trust bank",
+      "url": "https://cointelegraph.com/news/payward-wins-conditional-occ-approval-for-us-national-trust-bank",
+      "pubDate": "Sun, 06 Dec 2026 14:08:00 +0000",
+      "summary": "The conditional approval marks progress toward establishing a federally regulated, bank-level custody offering under OCC oversight."
+    },
+    {
+      "title": "Binance announces post-quantum upgrade for blockchain security",
+      "url": "https://cointelegraph.com/news/binance-announces-post-quantum-upgrade-for-blockchain-security",
+      "pubDate": "Sat, 05 Dec 2026 14:23:00 +0000",
+      "summary": "The plan includes a cold-wallet migration and at least $10 million for blockchain security work."
+    },
+    {
+      "title": "Adam Back Says Bitcoin's Quantum Response Is 'Under Control' After Selloff",
+      "url": "https://bitcoinmagazine.com/news/adam-back-bitcoin-quantum-under-control",
+      "pubDate": "Sat, 05 Dec 2026 02:00:00 +0000",
+      "summary": "Blockstream CEO Adam Back told Bitcoin Magazine TV the rumors behind bitcoin's quantum selloff are overblown and that a post-quantum plan is on track."
+    }
+  ]
+}
