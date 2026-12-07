@@ -1,1 +1,195 @@
-PLACEHOLDER
+{
+  "asof": "2026-12-07T17:03:36Z",
+  "stamp": "NEWS HUB. Headlines only. Not a ticket. DO NOT BUY from a headline.",
+  "feeds": [
+    "CoinTelegraph https://cointelegraph.com/rss",
+    "Decrypt https://decrypt.co/feed",
+    "The Block https://www.theblock.co/rss.xml",
+    "CryptoSlate https://cryptoslate.com/feed/",
+    "Bitcoin Magazine https://bitcoinmagazine.com/.rss/full/",
+    "CoinDesk https://www.coindesk.com/arc/outboundfeeds/rss",
+    "Rekt https://rekt.news"
+  ],
+  "items": [
+    {
+      "title": "NYSE parent ICE to allow USDC as collateral for crypto futures",
+      "url": "https://cointelegraph.com/news/nyse-parent-ice-usdc-as-collateral-crypto-futures",
+      "pubDate": "Mon, 07 Dec 2026 16:52:29 +0000",
+      "summary": "The rule change takes effect Dec. 21 and could enable near-real-time margin calls outside traditional banking hours, including overnight and eventually on weeke"
+    },
+    {
+      "title": "Here's what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
+      "pubDate": "Mon, 07 Dec 2026 14:10:09 +0000",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regula"
+    },
+    {
+      "title": "UK to extend digital securities sandbox to 2032 under Project Athena",
+      "url": "https://cointelegraph.com/news/uk-project-athena-accelerate-financial-markets-tokenization",
+      "pubDate": "Mon, 07 Dec 2026 13:51:07 +0000",
+      "summary": "The UK Treasury expects tax guidance on tokenized funds by year-end and plans to replace paper share certificates with digital records from December 2027."
+    },
+    {
+      "title": "Strategy buys 500 Bitcoin despite $24B in unrealized losses",
+      "url": "https://cointelegraph.com/news/strategy-buy-500-bitcoin-unrealized-losses",
+      "pubDate": "Mon, 07 Dec 2026 13:29:45 +0000",
+      "summary": "Strategy's Bitcoin holdings rose to 853,000 BTC, while most of the $319.7 million it raised from common stock sales went toward preferred share buybacks."
+    },
+    {
+      "title": "Bitcoin's AI security risks are harder to predict than quantum threats",
+      "url": "https://cointelegraph.com/news/bitcoins-ai-security-risk-vs-quantum-threat",
+      "pubDate": "Mon, 07 Dec 2026 13:08:46 +0000",
+      "summary": "Developers can track advances in quantum hardware, but AI could uncover weaknesses in the math behind Bitcoin signatures, Ethan Heilman says."
+    },
+    {
+      "title": "Quantum-exposed Bitcoin supply falls 3.7% as early miner moves $714M",
+      "url": "https://cointelegraph.com/news/quantum-exposed-bitcoin-falls-miner-moves-galaxy",
+      "pubDate": "Mon, 07 Dec 2026 11:38:28 +0000",
+      "summary": "Galaxy Research traced 15,400 BTC to 308 block rewards from 2009 and 2010. Separately, Binance moved about $15 billion in BTC to eight new addresses."
+    },
+    {
+      "title": "Bitcoin Bounces as Crypto Market Fear Hits All-Time High: Is the Worst Over?",
+      "url": "https://decrypt.co/384686/bitcoin-price-bounces-crypto-market-fear-all-time-high",
+      "pubDate": "Mon, 07 Dec 2026 16:46:02 +0000",
+      "summary": "Bitcoin recovered from a near-three-year low as AI developers downplayed cryptographic risks, but record market fear and a looming Federal Reserve rate hike thr"
+    },
+    {
+      "title": "'Fire, Ready, Aim': Tom Lee Buys the Ethereum Dip Through the Quantum Crash",
+      "url": "https://decrypt.co/384712/fire-ready-aim-tom-lee-buys-ethereum-dip-quantum-crash",
+      "pubDate": "Mon, 07 Dec 2026 16:25:06 +0000",
+      "summary": "Bitmine Chairman Tom Lee dismissed the quantum- and AI-driven crash as a \"fire, ready, aim\" reaction, citing Anthropic and OpenAI's assurance that their finding"
+    },
+    {
+      "title": "Morning Minute: The NSA Wants Clearances for AI Cryptography Research",
+      "url": "https://decrypt.co/384674/morning-minute-the-nsa-wants-clearances-for-ai-cryptography-research",
+      "pubDate": "Mon, 07 Dec 2026 14:37:02 +0000",
+      "summary": "Crypto prices fell off a cliff on Friday, largely due to the \"cryptography is cracked\" rumor mill. Now the NSA is stepping in..."
+    },
+    {
+      "title": "Strategy Buys $24M in Bitcoin, Says the 'Fear Is Louder Than the Threat'",
+      "url": "https://decrypt.co/384675/strategy-buys-24m-in-bitcoin-says-the-fear-is-louder-than-the-threat",
+      "pubDate": "Mon, 07 Dec 2026 13:51:41 +0000",
+      "summary": "Michael Saylor's firm also repurchased $293 million of its STRC preferred stock, as rival Bitcoin treasury firms take a more defensive stance."
+    },
+    {
+      "title": "UK Regulators Target 2028 for Permanent Tokenized Securities Regime",
+      "url": "https://decrypt.co/384672/uk-regulators-target-2028-for-permanent-tokenized-securities-regime",
+      "pubDate": "Mon, 07 Dec 2026 11:40:49 +0000",
+      "summary": "The UK is aiming for a permanent regime for tokenized securities by 2028."
+    },
+    {
+      "title": "UK's Smarter Web Company Sells Over a Quarter of Its Bitcoin to Repay Coinbase Loan",
+      "url": "https://decrypt.co/384670/uks-smarter-web-company-sells-over-a-quarter-of-its-bitcoin-to-repay-coinbase-loan",
+      "pubDate": "Mon, 07 Dec 2026 11:15:00 +0000",
+      "summary": "The company sold 805 BTC to clear its Coinbase loan."
+    },
+    {
+      "title": "DTCC, Broadridge to bring onchain proxy voting to tokenized stocks in 2027",
+      "url": "https://www.theblock.co/news/business/2026-12-07-dtcc-broadridge-onchain-proxy-voting-tokenized-equities-451118",
+      "pubDate": "Mon, 07 Dec 2026 16:46:42 +0000",
+      "summary": "DTCC is moving tokenized equities closer to functional parity with traditional securities by bringing shareholder governance onchain."
+    },
+    {
+      "title": "Strive scoops up another 758 BTC for $35 million, becomes largest public company",
+      "url": "https://www.theblock.co/news/business/2026-12-07-strive-scoops-up-another-758-btc-for-35-million-becomes-largest-public-company-451100",
+      "pubDate": "Mon, 07 Dec 2026 16:20:00 +0000",
+      "summary": "Strive adds 758 BTC."
+    },
+    {
+      "title": "BlackRock, Coinbase and Strategy back Bitcoin developers' quantum security push",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-07-blackrock-coinbase-strategy-back-bitcoin-developers-quantum-security-push-451090",
+      "pubDate": "Mon, 07 Dec 2026 16:00:00 +0000",
+      "summary": "Major firms support post-quantum efforts."
+    },
+    {
+      "title": "Elon Musk says Bitcoin has 'plenty of time' to address cryptographic threats as Tesla ends SpaceX merger talks",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-07-elon-musk-bitcoin-plenty-of-time-to-address-cryptographic-threats-tesla-spacex-merger-end-451105",
+      "pubDate": "Mon, 07 Dec 2026 15:38:54 +0000",
+      "summary": "Musk said Bitcoin had time to upgrade its cryptography."
+    },
+    {
+      "title": "Tom Lee calls crypto selloff over AI and quantum fears a 'fire, ready, aim' reaction as Bitmine adds 8,623 ETH",
+      "url": "https://www.theblock.co/news/business/2026-12-07-tom-lee-calls-crypto-selloff-over-ai-and-quantum-fears-a-fire-ready-aim-reaction-as-bitmine-adds-8623-eth-450927",
+      "pubDate": "Mon, 07 Dec 2026 14:56:59 +0000",
+      "summary": "Bitmine bought 8,623 ETH, bringing treasury to 6.1 million ETH."
+    },
+    {
+      "title": "Michael Saylor's Strategy buys another 500 BTC despite $24 billion in unrealized losses",
+      "url": "https://www.theblock.co/news/business/2026-12-07-michael-saylors-strategy-buys-another-500-btc-despite-24-billion-in-unrealized-losses-450900",
+      "pubDate": "Mon, 07 Dec 2026 13:30:00 +0000",
+      "summary": "Strategy continues accumulation."
+    },
+    {
+      "title": "Vitalik Buterin says AI doesn't need to break cryptography to put crypto at risk",
+      "url": "https://cryptoslate.com/vitalik-buterin-says-ai-doesnt-need-to-break-cryptography-to-put-crypto-at-risk/",
+      "pubDate": "Mon, 07 Dec 2026 16:20:57 +0000",
+      "summary": "A separate Ethereum Foundation advisory on BN254 shows why a loss of security margin can justify action before a practical break is public."
+    },
+    {
+      "title": "Michael Saylor opposes freezing anyone's Bitcoin as quantum security debate heats up",
+      "url": "https://cryptoslate.com/michael-saylor-opposes-freezing-anyones-bitcoin-as-quantum-security-debate-heats-up/",
+      "pubDate": "Mon, 07 Dec 2026 15:00:39 +0000",
+      "summary": "Strategy executive backed optional protections."
+    },
+    {
+      "title": "Kraken's Tesla and Nvidia futures can cost you money over the weekend",
+      "url": "https://cryptoslate.com/krakens-tesla-and-nvidia-futures-can-cost-you-money-over-the-weekend/",
+      "pubDate": "Mon, 07 Dec 2026 14:00:00 +0000",
+      "summary": "Weekend futures trading risks."
+    },
+    {
+      "title": "Bitcoin rebounds 19% from its weekend low, then slips back below $48,000",
+      "url": "https://cryptoslate.com/bitcoin-rebounds-19-from-its-weekend-low-then-slips-back-below-48000/",
+      "pubDate": "Mon, 07 Dec 2026 13:00:00 +0000",
+      "summary": "BTC volatility continues."
+    },
+    {
+      "title": "Binance and Coinbase resume ApeCoin transfers but a $9.9 million exploit leaves ApeChain users stranded",
+      "url": "https://cryptoslate.com/binance-and-coinbase-resume-apecoin-transfers-but-a-9-9-million-exploit-leaves-apechain-users-stranded/",
+      "pubDate": "Mon, 07 Dec 2026 13:00:19 +0000",
+      "summary": "Exploit on ApeChain; transfers resumed on some platforms."
+    },
+    {
+      "title": "Oil rises after five tanker attacks off the UAE as Bitcoin faces a Fed test",
+      "url": "https://cryptoslate.com/oil-rises-after-five-tanker-attacks-off-the-uae-as-bitcoin-faces-a-fed-test/",
+      "pubDate": "Mon, 07 Dec 2026 11:00:00 +0000",
+      "summary": "Macro pressures on BTC."
+    },
+    {
+      "title": "Tesla (TSLA) Calls Off SpaceX (SPCX) Merger as Musk Spends Weekend Defending Bitcoin",
+      "url": "https://bitcoinmagazine.com/news/tesla-tsla-calls-off-spacex-spcx-merger",
+      "pubDate": "Mon, 07 Dec 2026 15:50:00 +0000",
+      "summary": "Tesla said Monday that talks to merge with SpaceX have ended."
+    },
+    {
+      "title": "BlackRock, Coinbase, Strategy Back Developer Push for Post-Quantum Bitcoin Signatures",
+      "url": "https://bitcoinmagazine.com/news/blackrock-coinbase-strategy-back-developer-push-for-post-quantum-bitcoin-signatures",
+      "pubDate": "Mon, 07 Dec 2026 15:30:00 +0000",
+      "summary": "Support for quantum-resistant signatures."
+    },
+    {
+      "title": "H100 Loses 92.8 Bitcoin in Deribit Liquidations Days After Launching Active Trading",
+      "url": "https://bitcoinmagazine.com/news/h100-loses-928-bitcoin-in-deribit-liquidations",
+      "pubDate": "Mon, 07 Dec 2026 15:00:00 +0000",
+      "summary": "Liquidations hit H100."
+    },
+    {
+      "title": "Smarter Web Sells 805 Bitcoin at $44,400 to Clear Coinbase Loan",
+      "url": "https://bitcoinmagazine.com/news/smarter-web-sells-805-bitcoin-at-44400",
+      "pubDate": "Mon, 07 Dec 2026 14:30:00 +0000",
+      "summary": "Sold 805 BTC to repay Coinbase loan in full, cutting holdings by 28%."
+    },
+    {
+      "title": "Strive (ASST) Buys 758 Bitcoin for $34.6 Million, Claims No. 2 Public Holder Spot",
+      "url": "https://bitcoinmagazine.com/news/strive-asst-buys-758-bitcoin-for-346-million",
+      "pubDate": "Mon, 07 Dec 2026 13:50:00 +0000",
+      "summary": "Strive increases BTC holdings."
+    },
+    {
+      "title": "Strategy (MSTR) Buys 500 Bitcoin at $48,270, Spends $293M on STRC",
+      "url": "https://bitcoinmagazine.com/news/strategy-buys-500-bitcoin-at-48270",
+      "pubDate": "Mon, 07 Dec 2026 13:36:39 +0000",
+      "summary": "Strategy bought 500 bitcoin for $24.1 million last week."
+    }
+  ]
+}
