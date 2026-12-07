@@ -1,1 +1,75 @@
-PLACEHOLDER_CONTENT
+{
+  "asof": "2026-12-07T16:03:00Z",
+  "stamp": "NEWS HUB. Headlines only. Not a ticket. DO NOT BUY from a headline.",
+  "feeds": [
+    "CoinTelegraph https://cointelegraph.com/rss",
+    "Decrypt https://decrypt.co/feed",
+    "The Block https://www.theblock.co/rss.xml",
+    "CryptoSlate https://cryptoslate.com/feed/",
+    "Bitcoin Magazine https://bitcoinmagazine.com/.rss/full/",
+    "CoinDesk https://www.coindesk.com/arc/outboundfeeds/rss",
+    "Rekt https://rekt.news"
+  ],
+  "items": [
+    {
+      "title": "Strategy buys 500 Bitcoin despite $24B in unrealized losses",
+      "url": "https://cointelegraph.com/news/strategy-buy-500-bitcoin-unrealized-losses",
+      "pubDate": "Mon, 07 Dec 2026 13:29:45 +0000",
+      "summary": "Strategy holdings rose while most raised capital went to preferred share buybacks."
+    },
+    {
+      "title": "Tom Lee calls crypto selloff over AI and quantum fears a fire, ready, aim reaction as Bitmine adds 8,623 ETH",
+      "url": "https://www.theblock.co/news/business/2026-12-07-tom-lee-calls-crypto-selloff-over-ai-and-quantum-fears-a-fire-ready-aim-reaction-as-bitmine-adds-8623-eth-450927",
+      "pubDate": "Mon, 07 Dec 2026 14:56:59 +0000",
+      "summary": "Bitmine bought 8,623 ETH, bringing treasury to 6.1 million ETH."
+    },
+    {
+      "title": "Smarter Web Sells 805 Bitcoin at $44,400 to Clear Coinbase Loan",
+      "url": "https://bitcoinmagazine.com/news/smarter-web-sells-805-bitcoin-at-44400",
+      "pubDate": "Mon, 07 Dec 2026 14:30:00 +0000",
+      "summary": "Sold 805 BTC to repay Coinbase loan in full, cutting holdings by 28%."
+    },
+    {
+      "title": "Morning Minute: The NSA Wants Clearances for AI Cryptography Research",
+      "url": "https://decrypt.co/384674/morning-minute-the-nsa-wants-clearances-for-ai-cryptography-research",
+      "pubDate": "Mon, 07 Dec 2026 14:37:02 +0000",
+      "summary": "Crypto prices fell on cryptography rumor mill; NSA stepping in on AI cryptography research."
+    },
+    {
+      "title": "Michael Saylor opposes freezing anyones Bitcoin as quantum security debate heats up",
+      "url": "https://cryptoslate.com/michael-saylor-opposes-freezing-anyones-bitcoin-as-quantum-security-debate-heats-up/",
+      "pubDate": "Mon, 07 Dec 2026 15:00:39 +0000",
+      "summary": "Strategy executive backed optional protections."
+    },
+    {
+      "title": "Spot bitcoin ETFs shed $1.8 billion in second-largest weekly outflow on record",
+      "url": "https://www.theblock.co/news/markets/2026-12-07-spot-bitcoin-etfs-second-largest-weekly-outflow-450864",
+      "pubDate": "Mon, 07 Dec 2026 06:11:51 +0000",
+      "summary": "Second-largest weekly outflow on record for spot BTC ETFs."
+    },
+    {
+      "title": "Elon Musk says Bitcoin has plenty of time to address cryptographic threats",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-07-elon-musk-bitcoin-plenty-of-time-to-address-cryptographic-threats-tesla-spacex-merger-end-451105",
+      "pubDate": "Mon, 07 Dec 2026 15:38:54 +0000",
+      "summary": "Musk said Bitcoin had time to upgrade its cryptography."
+    },
+    {
+      "title": "Binance and Coinbase resume ApeCoin transfers but a $9.9 million exploit leaves ApeChain users stranded",
+      "url": "https://cryptoslate.com/binance-and-coinbase-resume-apecoin-transfers-but-a-9-9-million-exploit-leaves-apechain-users-stranded/",
+      "pubDate": "Mon, 07 Dec 2026 13:00:19 +0000",
+      "summary": "Exploit on ApeChain; transfers resumed on some platforms."
+    },
+    {
+      "title": "Bitcoin bounces after hitting two-year low as AI firms play down encryption threat",
+      "url": "https://www.coindesk.com/markets/2026/12/07/bitcoin-bounces-after-hitting-two-year-low-as-ai-firms-play-down-encryption-threat",
+      "pubDate": "Mon, 07 Dec 2026 11:41:50 +0000",
+      "summary": "BTC rebounding from weekend low near $40,800."
+    },
+    {
+      "title": "Tesla ends SpaceX merger talks after failing to agree on valuation; Hyperliquid TSLA perp drops 9%",
+      "url": "https://www.coindesk.com/markets/2026/12/07/tesla-ends-spacex-merger-talks-after-failing-to-agree-on-valuation-hyperliquid-tsla-perp-drops-9",
+      "pubDate": "Mon, 07 Dec 2026 12:00:36 +0000",
+      "summary": "Hyperliquid TSLA perpetual fell about 9%."
+    }
+  ]
+}
