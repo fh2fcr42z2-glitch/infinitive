@@ -1,1 +1,29 @@
-PLACEHOLDER_FULL_JSON
+{
+  "asof": "2026-12-08T22:03:41Z",
+  "stamp": "NEWS HUB. Headlines only. Not a ticket. DO NOT BUY from a headline.",
+  "feeds": [
+    "CoinTelegraph https://cointelegraph.com/rss",
+    "Decrypt https://decrypt.co/feed",
+    "The Block https://www.theblock.co/rss.xml",
+    "CryptoSlate https://cryptoslate.com/feed/",
+    "Bitcoin Magazine https://bitcoinmagazine.com/.rss/full/",
+    "CoinDesk https://www.coindesk.com/arc/outboundfeeds/rss",
+    "Rekt https://rekt.news"
+  ],
+  "items": [
+    {
+      "source": "CoinTelegraph",
+      "title": "Nexo eyes two crypto exchange deals before year-end as funding tightens",
+      "url": "https://cointelegraph.com/news/nexo-two-crypto-exchange-deals-year-end-2026-funding-tightens?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Tue, 08 Dec 2026 21:19:13 +0000",
+      "summary": "The crypto lender is looking to buy businesses with established users and infrastructure as Bitcoin's downturn squeezes the industry."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Tether plans stake in Ethena Labs to widen its DeFi reach",
+      "url": "https://cointelegraph.com/news/tether-invest-ethena-labs-widen-defi-stablecoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Tue, 08 Dec 2026 19:36:24 +0000",
+      "summary": "Ethena will launch a USDT lending business in early 2027 and expand its use of Tether's gold-backed token in strategies supporting USDe."
+    }
+  ]
+}
