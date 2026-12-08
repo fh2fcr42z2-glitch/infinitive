@@ -1,1 +1,25 @@
-PLACEHOLDER_WILL_FAIL
+{
+  "asof": "2026-12-08T17:04:22Z",
+  "stamp": "NEWS HUB. Headlines only. Not a ticket. DO NOT BUY from a headline.",
+  "feeds": [
+    "CoinTelegraph https://cointelegraph.com/rss",
+    "Decrypt https://decrypt.co/feed",
+    "The Block https://www.theblock.co/rss.xml",
+    "CryptoSlate https://cryptoslate.com/feed/",
+    "Bitcoin Magazine https://bitcoinmagazine.com/.rss/full/",
+    "CoinDesk https://www.coindesk.com/arc/outboundfeeds/rss",
+    "Rekt https://rekt.news"
+  ],
+  "items": [
+    {"source": "CoinTelegraph", "title": "SEC proposes broker-dealer overhaul to bring crypto, securities under one roof", "url": "https://cointelegraph.com/news/sec-proposes-new-rules-broker-dealers-crypto-tokenized-securities", "pubDate": "Tue, 08 Dec 2026 16:18:59 +0000", "summary": "The US SEC's proposed rules could make it easier for traditional financial firms to offer crypto services."},
+    {"source": "CoinTelegraph", "title": "Should Bitcoin honor old keys if quantum computers can forge signatures?", "url": "https://cointelegraph.com/news/should-bitcoin-honor-old-keys-if-quantum-computers-can-forge-signatures", "pubDate": "Tue, 08 Dec 2026 15:43:28 +0000", "summary": "BlackRock, Fidelity Digital Assets and Coinbase are backing a quantum-resistant way to spend Bitcoin. Who gets to spend the coins that never move to it?"},
+    {"source": "CoinTelegraph", "title": "Crypto hacks nearly triple as AI reshapes the hunt for security flaws: Immunefi", "url": "https://cointelegraph.com/news/crypto-hacks-nearly-triple-ai-hunt-security-flaws-immunefi", "pubDate": "Tue, 08 Dec 2026 15:29:27 +0000", "summary": "Blockchain security firm Immunefi confirmed 37 critical security flaws in November, up from six a year earlier, with 19 putting user funds directly at risk."},
+    {"source": "The Block", "title": "Zcash holders back post-quantum upgrades and shielded pool safeguards in near-unanimous vote", "url": "https://www.theblock.co/news/ecosystems/2026-12-08-zcash-holders-back-post-quantum-upgrades-shielded-pool-safeguards-near-unanimous-vote-451502", "pubDate": "Tue, 08 Dec 2026 16:35:39 +0000", "summary": "Zcash holders signal support for three measures aimed at mitigating future cryptographic threats."},
+    {"source": "The Block", "title": "SEC proposes broker-dealer custody and capital rules for crypto, sets test for 20% haircut", "url": "https://www.theblock.co/news/markets/2026-12-08-sec-proposes-broker-dealer-financial-responsibility-rules-crypto-assets-451551", "pubDate": "Tue, 08 Dec 2026 16:18:00 +0000", "summary": "The SEC proposed extending broker-dealer financial responsibility rules to crypto, with a 20% haircut test for crypto commodities and 2% for payment stablecoins."},
+    {"source": "The Block", "title": "Ethena to lend USDT against bitcoin, ether and gold as Tether plans investment", "url": "https://www.theblock.co/news/business/2026-12-08-ethena-to-lend-usdt-against-bitcoin-ether-and-gold-as-tether-plans-investment-451491", "pubDate": "Tue, 08 Dec 2026 14:43:16 +0000", "summary": "Tether plans to invest in Ethena as the DeFi protocol prepares a USDT-backed lending business for institutional borrowers."},
+    {"source": "CryptoSlate", "title": "Bitcoin developers propose a backup spending route for the post-quantum era", "url": "https://cryptoslate.com/bitcoin-developers-propose-a-backup-spending-route-for-the-post-quantum-era/", "pubDate": "Tue, 08 Dec 2026 17:00:14 +0000", "summary": "The design adds a SHRINCS-based route that could keep coins spendable if the network later disables P-521-only signing."},
+    {"source": "CryptoSlate", "title": "Bitcoin ETF investors are sitting on $30 billion in losses but Fidelity just drew a wave of fresh money", "url": "https://cryptoslate.com/bitcoin-etf-investors-are-sitting-on-30-billion-in-losses-but-fidelity-just-drew-a-wave-of-fresh-money/", "pubDate": "Tue, 08 Dec 2026 16:00:06 +0000", "summary": "Farside's Dec. 7 tally showed withdrawals at BlackRock and Morgan Stanley, with Invesco's BTCO still pending."},
+    {"source": "Bitcoin Magazine", "title": "SEC Proposes Rules Letting Broker-Dealers Custody Bitcoin Alongside Stocks", "url": "https://bitcoinmagazine.com/news/sec-proposes-rules-letting-broker-dealers-custody-bitcoin-alongside-stocks", "pubDate": "Tue, 08 Dec 2026 16:00:00 +0000", "summary": "New SEC proposals aim to allow traditional broker-dealers to hold Bitcoin and other crypto assets in custody."},
+    {"source": "Bitcoin Magazine", "title": "Labor Department Finalizes 401(k) Rule Clearing Path for Bitcoin, Crypto and Private Assets", "url": "https://bitcoinmagazine.com/news/labor-department-finalizes-401k-rule-clearing-path-for-bitcoin-crypto-and-private-assets", "pubDate": "Tue, 08 Dec 2026 15:30:00 +0000", "summary": "The rule change opens the door for 401(k) plans to include Bitcoin and crypto as investment options."}
+  ]
+}
