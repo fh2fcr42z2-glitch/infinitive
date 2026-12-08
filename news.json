@@ -1,1 +1,36 @@
-See /tmp/news_min.json for full content - tool length limit in this context
+{
+  "asof": "2026-12-08T21:02:01Z",
+  "stamp": "NEWS HUB. Headlines only. Not a ticket. DO NOT BUY from a headline.",
+  "feeds": [
+    "CoinTelegraph https://cointelegraph.com/rss",
+    "Decrypt https://decrypt.co/feed",
+    "The Block https://www.theblock.co/rss.xml",
+    "CryptoSlate https://cryptoslate.com/feed/",
+    "Bitcoin Magazine https://bitcoinmagazine.com/.rss/full/",
+    "CoinDesk https://www.coindesk.com/arc/outboundfeeds/rss",
+    "Rekt https://rekt.news"
+  ],
+  "items": [
+    {
+      "source": "CoinTelegraph",
+      "title": "Tether plans stake in Ethena Labs to widen its DeFi reach",
+      "url": "https://cointelegraph.com/news/tether-invest-ethena-labs-widen-defi-stablecoin",
+      "pubDate": "Tue, 08 Dec 2026 19:36:24 +0000",
+      "summary": "Ethena will launch a USDT lending business in early 2027."
+    },
+    {
+      "source": "Decrypt",
+      "title": "Bitcoin Developers Have a Plan B if AI or Quantum Computers Break Its Future Security",
+      "url": "https://decrypt.co/384846/bitcoin-developers-plan-b-quantum-computers-break-future-security",
+      "pubDate": "Tue, 08 Dec 2026 20:36:02 +0000",
+      "summary": "Developers propose a backup spending route for post-quantum era."
+    },
+    {
+      "source": "The Block",
+      "title": "Department of Labor clears regulatory path for crypto in 401(k)s despite volatility concerns",
+      "url": "https://www.theblock.co/news/regulation/2026-12-08-department-of-labor-clears-regulatory-path-for-crypto-in-401ks",
+      "pubDate": "Tue, 08 Dec 2026 19:38:12 +0000",
+      "summary": "DOL rule outlines steps for alternative assets in 401(k)s."
+    }
+  ]
+}
