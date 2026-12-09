@@ -52,6 +52,27 @@
       "url": "https://www.theblock.co/news/ecosystems/2026-12-09-david-tse-bitcoin-encryption-scheme-praxis-452558",
       "pubDate": "Wed, 09 Dec 2026 09:01:05 +0000",
       "summary": "Tse says Praxis could potentially replace Bitcoin's challenge games in bridges and covenants with a single ordinary transaction."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Polymarket says secured funds and pledges top fundraising target",
+      "url": "https://cointelegraph.com/news/polymarket-raise-delay-concerns-mount-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Wed, 09 Dec 2026 14:41:15 +0000",
+      "summary": "The Financial Times reported earlier that investor concerns about competition from Kalshi and political backlash have delayed Polymarket's proposed $1 billion round."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Google researchers' Bitcoin quantum attack scenario needs up to 37 machines",
+      "url": "https://cointelegraph.com/news/google-researchers-bitcoin-attack-needs-up-to-37-hypothetical-machines?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Wed, 09 Dec 2026 14:16:46 +0000",
+      "summary": "The proposed method could recover Bitcoin private keys in 21 seconds using a fleet of quantum computers with capabilities beyond existing hardware."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Bitcoin's race to PQAI: Will it upgrade in time?",
+      "url": "https://cointelegraph.com/magazine/bitcoins-race-to-pqai-will-it-upgrade-in-time?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Wed, 09 Dec 2026 13:30:00 +0000",
+      "summary": "'The Avengers' new plan to upgrade Bitcoin to post quantum and post-AI is technically achievable but gaining consensus for a soft fork in time will be challenging."
     }
   ]
 }
