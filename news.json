@@ -10,5 +10,20 @@
     "CoinDesk https://www.coindesk.com/arc/outboundfeeds/rss",
     "Rekt https://rekt.news"
   ],
-  "items": []
+  "items": [
+    {
+      "source": "CoinTelegraph",
+      "title": "GameStop empties Bitcoin holdings less than 18 months after first buy",
+      "url": "https://cointelegraph.com/news/gamestop-empties-bitcoin-holdings-less-than-18-months-after-first-buy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Tue, 08 Dec 2026 23:35:03 +0000",
+      "summary": "GameStop CEO Ryan Cohen previously described Bitcoin as a hedge against inflation and global money printing."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Here\u2019s what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Tue, 08 Dec 2026 22:34:51 +0000",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
+    }
+  ]
 }
