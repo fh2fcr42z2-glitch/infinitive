@@ -1,1 +1,29 @@
-PLACEHOLDER
+{
+  "asof": "2026-12-09T16:14:14Z",
+  "stamp": "NEWS HUB. Headlines only. Not a ticket. DO NOT BUY from a headline.",
+  "feeds": [
+    "CoinTelegraph https://cointelegraph.com/rss",
+    "Decrypt https://decrypt.co/feed",
+    "The Block https://www.theblock.co/rss.xml",
+    "CryptoSlate https://cryptoslate.com/feed/",
+    "Bitcoin Magazine https://bitcoinmagazine.com/.rss/full/",
+    "CoinDesk https://www.coindesk.com/arc/outboundfeeds/rss",
+    "Rekt https://rekt.news"
+  ],
+  "items": [
+    {
+      "source": "The Block",
+      "title": "Ethereum Foundation and Bitmine back DC policy group as quantum fears put Ethereum in 'war mode'",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-09-ethereum-foundation-bitmine-fund-decentralization-research-center-2027-451585",
+      "pubDate": "Wed, 09 Dec 2026 14:00:00 +0000",
+      "summary": "Decentralization Research Center lands 2027 funding from EF and Bitmine as post-quantum security concerns mount on Ethereum."
+    },
+    {
+      "source": "The Block",
+      "title": "Bitcoin likely hit cycle low in last week's selloff, K33 says, as price rebounds toward $50,000 ahead of Fed decision",
+      "url": "https://www.theblock.co/news/markets/2026-12-09-bitcoin-likely-hit-cycle-low-in-last-weeks-selloff-k33-says-as-price-rebounds-toward-50000-ahead-of-fed-decision-452605",
+      "pubDate": "Wed, 09 Dec 2026 13:45:02 +0000",
+      "summary": "K33 says bitcoin likely reached its cycle low, with choppy trading the most likely next phase after last week's selloff."
+    }
+  ]
+}
