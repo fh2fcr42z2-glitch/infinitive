@@ -10,5 +10,258 @@
     "CoinDesk https://www.coindesk.com/arc/outboundfeeds/rss",
     "Rekt https://rekt.news"
   ],
-  "items": []
+  "items": [
+    {
+      "source": "CoinTelegraph",
+      "title": "Bitcoin's race to PQAI: Will it upgrade in time?",
+      "url": "https://cointelegraph.com/magazine/bitcoins-race-to-pqai-will-it-upgrade-in-time?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Wed, 09 Dec 2026 13:30:00 +0000",
+      "summary": "'The Avengers' new plan to upgrade Bitcoin to post quantum and post-AI is technically achievable... but gaining consensus for a soft fork in time will be challenging."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Here's what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Wed, 09 Dec 2026 13:24:23 +0000",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "AI anxiety and housing costs push young US adults toward speculation",
+      "url": "https://cointelegraph.com/news/ai-anxiety-prediction-markets-fueling-speculation-economy-delphi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Wed, 09 Dec 2026 12:59:48 +0000",
+      "summary": "Rising barriers to homeownership and AI-driven job uncertainty may be making speculative bets more appealing to young Americans."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Bitcoin's realized price fell for a month before crash to $40.8K",
+      "url": "https://cointelegraph.com/markets/bitcoins-realized-price-fell-month-before-crash?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Wed, 09 Dec 2026 11:05:16 +0000",
+      "summary": "Bitcoin's realized price began falling in early November, a month before BTC plunged to its lowest level in nearly three years."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Hyperliquid weekly fees hit record $39M as HYPE price falls",
+      "url": "https://cointelegraph.com/news/hyperliquid-fees-record-hype-price-decline?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Wed, 09 Dec 2026 10:51:03 +0000",
+      "summary": "Hyperliquid generated a record $39 million in weekly fees despite a broader crypto market sell-off that dragged its native HYPE token down nearly 10% over seven days."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Cboe taps Ondo to explore US trading venue for tokenized stocks",
+      "url": "https://cointelegraph.com/news/cboe-ondo-mou-explore-us-tokenized-securities-venue?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Wed, 09 Dec 2026 10:01:29 +0000",
+      "summary": "Cboe and Ondo are also weighing plans to bring US-listed stocks and exchange-traded funds onchain for eligible investors overseas."
+    },
+    {
+      "source": "Decrypt",
+      "title": "Bitcoin ETF Buyers Return With $632M in Two Days as BTC Tests $50K",
+      "url": "https://decrypt.co/384862/bitcoin-etf-buyers-return-with-632m-as-bitcoin-tests-50k",
+      "pubDate": "Wed, 09 Dec 2026 13:40:05 +0000",
+      "summary": "U.S. spot Bitcoin ETFs took in around $632 million on Monday and Tuesday, but analysts warn it may be too early to call a turn."
+    },
+    {
+      "source": "Decrypt",
+      "title": "$62M Crypto Fraudster Who Disguised Himself With Wigs on Investor Calls Pleads Guilty",
+      "url": "https://decrypt.co/384867/62m-crypto-fraudster-who-disguised-himself-with-wigs-on-investor-calls-pleads-guilty",
+      "pubDate": "Wed, 09 Dec 2026 13:23:41 +0000",
+      "summary": "Kristijan Krstic ran more than 20 fake trading and Bitcoin mining platforms, using false identities and disguises to deceive investors."
+    },
+    {
+      "source": "Decrypt",
+      "title": "Morning Minute: Labor Department Opens the 401(k) Door to Crypto",
+      "url": "https://decrypt.co/384863/morning-minute-labor-department-opens-the-401k-door-to-crypto",
+      "pubDate": "Wed, 09 Dec 2026 13:02:58 +0000",
+      "summary": "The market likes it, with Bitcoin rallying on the back of the news alongside a two-day streak of ETF inflows."
+    },
+    {
+      "source": "Decrypt",
+      "title": "Binance Hack Pushed Crypto 'Up the Agenda,' Says Global Watchdog FATF",
+      "url": "https://decrypt.co/384859/binance-hack-pushed-crypto-up-the-agenda-says-global-watchdog-fatf",
+      "pubDate": "Wed, 09 Dec 2026 12:06:00 +0000",
+      "summary": "FATF President Giles Thomson said the watchdog has launched a \"short, sharp review\" of countries yet to implement its crypto standard."
+    },
+    {
+      "source": "Decrypt",
+      "title": "GameStop Sells $329M in Bitcoin, Exiting the Treasury It Built for $500M",
+      "url": "https://decrypt.co/384856/gamestop-sells-329m-in-bitcoin-exiting-the-treasury-it-built-for-500m",
+      "pubDate": "Wed, 09 Dec 2026 09:49:02 +0000",
+      "summary": "GameStop has offloaded all of its Bitcoin, a quarterly filing shows, ending a treasury bet it began with a $500 million purchase in 2025."
+    },
+    {
+      "source": "Decrypt",
+      "title": "'Can You Shut Up Already?': Crypto World Turns on Cloudflare's 'Serial Vagueposter' Over Another Bitcoin Warning",
+      "url": "https://decrypt.co/384853/cloudflare-ceo-bitcoin-quantum-warning-backlash",
+      "pubDate": "Tue, 08 Dec 2026 21:46:03 +0000",
+      "summary": "Matthew Prince reignited the debate over Bitcoin's cryptographic security, drawing criticism from industry figures over his vague warnings and prompting a Community Note questioning the evidence behind his latest claim."
+    },
+    {
+      "source": "The Block",
+      "title": "Ethereum Foundation and Bitmine back DC policy group as quantum fears put Ethereum in 'war mode'",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-09-ethereum-foundation-bitmine-fund-decentralization-research-center-2027-451585",
+      "pubDate": "Wed, 09 Dec 2026 14:00:00 +0000",
+      "summary": "Decentralization Research Center lands 2027 funding from EF and Bitmine as post-quantum security concerns mount on Ethereum."
+    },
+    {
+      "source": "The Block",
+      "title": "Bitcoin likely hit cycle low in last week's selloff, K33 says, as price rebounds toward $50,000 ahead of Fed decision",
+      "url": "https://www.theblock.co/news/markets/2026-12-09-bitcoin-likely-hit-cycle-low-in-last-weeks-selloff-k33-says-as-price-rebounds-toward-50000-ahead-of-fed-decision-452605",
+      "pubDate": "Wed, 09 Dec 2026 13:45:02 +0000",
+      "summary": "K33 says bitcoin likely reached its cycle low, with choppy trading the most likely next phase after last week's selloff."
+    },
+    {
+      "source": "The Block",
+      "title": "Broadridge tokenizes its own shares, claiming S&P 500 first",
+      "url": "https://www.theblock.co/news/business/2026-12-09-broadridge-tokenizes-its-own-shares-claiming-sp-500-first-452597",
+      "pubDate": "Wed, 09 Dec 2026 11:01:37 +0000",
+      "summary": "Broadridge tokenized its own common stock in an employee pilot that preserves shareholder rights, including onchain voting."
+    },
+    {
+      "source": "The Block",
+      "title": "Senate defense bill seeks to bar military, intelligence personnel from insider trading on prediction markets",
+      "url": "https://www.theblock.co/news/regulation/2026-12-09-senate-defense-bill-prediction-markets-452589",
+      "pubDate": "Wed, 09 Dec 2026 10:45:27 +0000",
+      "summary": "The Senate version of the bill includes markets tied to sports, military actions, and elections in its prediction market definition."
+    },
+    {
+      "source": "The Block",
+      "title": "Spot bitcoin ETFs scoop up $418 million in biggest daily inflow in over a month",
+      "url": "https://www.theblock.co/news/markets/2026-12-09-spot-bitcoin-etfs-418-million-inflow-452566",
+      "pubDate": "Wed, 09 Dec 2026 09:16:31 +0000",
+      "summary": "US spot bitcoin ETFs attracted $418 million as Fidelity's and BlackRock's ETFs led the inflows amid bitcoin price volatility."
+    },
+    {
+      "source": "The Block",
+      "title": "Stanford's David Tse says new encryption scheme could let Bitcoin enforce complex rules without soft forks",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-09-david-tse-bitcoin-encryption-scheme-praxis-452558",
+      "pubDate": "Wed, 09 Dec 2026 09:01:05 +0000",
+      "summary": "Tse says Praxis could potentially replace Bitcoin's challenge games in bridges and covenants with a single ordinary transaction."
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "Quantum Resistance: Why the Future of Mining Is About More Than Hashrate",
+      "url": "https://cryptoslate.com/quantum-resistance-why-the-future-of-mining-is-about-more-than-hashrate/",
+      "pubDate": "Wed, 09 Dec 2026 13:43:49 +0000",
+      "summary": "The next block pays the reward. But a mining business is not built on a single block. It is built on long-term trust in Bitcoin. That is why quantum resistance matters to miners, even if there is not a single quantum computer at their sites. Hashrate does not protect everything Proof of Work helps protect... Read the full story on CryptoSlateUnderstand the crypto stories that matter and what to wa"
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "Ethereum Foundation enters 'war mode' to deliver quantum-resistant transactions by Q1 2027",
+      "url": "https://cryptoslate.com/ethereum-foundation-enters-war-mode-to-deliver-quantum-resistant-transactions-by-q1-2027/",
+      "pubDate": "Wed, 09 Dec 2026 13:40:57 +0000",
+      "summary": "The Foundation favors rolling out Hegot? in early 2027, while a separate plan to protect validator signatures is still taking shape. Read the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "US gasoline is down 69 cents in five weeks. What could that mean for Bitcoin?",
+      "url": "https://cryptoslate.com/us-gasoline-is-down-69-cents-in-five-weeks-what-could-that-mean-for-bitcoin/",
+      "pubDate": "Wed, 09 Dec 2026 13:10:00 +0000",
+      "summary": "The EIA cut its 2027 gasoline forecast to $3.52 a gallon, while the two-year Treasury yield rose from Dec. 7 to Dec. 8. Read the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "DEX trading jumped 65% as DeFi's locked value hit a nearly three-year low",
+      "url": "https://cryptoslate.com/dex-trading-jumped-65-as-defis-locked-value-hit-a-nearly-three-year-low/",
+      "pubDate": "Wed, 09 Dec 2026 12:10:14 +0000",
+      "summary": "Lending liquidations and a large stablecoin move between protocols show how the selloff played out beyond falling prices. Read the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "GameStop exits $500 million Bitcoin bet with nearly $150 million in losses",
+      "url": "https://cryptoslate.com/gamestop-exits-500-million-bitcoin-bet-with-nearly-150-million-in-losses/",
+      "pubDate": "Wed, 09 Dec 2026 11:40:35 +0000",
+      "summary": "The retailer closed its position by Oct. 31, selling most of its Bitcoin for cash and delivering hundreds of coins to settle covered calls. Read the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "Aave cleared nearly $400 million in liquidated debt with less than $1 in losses",
+      "url": "https://cryptoslate.com/aave-cleared-nearly-400-million-in-liquidated-debt-with-less-than-1-in-losses/",
+      "pubDate": "Wed, 09 Dec 2026 11:10:22 +0000",
+      "summary": "Estimated annualized gross interest on USDC and USDT loans in Aave V3's Ethereum market fell 19.1% from Dec. 1 to Dec. 8. Read the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "Bitcoin ETFs Pull In $418 Million, Their Biggest Day Since October",
+      "url": "https://bitcoinmagazine.com/news/bitcoin-etfs-pull-in-418-million",
+      "pubDate": "Wed, 09 Dec 2026 13:55:00 +0000",
+      "summary": "Bitcoin Magazine Bitcoin ETFs Pull In $418 Million, Their Biggest Day Since October U.S. spot bitcoin ETFs took in $418.13 million on Tuesday, led by Fidelity's FBTC, extending a two-day inflow streak after a record $6.2 billion November exodus. This post Bitcoin ETFs Pull In $418 Million, Their Biggest Day Since October first appeared on Bitcoin Magazine and is written by Micah Zimmerman."
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "Google Researchers Say Cracking a Bitcoin Key in 21 Seconds Would Take 13 Quantum Computers That Don't Exist Yet",
+      "url": "https://bitcoinmagazine.com/news/google-researchers-estimate-13-quantum",
+      "pubDate": "Wed, 09 Dec 2026 13:06:59 +0000",
+      "summary": "Bitcoin Magazine Google Researchers Say Cracking a Bitcoin Key in 21 Seconds Would Take 13 Quantum Computers That Don't Exist Yet Google Quantum AI researchers estimated that up to 13 linked quantum computers could recover a pending bitcoin transaction's key in 21 seconds - no such computers exist. This post Google Researchers Say Cracking a Bitcoin Key in 21 Seconds Would Take 13 Quantum Computer"
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "GameStop (GME) Sells 3,858 Bitcoin, Exits Treasury Strategy at 20% Below Cost",
+      "url": "https://bitcoinmagazine.com/news/gamestop-gme-sells-3858-bitcoin",
+      "pubDate": "Tue, 08 Dec 2026 23:23:58 +0000",
+      "summary": "Bitcoin Magazine GameStop (GME) Sells 3,858 Bitcoin, Exits Treasury Strategy at 20% Below Cost GameStop (GME) sold about 3,858 BTC for $328.7 million and delivered another 864 BTC to settle covered calls last quarter, leaving it with no bitcoin, its 10-Q showed. This post GameStop (GME) Sells 3,858 Bitcoin, Exits Treasury Strategy at 20% Below Cost first appeared on Bitcoin Magazine and is written"
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "Bitcoin: The Whales Have Arrived",
+      "url": "https://bitcoinmagazine.com/videos/bitcoin-the-whales-have-arrived",
+      "pubDate": "Tue, 08 Dec 2026 23:15:18 +0000",
+      "summary": "?Bitcoin Magazine Bitcoin: The Whales Have Arrived Did whales really buy the Bitcoin crash? This post Bitcoin: The Whales Have Arrived first appeared on Bitcoin Magazine and is written by Patrick Green."
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "TD Cowen's Lance Vitanza: Bitcoin is BETTER Off After Quantum Test",
+      "url": "https://bitcoinmagazine.com/videos/td-cowens-lance-vitanza-bitcoin-is-better-off-after-quantum-test",
+      "pubDate": "Tue, 08 Dec 2026 21:30:19 +0000",
+      "summary": "?Bitcoin Magazine TD Cowen's Lance Vitanza: Bitcoin is BETTER Off After Quantum Test TD Cowen's Lance Vitanza says the quantum threat to Bitcoin hasn't changed, only the urgency around it. This post TD Cowen's Lance Vitanza: Bitcoin is BETTER Off After Quantum Test first appeared on Bitcoin Magazine and is written by Patrick Green."
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "Architect of $62 Million Crypto and Binary Options Fraud Scheme Pleads Guilty to Wire Fraud Conspiracy",
+      "url": "https://bitcoinmagazine.com/news/architect-of-62-million-crypto",
+      "pubDate": "Tue, 08 Dec 2026 21:15:00 +0000",
+      "summary": "Bitcoin Magazine Architect of $62 Million Crypto and Binary Options Fraud Scheme Pleads Guilty to Wire Fraud Conspiracy U.S. prosecutors said Tuesday that ringleader Kristijan Krstic agreed to pay at least $62 million in restitution to victims and to forfeit overseas properties and cryptocurrency, including more than 17 bitcoin and 2.2 million USDT. This post Architect of $62 Million Crypto and Bi"
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Google researchers model 21-second quantum-computer attack on Bitcoin keys. But the machines don't exist",
+      "url": "https://www.coindesk.com/tech/2026/12/09/google-researchers-model-21-second-quantum-computer-attack-on-bitcoin-keys-but-the-machines-don-t-exist",
+      "pubDate": "Wed, 09 Dec 2026 13:13:39 +0000",
+      "summary": "The necessary hardware does not exist today and the attack has not been demonstrated on a live Bitcoin key."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Live updates: Bitcoin challenges $50,000 ahead of Fed rate hike",
+      "url": "https://www.coindesk.com/tech/2026/12/09/live-updates-bitcoin-challenges-usd50-000-ahead-of-fed-rate-hike",
+      "pubDate": "Wed, 09 Dec 2026 13:02:02 +0000",
+      "summary": "Crypto's gains come as signs of a bottoming process continue to pile up."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "The Economist asks if bitcoin is dead. Its record says otherwise",
+      "url": "https://www.coindesk.com/daybook-us/2026/12/09/the-economist-asks-if-bitcoin-is-dead-its-record-says-otherwise",
+      "pubDate": "Wed, 09 Dec 2026 12:25:59 +0000",
+      "summary": "Your day-ahead look for Dec. 9, 2026"
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Polymarket's $1 billion raise stalls as Kalshi widens lead and regulatory risks mount",
+      "url": "https://www.coindesk.com/business/2026/12/09/polymarket-s-usd1-billion-raise-stalls-as-kalshi-widens-lead-and-regulatory-risks-mount",
+      "pubDate": "Wed, 09 Dec 2026 12:24:29 +0000",
+      "summary": "Kalshi hit $124.6 billion in November volume, nearly six times Polymarket's $21.9 billion,after securing funding at a $40 billion valuation in October."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "With U.S. rate increase priced in, crypto markets brace for Fed's 2027 outlook",
+      "url": "https://www.coindesk.com/markets/2026/12/09/with-u-s-rate-increase-priced-in-crypto-markets-brace-for-fed-s-2027-outlook",
+      "pubDate": "Wed, 09 Dec 2026 11:54:09 +0000",
+      "summary": "Bitcoin is holding near $48,400 following its steepest weekly decline since June 2022 amid quantum encryption concerns."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Bitcoin institutions unlikely to lead quantum-related coin freeze, says privacy expert",
+      "url": "https://www.coindesk.com/markets/2026/12/09/bitcoin-institutions-unlikely-to-lead-quantum-related-coin-freeze-says-privacy-expert",
+      "pubDate": "Wed, 09 Dec 2026 11:09:22 +0000",
+      "summary": "Bitcoin veteran Nicholas Gregory believes institutions could blacklist quantum-stolen bitcoin through regulated financial infrastructure rather than pursue a protocol-level freeze."
+    }
+  ]
 }
