@@ -1,5 +1,5 @@
 {
-  "asof": "2026-12-09T14:04:47Z",
+  "asof": "2026-12-09T15:03:33Z",
   "stamp": "NEWS HUB. Headlines only. Not a ticket. DO NOT BUY from a headline.",
   "feeds": [
     "CoinTelegraph https://cointelegraph.com/rss",
@@ -13,17 +13,38 @@
   "items": [
     {
       "source": "CoinTelegraph",
-      "title": "Bitcoin's race to PQAI: Will it upgrade in time?",
+      "title": "Polymarket says funding commitments exceed target amid delay report",
+      "url": "https://cointelegraph.com/news/polymarket-raise-delay-concerns-mount-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Wed, 09 Dec 2026 14:41:15 +0000",
+      "summary": "Polymarket says secured capital and investor commitments exceed its financing target amid reported concerns over competition and political backlash."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Google researchers' Bitcoin quantum attack scenario needs up to 37 machines",
+      "url": "https://cointelegraph.com/news/google-researchers-bitcoin-attack-needs-up-to-37-hypothetical-machines?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Wed, 09 Dec 2026 14:16:46 +0000",
+      "summary": "The proposed method could recover Bitcoin private keys in 21 seconds using a fleet of quantum computers with capabilities beyond existing hardware."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Bitcoin's race to PQAI: Will it upgrade in time'",
       "url": "https://cointelegraph.com/magazine/bitcoins-race-to-pqai-will-it-upgrade-in-time?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "pubDate": "Wed, 09 Dec 2026 13:30:00 +0000",
-      "summary": "'The Avengers' new plan to upgrade Bitcoin to post quantum and post-AI is technically achievable... but gaining consensus for a soft fork in time will be challenging."
+      "summary": "'The Avengers' new plan to upgrade Bitcoin to post quantum and post-AI is technically achievable' but gaining consensus for a soft fork in time will be challenging."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Ethereum Foundation, Bitmine back decentralization policy group as regulators debate DeFi",
+      "url": "https://cointelegraph.com/news/ethereum-foundation-bitmine-back-decentralization-research-center-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Wed, 09 Dec 2026 13:30:00 +0000",
+      "summary": "The Decentralization Research Center's 2027 backing comes as US and European regulators debate decentralization criteria."
     },
     {
       "source": "CoinTelegraph",
       "title": "Here's what happened in crypto today",
       "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "pubDate": "Wed, 09 Dec 2026 13:24:23 +0000",
-      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
+      "summary": "Need to know what happened in crypto today' Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
     },
     {
       "source": "CoinTelegraph",
@@ -31,27 +52,6 @@
       "url": "https://cointelegraph.com/news/ai-anxiety-prediction-markets-fueling-speculation-economy-delphi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "pubDate": "Wed, 09 Dec 2026 12:59:48 +0000",
       "summary": "Rising barriers to homeownership and AI-driven job uncertainty may be making speculative bets more appealing to young Americans."
-    },
-    {
-      "source": "CoinTelegraph",
-      "title": "Bitcoin's realized price fell for a month before crash to $40.8K",
-      "url": "https://cointelegraph.com/markets/bitcoins-realized-price-fell-month-before-crash?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Wed, 09 Dec 2026 11:05:16 +0000",
-      "summary": "Bitcoin's realized price began falling in early November, a month before BTC plunged to its lowest level in nearly three years."
-    },
-    {
-      "source": "CoinTelegraph",
-      "title": "Hyperliquid weekly fees hit record $39M as HYPE price falls",
-      "url": "https://cointelegraph.com/news/hyperliquid-fees-record-hype-price-decline?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Wed, 09 Dec 2026 10:51:03 +0000",
-      "summary": "Hyperliquid generated a record $39 million in weekly fees despite a broader crypto market sell-off that dragged its native HYPE token down nearly 10% over seven days."
-    },
-    {
-      "source": "CoinTelegraph",
-      "title": "Cboe taps Ondo to explore US trading venue for tokenized stocks",
-      "url": "https://cointelegraph.com/news/cboe-ondo-mou-explore-us-tokenized-securities-venue?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Wed, 09 Dec 2026 10:01:29 +0000",
-      "summary": "Cboe and Ondo are also weighing plans to bring US-listed stocks and exchange-traded funds onchain for eligible investors overseas."
     },
     {
       "source": "Decrypt",
@@ -90,7 +90,7 @@
     },
     {
       "source": "Decrypt",
-      "title": "'Can You Shut Up Already?': Crypto World Turns on Cloudflare's 'Serial Vagueposter' Over Another Bitcoin Warning",
+      "title": "'Can You Shut Up Already'': Crypto World Turns on Cloudflare's 'Serial Vagueposter' Over Another Bitcoin Warning",
       "url": "https://decrypt.co/384853/cloudflare-ceo-bitcoin-quantum-warning-backlash",
       "pubDate": "Tue, 08 Dec 2026 21:46:03 +0000",
       "summary": "Matthew Prince reignited the debate over Bitcoin's cryptographic security, drawing criticism from industry figures over his vague warnings and prompting a Community Note questioning the evidence behind his latest claim."
@@ -139,129 +139,45 @@
     },
     {
       "source": "CryptoSlate",
+      "title": "Bitcoin fights its way back to $50,000 as quantum fears begin to fade",
+      "url": "https://cryptoslate.com/bitcoins-rebound-toward-50000-is-squeezing-short-sellers/",
+      "pubDate": "Wed, 09 Dec 2026 14:40:04 +0000",
+      "summary": "Bitcoin climbed toward $50,000 on Wednesday, squeezing traders who had bet on a deeper selloff after the weekend plunge. Bitcoin was up over 6% at about $50,135 near press time, more than 20% above its weekend low near $"
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "Bitcoin miners have more than 6 GW of expansion plans caught in Texas grid uncertainty",
+      "url": "https://cryptoslate.com/bitcoin-miners-have-more-than-6-gw-of-expansion-plans-caught-in-texas-grid-uncertainty/",
+      "pubDate": "Wed, 09 Dec 2026 14:10:13 +0000",
+      "summary": "ERCOT's filing can keep proposed mines eligible for Batch Zero, with capacity and permission to energize decided separately. Read the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch n"
+    },
+    {
+      "source": "CryptoSlate",
       "title": "Quantum Resistance: Why the Future of Mining Is About More Than Hashrate",
       "url": "https://cryptoslate.com/quantum-resistance-why-the-future-of-mining-is-about-more-than-hashrate/",
       "pubDate": "Wed, 09 Dec 2026 13:43:49 +0000",
-      "summary": "The next block pays the reward. But a mining business is not built on a single block. It is built on long-term trust in Bitcoin. That is why quantum resistance matters to miners, even if there is not a single quantum computer at their sites. Hashrate does not protect everything Proof of Work helps protect... Read the full story on CryptoSlateUnderstand the crypto stories that matter and what to wa"
+      "summary": "The next block pays the reward. But a mining business is not built on a single block. It is built on long-term trust in Bitcoin. That is why quantum resistance matters to miners, even if there is not a single quantum com"
     },
     {
       "source": "CryptoSlate",
       "title": "Ethereum Foundation enters 'war mode' to deliver quantum-resistant transactions by Q1 2027",
       "url": "https://cryptoslate.com/ethereum-foundation-enters-war-mode-to-deliver-quantum-resistant-transactions-by-q1-2027/",
       "pubDate": "Wed, 09 Dec 2026 13:40:57 +0000",
-      "summary": "The Foundation favors rolling out Hegot? in early 2027, while a separate plan to protect validator signatures is still taking shape. Read the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+      "summary": "The Foundation favors rolling out Hegot' in early 2027, while a separate plan to protect validator signatures is still taking shape. Read the full story on CryptoSlateUnderstand the crypto stories that matter and what to"
     },
     {
       "source": "CryptoSlate",
-      "title": "US gasoline is down 69 cents in five weeks. What could that mean for Bitcoin?",
+      "title": "US gasoline is down 69 cents in five weeks. What could that mean for Bitcoin'",
       "url": "https://cryptoslate.com/us-gasoline-is-down-69-cents-in-five-weeks-what-could-that-mean-for-bitcoin/",
       "pubDate": "Wed, 09 Dec 2026 13:10:00 +0000",
-      "summary": "The EIA cut its 2027 gasoline forecast to $3.52 a gallon, while the two-year Treasury yield rose from Dec. 7 to Dec. 8. Read the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+      "summary": "The EIA cut its 2027 gasoline forecast to $3.52 a gallon, while the two-year Treasury yield rose from Dec. 7 to Dec. 8. Read the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. "
     },
     {
       "source": "CryptoSlate",
       "title": "DEX trading jumped 65% as DeFi's locked value hit a nearly three-year low",
       "url": "https://cryptoslate.com/dex-trading-jumped-65-as-defis-locked-value-hit-a-nearly-three-year-low/",
       "pubDate": "Wed, 09 Dec 2026 12:10:14 +0000",
-      "summary": "Lending liquidations and a large stablecoin move between protocols show how the selloff played out beyond falling prices. Read the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
-    },
-    {
-      "source": "CryptoSlate",
-      "title": "GameStop exits $500 million Bitcoin bet with nearly $150 million in losses",
-      "url": "https://cryptoslate.com/gamestop-exits-500-million-bitcoin-bet-with-nearly-150-million-in-losses/",
-      "pubDate": "Wed, 09 Dec 2026 11:40:35 +0000",
-      "summary": "The retailer closed its position by Oct. 31, selling most of its Bitcoin for cash and delivering hundreds of coins to settle covered calls. Read the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
-    },
-    {
-      "source": "CryptoSlate",
-      "title": "Aave cleared nearly $400 million in liquidated debt with less than $1 in losses",
-      "url": "https://cryptoslate.com/aave-cleared-nearly-400-million-in-liquidated-debt-with-less-than-1-in-losses/",
-      "pubDate": "Wed, 09 Dec 2026 11:10:22 +0000",
-      "summary": "Estimated annualized gross interest on USDC and USDT loans in Aave V3's Ethereum market fell 19.1% from Dec. 1 to Dec. 8. Read the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
-    },
-    {
-      "source": "Bitcoin Magazine",
-      "title": "Bitcoin ETFs Pull In $418 Million, Their Biggest Day Since October",
-      "url": "https://bitcoinmagazine.com/news/bitcoin-etfs-pull-in-418-million",
-      "pubDate": "Wed, 09 Dec 2026 13:55:00 +0000",
-      "summary": "Bitcoin Magazine Bitcoin ETFs Pull In $418 Million, Their Biggest Day Since October U.S. spot bitcoin ETFs took in $418.13 million on Tuesday, led by Fidelity's FBTC, extending a two-day inflow streak after a record $6.2 billion November exodus. This post Bitcoin ETFs Pull In $418 Million, Their Biggest Day Since October first appeared on Bitcoin Magazine and is written by Micah Zimmerman."
-    },
-    {
-      "source": "Bitcoin Magazine",
-      "title": "Google Researchers Say Cracking a Bitcoin Key in 21 Seconds Would Take 13 Quantum Computers That Don't Exist Yet",
-      "url": "https://bitcoinmagazine.com/news/google-researchers-estimate-13-quantum",
-      "pubDate": "Wed, 09 Dec 2026 13:06:59 +0000",
-      "summary": "Bitcoin Magazine Google Researchers Say Cracking a Bitcoin Key in 21 Seconds Would Take 13 Quantum Computers That Don't Exist Yet Google Quantum AI researchers estimated that up to 13 linked quantum computers could recover a pending bitcoin transaction's key in 21 seconds - no such computers exist. This post Google Researchers Say Cracking a Bitcoin Key in 21 Seconds Would Take 13 Quantum Computer"
-    },
-    {
-      "source": "Bitcoin Magazine",
-      "title": "GameStop (GME) Sells 3,858 Bitcoin, Exits Treasury Strategy at 20% Below Cost",
-      "url": "https://bitcoinmagazine.com/news/gamestop-gme-sells-3858-bitcoin",
-      "pubDate": "Tue, 08 Dec 2026 23:23:58 +0000",
-      "summary": "Bitcoin Magazine GameStop (GME) Sells 3,858 Bitcoin, Exits Treasury Strategy at 20% Below Cost GameStop (GME) sold about 3,858 BTC for $328.7 million and delivered another 864 BTC to settle covered calls last quarter, leaving it with no bitcoin, its 10-Q showed. This post GameStop (GME) Sells 3,858 Bitcoin, Exits Treasury Strategy at 20% Below Cost first appeared on Bitcoin Magazine and is written"
-    },
-    {
-      "source": "Bitcoin Magazine",
-      "title": "Bitcoin: The Whales Have Arrived",
-      "url": "https://bitcoinmagazine.com/videos/bitcoin-the-whales-have-arrived",
-      "pubDate": "Tue, 08 Dec 2026 23:15:18 +0000",
-      "summary": "?Bitcoin Magazine Bitcoin: The Whales Have Arrived Did whales really buy the Bitcoin crash? This post Bitcoin: The Whales Have Arrived first appeared on Bitcoin Magazine and is written by Patrick Green."
-    },
-    {
-      "source": "Bitcoin Magazine",
-      "title": "TD Cowen's Lance Vitanza: Bitcoin is BETTER Off After Quantum Test",
-      "url": "https://bitcoinmagazine.com/videos/td-cowens-lance-vitanza-bitcoin-is-better-off-after-quantum-test",
-      "pubDate": "Tue, 08 Dec 2026 21:30:19 +0000",
-      "summary": "?Bitcoin Magazine TD Cowen's Lance Vitanza: Bitcoin is BETTER Off After Quantum Test TD Cowen's Lance Vitanza says the quantum threat to Bitcoin hasn't changed, only the urgency around it. This post TD Cowen's Lance Vitanza: Bitcoin is BETTER Off After Quantum Test first appeared on Bitcoin Magazine and is written by Patrick Green."
-    },
-    {
-      "source": "Bitcoin Magazine",
-      "title": "Architect of $62 Million Crypto and Binary Options Fraud Scheme Pleads Guilty to Wire Fraud Conspiracy",
-      "url": "https://bitcoinmagazine.com/news/architect-of-62-million-crypto",
-      "pubDate": "Tue, 08 Dec 2026 21:15:00 +0000",
-      "summary": "Bitcoin Magazine Architect of $62 Million Crypto and Binary Options Fraud Scheme Pleads Guilty to Wire Fraud Conspiracy U.S. prosecutors said Tuesday that ringleader Kristijan Krstic agreed to pay at least $62 million in restitution to victims and to forfeit overseas properties and cryptocurrency, including more than 17 bitcoin and 2.2 million USDT. This post Architect of $62 Million Crypto and Bi"
-    },
-    {
-      "source": "CoinDesk",
-      "title": "Google researchers model 21-second quantum-computer attack on Bitcoin keys. But the machines don't exist",
-      "url": "https://www.coindesk.com/tech/2026/12/09/google-researchers-model-21-second-quantum-computer-attack-on-bitcoin-keys-but-the-machines-don-t-exist",
-      "pubDate": "Wed, 09 Dec 2026 13:13:39 +0000",
-      "summary": "The necessary hardware does not exist today and the attack has not been demonstrated on a live Bitcoin key."
-    },
-    {
-      "source": "CoinDesk",
-      "title": "Live updates: Bitcoin challenges $50,000 ahead of Fed rate hike",
-      "url": "https://www.coindesk.com/tech/2026/12/09/live-updates-bitcoin-challenges-usd50-000-ahead-of-fed-rate-hike",
-      "pubDate": "Wed, 09 Dec 2026 13:02:02 +0000",
-      "summary": "Crypto's gains come as signs of a bottoming process continue to pile up."
-    },
-    {
-      "source": "CoinDesk",
-      "title": "The Economist asks if bitcoin is dead. Its record says otherwise",
-      "url": "https://www.coindesk.com/daybook-us/2026/12/09/the-economist-asks-if-bitcoin-is-dead-its-record-says-otherwise",
-      "pubDate": "Wed, 09 Dec 2026 12:25:59 +0000",
-      "summary": "Your day-ahead look for Dec. 9, 2026"
-    },
-    {
-      "source": "CoinDesk",
-      "title": "Polymarket's $1 billion raise stalls as Kalshi widens lead and regulatory risks mount",
-      "url": "https://www.coindesk.com/business/2026/12/09/polymarket-s-usd1-billion-raise-stalls-as-kalshi-widens-lead-and-regulatory-risks-mount",
-      "pubDate": "Wed, 09 Dec 2026 12:24:29 +0000",
-      "summary": "Kalshi hit $124.6 billion in November volume, nearly six times Polymarket's $21.9 billion,after securing funding at a $40 billion valuation in October."
-    },
-    {
-      "source": "CoinDesk",
-      "title": "With U.S. rate increase priced in, crypto markets brace for Fed's 2027 outlook",
-      "url": "https://www.coindesk.com/markets/2026/12/09/with-u-s-rate-increase-priced-in-crypto-markets-brace-for-fed-s-2027-outlook",
-      "pubDate": "Wed, 09 Dec 2026 11:54:09 +0000",
-      "summary": "Bitcoin is holding near $48,400 following its steepest weekly decline since June 2022 amid quantum encryption concerns."
-    },
-    {
-      "source": "CoinDesk",
-      "title": "Bitcoin institutions unlikely to lead quantum-related coin freeze, says privacy expert",
-      "url": "https://www.coindesk.com/markets/2026/12/09/bitcoin-institutions-unlikely-to-lead-quantum-related-coin-freeze-says-privacy-expert",
-      "pubDate": "Wed, 09 Dec 2026 11:09:22 +0000",
-      "summary": "Bitcoin veteran Nicholas Gregory believes institutions could blacklist quantum-stolen bitcoin through regulated financial infrastructure rather than pursue a protocol-level freeze."
+      "summary": "Lending liquidations and a large stablecoin move between protocols show how the selloff played out beyond falling prices. Read the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next"
     }
   ]
 }
