@@ -1,1 +1,183 @@
-PLACEHOLDER
+{
+  "asof": "2026-12-10T16:02:42Z",
+  "stamp": "NEWS HUB. Headlines only. Not a ticket. DO NOT BUY from a headline.",
+  "feeds": [
+    "https://cointelegraph.com/rss",
+    "https://decrypt.co/feed",
+    "https://www.theblock.co/rss.xml",
+    "https://cryptoslate.com/feed/",
+    "https://bitcoinmagazine.com/.rss/full/",
+    "https://www.coindesk.com/arc/outboundfeeds/rss",
+    "https://rekt.news"
+  ],
+  "items": [
+    {
+      "source": "CoinTelegraph",
+      "title": "Here's what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
+      "pubDate": "Thu, 10 Dec 2026 13:30:36 +0000",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Ethereum Foundation sets first Kernel funding review for Q2 2027",
+      "url": "https://cointelegraph.com/news/ethereum-foundation-framework-funding-critical-infrastructure",
+      "pubDate": "Thu, 10 Dec 2026 13:20:33 +0000",
+      "summary": "The Ethereum Kernel identifies what it takes to keep the network running, how much that work costs and what funders should pay for first."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Dolomite's USD1 pool has less than a cent available for withdrawals",
+      "url": "https://cointelegraph.com/news/dolomite-no-bad-debt-usd1-withdrawal-crunch",
+      "pubDate": "Thu, 10 Dec 2026 12:49:50 +0000",
+      "summary": "World Liberty Financial repaid about 88% of its USD1 debt, but lenders withdrew funds within seconds of each repayment, according to Bitquery."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "US bill targets anonymous access to foreign AI hacking tools",
+      "url": "https://cointelegraph.com/news/us-bipartisan-trace-act-targets-anonymous-access-ai-hacking-tools",
+      "pubDate": "Thu, 10 Dec 2026 12:06:40 +0000",
+      "summary": "The bipartisan bill would require platforms such as GitHub and Hugging Face to identify users accessing certain AI tools developed by foreign adversaries."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Bitcoin loses $50K as 'all hawkish' Fed meeting weighs on stock futures",
+      "url": "https://cointelegraph.com/markets/bitcoin-loses-50k-all-hawkish-fed-meeting-stock-futures",
+      "pubDate": "Thu, 10 Dec 2026 11:34:16 +0000",
+      "summary": "Bitcoin faced renewed selling pressure near its realized price and risks a record streak of 10 consecutive weekly losses if it closes below $46,400."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Wall Street's longer trading hours won't erase crypto's edge: Analysts",
+      "url": "https://cointelegraph.com/news/wall-street-overnight-trading-vs-crypto",
+      "pubDate": "Thu, 10 Dec 2026 11:11:15 +0000",
+      "summary": "Bitwise and CoinShares analysts say longer US stock trading hours cannot match crypto's settlement speeds, weekend access and onchain liquidity."
+    },
+    {
+      "source": "Decrypt",
+      "title": "Morning Minute: The Fed Hikes, Provides Forward Guidance",
+      "url": "https://decrypt.co/384934/morning-minute-the-fed-hikes-provides-forward-guidance",
+      "pubDate": "Thu, 10 Dec 2026 14:11:40 +0000",
+      "summary": "Warsh and the Fed hiked rates 25 bps at FOMC yesterday, but the bigger news was their forward-looking dot plot."
+    },
+    {
+      "source": "Decrypt",
+      "title": "Another $24M of Irish Drug Dealer's 'Lost' Bitcoin Moves to Coinbase",
+      "url": "https://decrypt.co/384944/another-24m-of-irish-drug-dealers-lost-bitcoin-moves-to-coinbase",
+      "pubDate": "Thu, 10 Dec 2026 14:02:20 +0000",
+      "summary": "Another 500 BTC wallet linked to Clifton Collins sent its coins to Coinbase on Wednesday, the sixth to move this year, Arkham data shows."
+    },
+    {
+      "source": "Decrypt",
+      "title": "OG Bitcoin Miner Wakes After 15 Years to Move $27M in BTC",
+      "url": "https://decrypt.co/384935/og-bitcoin-miner-wakes-after-15-years-to-move-27m-in-btc",
+      "pubDate": "Thu, 10 Dec 2026 13:34:20 +0000",
+      "summary": "An early miner's wallet sent 568 BTC to a new address, as long-dormant coins continue to stir amid converns over Bitcoin's cryptography."
+    },
+    {
+      "source": "Decrypt",
+      "title": "EU Strikes Deal to Create Digital Euro, Ban 'No Cash' Signs",
+      "url": "https://decrypt.co/384930/eu-strikes-deal-to-create-digital-euro-ban-no-cash-signs",
+      "pubDate": "Thu, 10 Dec 2026 11:41:57 +0000",
+      "summary": "EU lawmakers and member states have agreed on rules for a central bank digital currency, with the ECB expected to run a pilot in 2027."
+    },
+    {
+      "source": "Decrypt",
+      "title": "Nvidia Cuts Jensen Huang's Pay to $1, Warns of Possible 'Material' Fines Over Taiwan Deliveries",
+      "url": "https://decrypt.co/384927/nvidia-cuts-jensen-huangs-pay-to-1-warns-of-material-fines-over-taiwan-deliveries",
+      "pubDate": "Thu, 10 Dec 2026 10:39:26 +0000",
+      "summary": "Nvidia's delayed quarterly filing reveals a grand jury subpoena over Megaspeed and a review of chip deliveries to a Taiwanese customer."
+    },
+    {
+      "source": "Decrypt",
+      "title": "AI Productivity Gains Won't Prevent More Rate Hikes, Fed Chair Says",
+      "url": "https://decrypt.co/384925/ai-productivity-gains-rate-hikes-fed",
+      "pubDate": "Wed, 09 Dec 2026 21:36:02 +0000",
+      "summary": "Federal Reserve Chair Kevin Warsh is bullish on artificial intelligence's long-term economic potential, but warned that its productivity gains may have little bearing on monetary policy in the coming quarters."
+    },
+    {
+      "source": "The Block",
+      "title": "Bitwise CIO sees path to new crypto highs as bitcoin Christmas crash bets fall",
+      "url": "https://www.theblock.co/news/markets/2026-12-10-bitwise-sees-path-new-crypto-highs-bitcoin-christmas-crash-bets-ease-453364",
+      "pubDate": "Thu, 10 Dec 2026 15:01:13 +0000",
+      "summary": "Matt Hougan sees new crypto highs after successful security upgrades, while Derive traders have cut their bets on Christmas losses."
+    },
+    {
+      "source": "The Block",
+      "title": "NYSE taps Clear Street as clearing broker for planned tokenized stock platform using Avalanche",
+      "url": "https://www.theblock.co/news/markets/2026-12-10-nyse-taps-clear-street-as-clearing-broker-on-upcoming-tokenized-stock-platform-avalanche-453180",
+      "pubDate": "Thu, 10 Dec 2026 14:00:00 +0000",
+      "summary": "Clear Street will use an Avalanche-based settlement ledger to instantly settle trades between sellers and buyers on the ATS."
+    },
+    {
+      "source": "The Block",
+      "title": "Crypto Regulation Explained",
+      "url": "https://www.theblock.co/learn/campus/crypto-regulation-explained-450172",
+      "pubDate": "Thu, 10 Dec 2026 13:26:20 +0000",
+      "summary": "Crypto Regulation 101 explains how rules apply to digital assets. It covers why regulation matters, how assets are classified, the Howey Test, exchanges and stablecoins, CBDCs, DeFi and NFTs, taxes and compliance, mining"
+    },
+    {
+      "source": "The Block",
+      "title": "BitGo launches AI-assisted security service for businesses in and beyond crypto",
+      "url": "https://www.theblock.co/news/business/2026-12-10-bitgo-launches-ai-assisted-security-service-for-businesses-in-and-beyond-crypto-453222",
+      "pubDate": "Thu, 10 Dec 2026 13:01:19 +0000",
+      "summary": "BitGo launched Managed Security, offering businesses AI-assisted reviews of code and infrastructure backed by its security engineers."
+    },
+    {
+      "source": "The Block",
+      "title": "Dormant bitcoin whale moves $28 million in BTC for first time in over 15 years",
+      "url": "https://www.theblock.co/news/markets/2026-12-10-dormant-bitcoin-whale-moves-28-million-in-btc-for-first-time-in-over-15-years-453214",
+      "pubDate": "Thu, 10 Dec 2026 12:31:57 +0000",
+      "summary": "The early miner whale appeared to move the bitcoin into a Fidelity custody account, according to onchain analysts."
+    },
+    {
+      "source": "The Block",
+      "title": "Securitize partners with Finstreet, Hanwha to expand tokenization across Middle East and Asia",
+      "url": "https://www.theblock.co/news/business/2026-12-10-securitize-finstreet-hanwha-tokenization-453201",
+      "pubDate": "Thu, 10 Dec 2026 11:02:06 +0000",
+      "summary": "The partnership will explore new distribution channels for tokenized investment products across the Middle East and Asia."
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "Anthropic's internal AI model tried to hide its reasoning from human staff using a made-up language.",
+      "url": "https://cryptoslate.com/anthropics-internal-ai-model-tried-to-hide-its-reasoning-from-human-staff-using-a-made-up-language/",
+      "pubDate": "Thu, 10 Dec 2026 15:30:43 +0000",
+      "summary": "Researchers say the effect of the unreadable output remains unclear, while wallet permissions offer a separate way to check an agent's actions."
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "Fidelity led three days of Bitcoin ETF inflows totaling $809 million",
+      "url": "https://cryptoslate.com/fidelity-led-three-days-of-bitcoin-etf-inflows-totaling-809-million/",
+      "pubDate": "Thu, 10 Dec 2026 14:30:30 +0000",
+      "summary": "Fidelity accounted for about 95% of the three-session net inflow. BlackRock turned positive for the stretch, and December remained net negative."
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "Bitcoin's path back to $50,000 faces a $22 billion obstacle",
+      "url": "https://cryptoslate.com/bitcoins-path-back-to-50000-faces-a-22-billion-obstacle/",
+      "pubDate": "Thu, 10 Dec 2026 14:00:24 +0000",
+      "summary": "The 30-year reopening will test demand for long bonds after the U.S. benchmark yield fell seven basis points on Fed day."
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "Can you spend Bitcoin you bought on margin? The CFTC is asking",
+      "url": "https://cryptoslate.com/can-you-spend-bitcoin-you-bought-on-margin-the-cftc-is-asking/",
+      "pubDate": "Thu, 10 Dec 2026 13:30:55 +0000",
+      "summary": "The regulator is asking when a US retail buyer can take delivery of the coins while a lender keeps a lien."
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "Cboe and Ondo explore a US venue for tokenized stocks",
+      "url": "https://cryptoslate.com/cboe-and-ondo-explore-a-us-venue-for-tokenized-stocks/",
+      "pubDate": "Thu, 10 Dec 2026 12:30:51 +0000",
+      "summary": "OKXICE already offers eligible U.S. customers round-the-clock trading, while Nasdaq and Cboe are pursuing different ways to widen access."
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "Crypto giants are preparing for a quantum crisis, but who pays if billions are stolen?",
+      "url": "https://cryptoslate.com/coinbase-and-paypal-sign-crypto-quantum-security-pledge-that-leaves-investor-compensation-open/",
+      "pubDate": "Thu, 10 Dec 2026 11:30:13 +0000",
+      "summary": "Existing custody insurance and account terms show that who bears a loss can depend on where investors hold their crypto and how it goes missing."
+    }
+  ]
+}
