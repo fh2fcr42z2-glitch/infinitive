@@ -1,5 +1,5 @@
 {
-  "asof": "2026-12-10T02:01:53Z",
+  "asof": "2026-12-10T03:02:04Z",
   "stamp": "NEWS HUB. Headlines only. Not a ticket. DO NOT BUY from a headline.",
   "feeds": [
     "https://cointelegraph.com/rss",
@@ -178,90 +178,6 @@
       "url": "https://cryptoslate.com/the-fed-raised-25-bps-as-expected-what-now/",
       "pubDate": "Wed, 09 Dec 2026 22:00:24 +0000",
       "summary": "The Federal Reserve raised its target range by a quarter point to 4%-4.25% on Wednesday in a unanimous 12-0 vote, and Bitcoin held near $50,000 through the announcement as markets had already priced in the move. November"
-    },
-    {
-      "source": "Bitcoin Magazine",
-      "title": "Outgoing Sen. Lummis Introduces HOLD Act Requiring Spot ETFs to Hold Forked Assets for 180 Days",
-      "url": "https://bitcoinmagazine.com/news/headline-outgoing-sen-lummis-hold",
-      "pubDate": "Thu, 10 Dec 2026 00:45:00 +0000",
-      "summary": "Bitcoin Magazine Outgoing Sen. Lummis Introduces HOLD Act Requiring Spot ETFs to Hold Forked Assets for 180 Days Senator Cynthia Lummis introduced a bill that would require single-asset spot crypto ETPs to disclose their"
-    },
-    {
-      "source": "Bitcoin Magazine",
-      "title": "Joshua Lim: Bitcoin Back Above $50K, Short Squeeze Next?",
-      "url": "https://bitcoinmagazine.com/videos/joshua-lim-bitcoin-back-above-50k-short-squeeze-next",
-      "pubDate": "Wed, 09 Dec 2026 23:48:43 +0000",
-      "summary": "&#9654;Bitcoin Magazine Joshua Lim: Bitcoin Back Above $50K, Short Squeeze Next? Has Bitcoin bottomed? This post Joshua Lim: Bitcoin Back Above $50K, Short Squeeze Next? first appeared on Bitcoin Magazine and is written"
-    },
-    {
-      "source": "Bitcoin Magazine",
-      "title": "Jack Mallers Tells AI Labs to 'Prove You Broke Cryptography or Shut Up'",
-      "url": "https://bitcoinmagazine.com/news/jack-mallers-tells-ai-labs-to-prove",
-      "pubDate": "Wed, 09 Dec 2026 23:45:00 +0000",
-      "summary": "Bitcoin Magazine Jack Mallers Tells AI Labs to 'Prove You Broke Cryptography or Shut Up' Strike founder and CEO Jack Mallers said the quantum scare is \"largely overblown\" and praised the cryptography upgrade design that"
-    },
-    {
-      "source": "Bitcoin Magazine",
-      "title": "Bitcoin Fires Back at Cloudflare CEO with \"Reported\" Widespread Outages",
-      "url": "https://bitcoinmagazine.com/videos/bitcoin-fires-back-at-cloudflare-ceo-with-reported-widespread-outages",
-      "pubDate": "Wed, 09 Dec 2026 21:55:13 +0000",
-      "summary": "&#9654;Bitcoin Magazine Bitcoin Fires Back at Cloudflare CEO with \"Reported\" Widespread Outages Last week Cloudflare CEO Matthew Prince posted \"Yes, we were briefed on something. This post Bitcoin Fires Back at Cloudflar"
-    },
-    {
-      "source": "Bitcoin Magazine",
-      "title": "Blockchain Association Leads 83 Crypto Organizations in Joint Commitment to Post-Quantum Security",
-      "url": "https://bitcoinmagazine.com/news/blockchain-association-leads-83-crypto",
-      "pubDate": "Wed, 09 Dec 2026 21:27:17 +0000",
-      "summary": "Bitcoin Magazine Blockchain Association Leads 83 Crypto Organizations in Joint Commitment to Post-Quantum Security The Blockchain Association released a joint letter signed by 83 organizations, including crypto-adjacent"
-    },
-    {
-      "source": "Bitcoin Magazine",
-      "title": "Jack Mallers: \"Prove You Broke Cryptography or Shut Up\"",
-      "url": "https://bitcoinmagazine.com/videos/jack-mallers-prove-you-broke-cryptography-or-shut-up",
-      "pubDate": "Wed, 09 Dec 2026 20:36:03 +0000",
-      "summary": "&#9654;Bitcoin Magazine Jack Mallers: \"Prove You Broke Cryptography or Shut Up\" Bitcoin lost nearly a third of its value on quantum fears, and Strike CEO Jack Mallers says it's largely overblown. This post Jack Mallers:"
-    },
-    {
-      "source": "CoinDesk",
-      "title": "Some U.S. House Democrats think there's still a place for next version of Clarity Act",
-      "url": "https://www.coindesk.com/policy/2026/12/09/some-u-s-house-democrats-think-there-s-still-a-place-for-next-version-of-clarity-act",
-      "pubDate": "Wed, 09 Dec 2026 23:37:07 +0000",
-      "summary": ""
-    },
-    {
-      "source": "CoinDesk",
-      "title": "AI threat isn't immediate, but companies and networks should be moving to PQC compliance, CISA official says",
-      "url": "https://www.coindesk.com/policy/2026/12/09/ai-threat-isn-t-immediate-but-companies-and-networks-should-be-moving-to-pqc-compliance-cisa-official-says",
-      "pubDate": "Wed, 09 Dec 2026 22:19:59 +0000",
-      "summary": ""
-    },
-    {
-      "source": "CoinDesk",
-      "title": "Fed raises interest rates by 25 basis points, expects at least two more hikes next year",
-      "url": "https://www.coindesk.com/markets/2026/12/09/fed-raises-benchmark-interest-rates-by-25-basis-points-as-expected",
-      "pubDate": "Wed, 09 Dec 2026 18:59:39 +0000",
-      "summary": ""
-    },
-    {
-      "source": "CoinDesk",
-      "title": "Bitcoin and Ethereum's quantum race will heat up in 2027. Here's what insiders expect",
-      "url": "https://www.coindesk.com/tech/2026/12/09/bitcoin-and-ethereum-s-quantum-race-will-heat-up-in-2027-here-s-what-insiders-expect",
-      "pubDate": "Wed, 09 Dec 2026 18:35:33 +0000",
-      "summary": ""
-    },
-    {
-      "source": "CoinDesk",
-      "title": "Crypto exchanges want to replace your bank. They're building competing 'super apps' in 2027",
-      "url": "https://www.coindesk.com/business/2026/12/09/crypto-exchanges-want-to-replace-your-bank-they-re-building-competing-super-apps-in-2027",
-      "pubDate": "Wed, 09 Dec 2026 17:40:23 +0000",
-      "summary": ""
-    },
-    {
-      "source": "CoinDesk",
-      "title": "Solana aims to get ahead of quantum threats, with Mastercard, Stripe, Coinbase on board",
-      "url": "https://www.coindesk.com/business/2026/12/09/solana-aims-to-get-ahead-of-quantum-threats-with-mastercard-stripe-coinbase-on-board",
-      "pubDate": "Wed, 09 Dec 2026 17:23:14 +0000",
-      "summary": ""
     }
   ]
 }
