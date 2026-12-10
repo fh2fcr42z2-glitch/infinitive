@@ -17,6 +17,76 @@
       "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
       "pubDate": "Thu, 10 Dec 2026 13:30:36 +0000",
       "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Ethereum Foundation sets first Kernel funding review for Q2 2027",
+      "url": "https://cointelegraph.com/news/ethereum-foundation-framework-funding-critical-infrastructure",
+      "pubDate": "Thu, 10 Dec 2026 13:20:33 +0000",
+      "summary": "The Ethereum Kernel identifies what it takes to keep the network running, how much that work costs and what funders should pay for first."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Dolomite's USD1 pool has less than a cent available for withdrawals",
+      "url": "https://cointelegraph.com/news/dolomite-no-bad-debt-usd1-withdrawal-crunch",
+      "pubDate": "Thu, 10 Dec 2026 12:49:50 +0000",
+      "summary": "World Liberty Financial repaid about 88% of its USD1 debt, but lenders withdrew funds within seconds of each repayment, according to Bitquery."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Bitcoin loses $50K as 'all hawkish' Fed meeting weighs on stock futures",
+      "url": "https://cointelegraph.com/markets/bitcoin-loses-50k-all-hawkish-fed-meeting-stock-futures",
+      "pubDate": "Thu, 10 Dec 2026 11:34:16 +0000",
+      "summary": "Bitcoin faced renewed selling pressure near its realized price and risks a record streak of 10 consecutive weekly losses if it closes below $46,400."
+    },
+    {
+      "source": "Decrypt",
+      "title": "Morning Minute: The Fed Hikes, Provides Forward Guidance",
+      "url": "https://decrypt.co/384934/morning-minute-the-fed-hikes-provides-forward-guidance",
+      "pubDate": "Thu, 10 Dec 2026 14:11:40 +0000",
+      "summary": "Warsh and the Fed hiked rates 25 bps at FOMC yesterday, but the bigger news was their forward-looking dot plot."
+    },
+    {
+      "source": "Decrypt",
+      "title": "OG Bitcoin Miner Wakes After 15 Years to Move $27M in BTC",
+      "url": "https://decrypt.co/384935/og-bitcoin-miner-wakes-after-15-years-to-move-27m-in-btc",
+      "pubDate": "Thu, 10 Dec 2026 13:34:20 +0000",
+      "summary": "An early miner's wallet sent 568 BTC to a new address, as long-dormant coins continue to stir amid concerns over Bitcoin's cryptography."
+    },
+    {
+      "source": "The Block",
+      "title": "'Fear is easing': Bitwise CIO sees path to new crypto highs as bitcoin Christmas crash bets ease",
+      "url": "https://www.theblock.co/news/markets/2026-12-10-bitwise-sees-path-new-crypto-highs-bitcoin-christmas-crash-bets-ease-453364",
+      "pubDate": "Thu, 10 Dec 2026 15:01:13 +0000",
+      "summary": "Matt Hougan sees new crypto highs after successful security upgrades, while Derive traders have cut their bets on Christmas losses."
+    },
+    {
+      "source": "The Block",
+      "title": "Dormant bitcoin whale moves $28 million in BTC for first time in over 15 years",
+      "url": "https://www.theblock.co/news/markets/2026-12-10-dormant-bitcoin-whale-moves-28-million-in-btc-for-first-time-in-over-15-years-453214",
+      "pubDate": "Thu, 10 Dec 2026 12:31:57 +0000",
+      "summary": "The early miner whale appeared to move the bitcoin into a Fidelity custody account, according to onchain analysts."
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "Fidelity led three days of Bitcoin ETF inflows totaling $809 million",
+      "url": "https://cryptoslate.com/fidelity-led-three-days-of-bitcoin-etf-inflows-totaling-809-million/",
+      "pubDate": "Thu, 10 Dec 2026 14:30:30 +0000",
+      "summary": "Fidelity accounted for about 95% of the three-session net inflow. BlackRock turned positive for the stretch, and December remained net negative."
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "Bitcoin Price Falls Below $48,000 Overnight, Losing Its Rebound Above $50,000",
+      "url": "https://bitcoinmagazine.com/news/bitcoin-price-falls-below-48000",
+      "pubDate": "Thu, 10 Dec 2026 14:31:16 +0000",
+      "summary": "The bitcoin price fell as low as $47,462 on Thursday, erasing Wednesday's push above $50,000, as an AI data center pause hit risk markets and November inflation matched forecasts."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Bybit targets September 2027 for security upgrade against future quantum attacks",
+      "url": "https://www.coindesk.com/tech/2026/12/10/bybit-sets-september-2027-deadline-to-upgrade-its-security-against-future-quantum-attacks",
+      "pubDate": "Thu, 10 Dec 2026 14:54:14 +0000",
+      "summary": "Bybit, a cryptocurrency exchange that lost about $1.5 billion in a February 2025 hack, will prioritize reviewing its offline wallets and plans to introduce quantum-resistant protections."
     }
   ]
 }
