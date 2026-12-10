@@ -2,13 +2,287 @@
   "asof": "2026-12-10T22:02:39Z",
   "stamp": "NEWS HUB. Headlines only. Not a ticket. DO NOT BUY from a headline.",
   "feeds": [
-    {"name": "CoinTelegraph", "url": "https://cointelegraph.com/rss"},
-    {"name": "Decrypt", "url": "https://decrypt.co/feed"},
-    {"name": "The Block", "url": "https://www.theblock.co/rss.xml"},
-    {"name": "CryptoSlate", "url": "https://cryptoslate.com/feed/"},
-    {"name": "Bitcoin Magazine", "url": "https://bitcoinmagazine.com/.rss/full/"},
-    {"name": "CoinDesk", "url": "https://www.coindesk.com/arc/outboundfeeds/rss"},
-    {"name": "Rekt", "url": "https://rekt.news"}
+    {
+      "name": "CoinTelegraph",
+      "url": "https://cointelegraph.com/rss"
+    },
+    {
+      "name": "Decrypt",
+      "url": "https://decrypt.co/feed"
+    },
+    {
+      "name": "The Block",
+      "url": "https://www.theblock.co/rss.xml"
+    },
+    {
+      "name": "CryptoSlate",
+      "url": "https://cryptoslate.com/feed/"
+    },
+    {
+      "name": "Bitcoin Magazine",
+      "url": "https://bitcoinmagazine.com/.rss/full/"
+    },
+    {
+      "name": "CoinDesk",
+      "url": "https://www.coindesk.com/arc/outboundfeeds/rss"
+    },
+    {
+      "name": "Rekt",
+      "url": "https://rekt.news"
+    }
   ],
-  "items": []
+  "items": [
+    {
+      "title": "Heres what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Thu, 10 Dec 2026 21:51:43 +0000",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+      "source": "CoinTelegraph"
+    },
+    {
+      "title": "Coinbase sets January deadline for Bitcoin quantum security upgrades",
+      "url": "https://cointelegraph.com/news/coinbase-targets-january-deadline-to-protect-bitcoin-holdings-against-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Thu, 10 Dec 2026 21:29:16 +0000",
+      "summary": "Coinbase joins exchanges Binance and Bybit in outlining security upgrades to mitigate emerging cryptographic threats amid advances in AI.",
+      "source": "CoinTelegraph"
+    },
+    {
+      "title": "US regulators push ahead with crypto rules before Democrats take control",
+      "url": "https://cointelegraph.com/news/us-regulators-push-crypto-rules-democrats-take-control?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Thu, 10 Dec 2026 21:14:54 +0000",
+      "summary": "US regulators are advancing rules covering stablecoins, crypto custody and retirement investments as the industry faces an uncertain regulatory outlook for 2027.",
+      "source": "CoinTelegraph"
+    },
+    {
+      "title": "Ethereum weighs greater power for large validators to counter quantum threats",
+      "url": "https://cointelegraph.com/news/ethereum-considers-consensus-overhaul-in-race-against-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Thu, 10 Dec 2026 20:52:35 +0000",
+      "summary": "Ethereums proposed quantum-resistant upgrade would rely on fewer validators, with major staking entities such as Lido and Bitmine potentially playing a key role.",
+      "source": "CoinTelegraph"
+    },
+    {
+      "title": "AmericanFortress pitches free quantum shield for Bitcoin, with blind spots",
+      "url": "https://cointelegraph.com/interview/americanfortress-pitches-free-quantum-shield-bitcoin-blind-spots?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Thu, 10 Dec 2026 19:01:26 +0000",
+      "summary": "The crypto security firm plans to unveil its Bitcoin integration proposal within a week, but the technology could leave some of the networks oldest wallets vulnerable.",
+      "source": "CoinTelegraph"
+    },
+    {
+      "title": "Nasdaq steps up tokenization push with plans for 2027 stock trading venue",
+      "url": "https://cointelegraph.com/news/nasdaq-tokenization-plans-q2-2027-stock-trading-venue?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Thu, 10 Dec 2026 17:56:41 +0000",
+      "summary": "The proposed venue would allow publicly traded companies to control whether and how their shares are tokenized while preserving investors shareholder rights.",
+      "source": "CoinTelegraph"
+    },
+    {
+      "title": "Nvidia Shares Fall as Jensen Huang Faces Fresh Scrutiny Over AI Chip Smuggling to China",
+      "url": "https://decrypt.co/384983/nvidia-shares-fall-jensen-huang-scrutiny-ai-chip-china",
+      "pubDate": "Thu, 10 Dec 2026 21:07:22 +0000",
+      "summary": "Nvidia's CEO returned to Capitol Hill for a classified hearing Thursday, a day after the chipmaker warned investors of potentially substantial fines tied to semiconductor shipments to a customer in Ta",
+      "source": "Decrypt"
+    },
+    {
+      "title": "Coinbase Aims to Make All Its Stored Bitcoin Quantum-Resistant by January",
+      "url": "https://decrypt.co/384980/coinbase-stored-bitcoin-quantum-resistant-january",
+      "pubDate": "Thu, 10 Dec 2026 19:46:03 +0000",
+      "summary": "The exchange is moving customers funds to single-use wallets, targeting January 19 for Bitcoin and the end of February for 85% of its assets, ahead of wider blockchain security upgrades.",
+      "source": "Decrypt"
+    },
+    {
+      "title": "Anthropic Finds AI Models Can Learn Bad Behavior Before Safety Training Even Begins",
+      "url": "https://decrypt.co/384973/anthropic-ai-models-learn-bad-behavior-before-safety-training",
+      "pubDate": "Thu, 10 Dec 2026 19:16:03 +0000",
+      "summary": "Researchers at Anthropic found that some undesirable AI behaviors originate in training data and can survive subsequent safety training, but removing problematic material doesn't consistently make AI",
+      "source": "Decrypt"
+    },
+    {
+      "title": "The Bitcoin Senator's Final Crypto Bill Takes On the Quantum Fork Threat",
+      "url": "https://decrypt.co/384971/bitcoin-senator-final-crypto-bill-quantum-fork-threat",
+      "pubDate": "Thu, 10 Dec 2026 18:36:04 +0000",
+      "summary": "The retiring \"Bitcoin Senator\" Cynthia Lummis wants to stop a single asset manager from deciding which coins ETF holders keep if a quantum-driven fork splits Bitcoinbut she's nearly out of time to pa",
+      "source": "Decrypt"
+    },
+    {
+      "title": "Bitcoin Falls Below $48,000 as Sticky US Inflation Rattles Global Markets",
+      "url": "https://decrypt.co/384952/bitcoin-price-below-48000-sticky-us-inflation",
+      "pubDate": "Thu, 10 Dec 2026 17:46:30 +0000",
+      "summary": "Bitcoin, stocks, and other risk assets fell Thursday as November's inflation figures reinforced expectations that the Federal Reserve will continue raising interest rates in 2027, despite some relief",
+      "source": "Decrypt"
+    },
+    {
+      "title": "Anthropic CEO Admitted to Approving Book Piracy, Publishers Claim in $3 Billion Lawsuit",
+      "url": "https://decrypt.co/384949/anthropic-ceo-book-piracy-3-billion-lawsuit",
+      "pubDate": "Thu, 10 Dec 2026 17:06:15 +0000",
+      "summary": "Music publishers allege Dario Amodei personally authorized downloading pirated material containing copyrighted musical compositions, with potential damages exceeding $107 million for the torrenting cl",
+      "source": "Decrypt"
+    },
+    {
+      "title": "Nestl confirms data breach as hackers demand $80 million in bitcoin, monero",
+      "url": "https://www.theblock.co/news/business/2026-12-10-nestle-confirms-data-breach-hackers-demand-80-million-bitcoin-monero-454288",
+      "pubDate": "Thu, 10 Dec 2026 20:40:56 +0000",
+      "summary": "Nestl said employee, consumer and partner data was accessed but business operations are unaffected.",
+      "source": "The Block"
+    },
+    {
+      "title": "Bitcoin long liquidations near $10 billion in Q4, second-highest on record",
+      "url": "https://www.theblock.co/news/markets/2026-12-10-bitcoin-long-liquidations-near-10-billion-q4-second-highest-on-record-454274",
+      "pubDate": "Thu, 10 Dec 2026 18:57:02 +0000",
+      "summary": "Bitcoin long liquidations have more than tripled from the previous quarter, with three weeks still remaining in Q4.",
+      "source": "The Block"
+    },
+    {
+      "title": "Ethereum shelves non-critical upgrades to race toward quantum-safe consensus, Buterin says",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-10-ethereum-shelves-non-critical-upgrades-race-quantum-safe-consensus-buterin-says-454252",
+      "pubDate": "Thu, 10 Dec 2026 18:41:19 +0000",
+      "summary": "Ethereum core devs will drop non-critical upgrades from the H* fork to speed up Orbit, a post-quantum consensus design, Vitalik Buterin said.",
+      "source": "The Block"
+    },
+    {
+      "title": "Cagneys Navra says investors bought and financed AAA-rated onchain bonds in Figures $261M HELOC deal",
+      "url": "https://www.theblock.co/news/defi/2026-12-10-navra-figure-aaa-onchain-heloc-bonds-custody-financing-454237",
+      "pubDate": "Thu, 10 Dec 2026 17:40:03 +0000",
+      "summary": "An asset manager and a family office used Navra  to buy, custody and finance AAA-rated onchain bonds from Figure's $261 million HELOC securitization.",
+      "source": "The Block"
+    },
+    {
+      "title": "Maxine Waters retakes House Financial Services lead as Democrats eye crypto scrutiny: reports",
+      "url": "https://www.theblock.co/news/regulation/2026-12-10-maxine-waters-retakes-house-financial-services-lead-democrats-eye-crypto-scrutiny-reports-454256",
+      "pubDate": "Thu, 10 Dec 2026 17:28:01 +0000",
+      "summary": "Rep. Waters is returning to lead the House Financial Services Committee, where she has previously pressed for tougher rules for crypto.",
+      "source": "The Block"
+    },
+    {
+      "title": "Bitcoin Core developer may sell bitcoin held since 2011 unless security migration advances by March",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-10-bitcoin-core-developer-may-sell-bitcoin-held-since-2011-unless-security-migration-advances-by-march-454244",
+      "pubDate": "Thu, 10 Dec 2026 17:15:02 +0000",
+      "summary": "Matt Corallo may sell longtime bitcoin holdings if too few coins have migrated to stronger cryptography by March.",
+      "source": "The Block"
+    },
+    {
+      "title": "Clavicular claims he has hard evidence on Satoshi Nakamoto and needs 2 weeks to reveal it",
+      "url": "https://cryptoslate.com/clavicular-claims-he-has-hard-evidence-on-satoshi-nakamoto-and-needs-2-weeks-to-reveal-it/",
+      "pubDate": "Thu, 10 Dec 2026 21:40:16 +0000",
+      "summary": "The looksmaxxing streamer claims two familiar Satoshi candidates worked together before Bitcoins release. He says he has the evidence. Read the full story on CryptoSlateUnderstand the crypto stories",
+      "source": "CryptoSlate"
+    },
+    {
+      "title": "IShowSpeed brings Real Steel to life as China turns robot fights into engineering tests",
+      "url": "https://cryptoslate.com/ishowspeed-brings-real-steel-to-life-as-china-turns-robot-fights-into-engineering-tests/",
+      "pubDate": "Thu, 10 Dec 2026 21:10:20 +0000",
+      "summary": "The robots copied their human operators, while a club the streamer visited plans to measure how humanoids move and respond during regular sessions. Read the full story on CryptoSlateUnderstand the cry",
+      "source": "CryptoSlate"
+    },
+    {
+      "title": "Nearly 1 in 10 Ethereum transactions waited long enough for a modeled quantum attack",
+      "url": "https://cryptoslate.com/nearly-1-in-10-ethereum-transactions-waited-long-enough-for-a-modeled-quantum-attack/",
+      "pubDate": "Thu, 10 Dec 2026 19:50:25 +0000",
+      "summary": "In the preprints Ethereum sample, 9.8% of eventually included transactions waited at least as long as key recovery would take on a hypothetical quantum fleet. Read the full story on CryptoSlateUnders",
+      "source": "CryptoSlate"
+    },
+    {
+      "title": "US consumer prices fell in November as gasoline dropped 8.6%",
+      "url": "https://cryptoslate.com/us-inflation-matches-forecasts-as-cheaper-gasoline-pulls-monthly-prices-lower/",
+      "pubDate": "Thu, 10 Dec 2026 18:40:26 +0000",
+      "summary": "November consumer prices fell 0.1% from October, even as core prices rose 0.2%. Read the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in",
+      "source": "CryptoSlate"
+    },
+    {
+      "title": "Coinbase plans to cut quantum risk for 85% of the crypto it stores by Februarys end",
+      "url": "https://cryptoslate.com/coinbase-plans-to-cut-quantum-risk-for-85-of-the-crypto-it-stores-by-februarys-end/",
+      "pubDate": "Thu, 10 Dec 2026 17:40:51 +0000",
+      "summary": "The exchange aims to finish moving stored Bitcoin to single-use wallets around Jan. 19, with full Bitcoin coverage subject to client opt-outs. Read the full story on CryptoSlateUnderstand the crypto s",
+      "source": "CryptoSlate"
+    },
+    {
+      "title": "Cosmos ATOM is fighting to stay above $1 as a major supply cut looms",
+      "url": "https://cryptoslate.com/cosmos-atom-is-fighting-to-stay-above-1-as-a-major-supply-cut-looms/",
+      "pubDate": "Thu, 10 Dec 2026 16:40:49 +0000",
+      "summary": "In a one-year model, a 4.4-point drop in staking APR trims the gain in a stakers share of ATOM supply by about 1.2 points before commission. Read the full story on CryptoSlateUnderstand the crypto st",
+      "source": "CryptoSlate"
+    },
+    {
+      "title": "Doomberg Says Bitcoin Could Harden Itself Against Quantum Before Banks Do",
+      "url": "https://bitcoinmagazine.com/news/doomberg-says-bitcoin-could-harden",
+      "pubDate": "Thu, 10 Dec 2026 21:03:11 +0000",
+      "summary": "Bitcoin Magazine  Doomberg Says Bitcoin Could Harden Itself Against Quantum Before Banks Do Doomberg said Thursday that bitcoin could harden against quantum threats before banks do, and called the Fed",
+      "source": "Bitcoin Magazine"
+    },
+    {
+      "title": "Mike Flaum: Bitcoin Sees Asymmetric Upside After Quantum Panic",
+      "url": "https://bitcoinmagazine.com/videos/mike-flaum-bitcoin-sees-asymmetric-upside-after-quantum-panic",
+      "pubDate": "Thu, 10 Dec 2026 21:00:38 +0000",
+      "summary": "&#9654;Bitcoin Magazine  Mike Flaum: Bitcoin Sees Asymmetric Upside After Quantum Panic Is the quantum threat real, or is it the narrative? This post Mike Flaum: Bitcoin Sees Asymmetric Upside Aft",
+      "source": "Bitcoin Magazine"
+    },
+    {
+      "title": "BitGo CEO Mike Belshe Dares Anthropic to Steal 100 Bitcoin Bounty",
+      "url": "https://bitcoinmagazine.com/videos/bitgo-ceo-mike-belshe-dares-anthropic-to-steal-100-bitcoin-bounty",
+      "pubDate": "Thu, 10 Dec 2026 19:45:29 +0000",
+      "summary": "&#9654;Bitcoin Magazine  BitGo CEO Mike Belshe Dares Anthropic to Steal 100 Bitcoin Bounty In August, BitGo CEO Mike Belshe put 100 Bitcoin in a public wallet and dared Anthropic to come and take it.",
+      "source": "Bitcoin Magazine"
+    },
+    {
+      "title": "Maxine Waters Wins House Financial Services Gavel 153-107 as Democrats Target Trump Crypto Deals",
+      "url": "https://bitcoinmagazine.com/news/maxine-waters-wins-house-financial-service",
+      "pubDate": "Thu, 10 Dec 2026 18:55:00 +0000",
+      "summary": "Bitcoin Magazine  Maxine Waters Wins House Financial Services Gavel 153-107 as Democrats Target Trump Crypto Deals Rep. Maxine Waters defeated Rep. Sean Casten 153-107 in Thursdays House Democratic C",
+      "source": "Bitcoin Magazine"
+    },
+    {
+      "title": "Doomberg: The Fed Hike Is Theater to Unleash the Money Printer",
+      "url": "https://bitcoinmagazine.com/videos/doomberg-the-fed-hike-is-theater-to-unleash-the-money-printer",
+      "pubDate": "Thu, 10 Dec 2026 18:51:25 +0000",
+      "summary": "&#9654;Bitcoin Magazine  Doomberg: The Fed Hike Is Theater to Unleash the Money Printer Doomberg says the Fed's latest rate hike is a policy error, and possibly \"theater to provoke the crisis that's",
+      "source": "Bitcoin Magazine"
+    },
+    {
+      "title": "Bitwise CIO Matt Hougan Says Crypto Can Return to All-Time Highs if Blockchains Finish Quantum Upgrades",
+      "url": "https://bitcoinmagazine.com/news/bitwise-cio-matt-hougan-says-crypto",
+      "pubDate": "Thu, 10 Dec 2026 18:13:18 +0000",
+      "summary": "Bitcoin Magazine  Bitwise CIO Matt Hougan Says Crypto Can Return to All-Time Highs if Blockchains Finish Quantum Upgrades In his weekly CIO memo on Wednesday, Hougan said last weeks AI cryptography s",
+      "source": "Bitcoin Magazine"
+    },
+    {
+      "title": "Wave of U.S. rules coming for crypto, prediction markets in 2027, despite legislative gap",
+      "url": "https://www.coindesk.com/policy/2026/12/10/wave-of-u-s-rules-coming-for-crypto-prediction-markets-in-2027-despite-legislative-gap",
+      "pubDate": "Thu, 10 Dec 2026 20:05:47 +0000",
+      "summary": "",
+      "source": "CoinDesk"
+    },
+    {
+      "title": "Crypto has more blockchains than it can pay for. 2027 might close more of them",
+      "url": "https://www.coindesk.com/tech/2026/12/10/crypto-has-more-blockchains-than-it-can-pay-for-2027-might-close-more-of-them",
+      "pubDate": "Thu, 10 Dec 2026 19:55:57 +0000",
+      "summary": "",
+      "source": "CoinDesk"
+    },
+    {
+      "title": "How the Trump family's crypto venture became lender, borrower and depositor all at once",
+      "url": "https://www.coindesk.com/business/2026/12/10/how-the-trump-family-s-crypto-venture-became-lender-borrower-and-depositor-all-at-once",
+      "pubDate": "Thu, 10 Dec 2026 18:01:59 +0000",
+      "summary": "",
+      "source": "CoinDesk"
+    },
+    {
+      "title": "Bitcoins 2026 treasury bust leaves Strategy below NAV and rivals heading for the exit",
+      "url": "https://www.coindesk.com/markets/2026/11/25/bitcoin-s-2026-treasury-bust-leaves-strategy-below-nav-and-rivals-heading-for-the-exit",
+      "pubDate": "Thu, 10 Dec 2026 17:02:39 +0000",
+      "summary": "",
+      "source": "CoinDesk"
+    },
+    {
+      "title": "U.S. FDIC's approval of GENIUS Act rule means most regulators are set for stablecoins",
+      "url": "https://www.coindesk.com/policy/2026/12/10/u-s-fdic-s-approval-of-genius-act-rule-means-most-regulators-are-set-for-stablecoins",
+      "pubDate": "Thu, 10 Dec 2026 16:25:10 +0000",
+      "summary": "",
+      "source": "CoinDesk"
+    },
+    {
+      "title": "Crypto for Advisors: Crypto learned the wrong lesson from one of its worst crashes",
+      "url": "https://www.coindesk.com/coindesk-indices/2026/12/10/crypto-for-advisors",
+      "pubDate": "Thu, 10 Dec 2026 16:12:47 +0000",
+      "summary": "",
+      "source": "CoinDesk"
+    }
+  ]
 }
