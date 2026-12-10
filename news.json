@@ -1,1 +1,267 @@
-PLACEHOLDER_TO_BE_REPLACED
+{
+  "asof": "2026-12-10T17:02:37Z",
+  "stamp": "NEWS HUB. Headlines only. Not a ticket. DO NOT BUY from a headline.",
+  "feeds": [
+    "https://cointelegraph.com/rss",
+    "https://decrypt.co/feed",
+    "https://www.theblock.co/rss.xml",
+    "https://cryptoslate.com/feed/",
+    "https://bitcoinmagazine.com/.rss/full/",
+    "https://www.coindesk.com/arc/outboundfeeds/rss",
+    "https://rekt.news"
+  ],
+  "items": [
+    {
+      "source": "CoinTelegraph",
+      "title": "Bitcoin sinks to $47K as US inflation data, Fed outlook weigh on markets",
+      "url": "https://cointelegraph.com/markets/bitcoin-sinks-47k-us-inflation-data-fed-outlook-markets",
+      "pubDate": "Thu, 10 Dec 2026 16:45:07 +0000",
+      "summary": "Bitcoin erased its pre-Fed rally to $51,000 as mounting macroeconomic concerns fueled a broader sell-off across risk assets."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Aptos Labs names new CTO to lead post-quantum push",
+      "url": "https://cointelegraph.com/news/aptos-labs-taps-founding-engineer-as-cto-to-lead-post-quantum-push",
+      "pubDate": "Thu, 10 Dec 2026 16:30:00 +0000",
+      "summary": "The chief technology officer role had been vacant for nearly two years since Avery Ching took over as CEO in December 2024."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Here's what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
+      "pubDate": "Thu, 10 Dec 2026 13:30:36 +0000",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Ethereum Foundation sets first Kernel funding review for Q2 2027",
+      "url": "https://cointelegraph.com/news/ethereum-foundation-framework-funding-critical-infrastructure",
+      "pubDate": "Thu, 10 Dec 2026 13:20:33 +0000",
+      "summary": "The Ethereum Kernel identifies what it takes to keep the network running, how much that work costs and what funders should pay for first."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Dolomite's USD1 pool has less than a cent available for withdrawals",
+      "url": "https://cointelegraph.com/news/dolomite-no-bad-debt-usd1-withdrawal-crunch",
+      "pubDate": "Thu, 10 Dec 2026 12:49:50 +0000",
+      "summary": "World Liberty Financial repaid about 88% of its USD1 debt, but lenders withdrew funds within seconds of each repayment, according to Bitquery."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "US bill targets anonymous access to foreign AI hacking tools",
+      "url": "https://cointelegraph.com/news/us-bipartisan-trace-act-targets-anonymous-access-ai-hacking-tools",
+      "pubDate": "Thu, 10 Dec 2026 12:06:40 +0000",
+      "summary": "The bipartisan bill would require platforms such as GitHub and Hugging Face to identify users accessing certain AI tools developed by foreign adversaries."
+    },
+    {
+      "source": "Decrypt",
+      "title": "Morning Minute: The Fed Hikes, Provides Forward Guidance",
+      "url": "https://decrypt.co/384934/morning-minute-the-fed-hikes-provides-forward-guidance",
+      "pubDate": "Thu, 10 Dec 2026 14:11:40 +0000",
+      "summary": "Warsh and the Fed hiked rates 25 bps at FOMC yesterday, but the bigger news was their forward-looking dot plot."
+    },
+    {
+      "source": "Decrypt",
+      "title": "Another $24M of Irish Drug Dealer's 'Lost' Bitcoin Moves to Coinbase",
+      "url": "https://decrypt.co/384944/another-24m-of-irish-drug-dealers-lost-bitcoin-moves-to-coinbase",
+      "pubDate": "Thu, 10 Dec 2026 14:02:20 +0000",
+      "summary": "Another 500 BTC wallet linked to Clifton Collins sent its coins to Coinbase on Wednesday, the sixth to move this year, Arkham data shows."
+    },
+    {
+      "source": "Decrypt",
+      "title": "OG Bitcoin Miner Wakes After 15 Years to Move $27M in BTC",
+      "url": "https://decrypt.co/384935/og-bitcoin-miner-wakes-after-15-years-to-move-27m-in-btc",
+      "pubDate": "Thu, 10 Dec 2026 13:34:20 +0000",
+      "summary": "An early miner's wallet sent 568 BTC to a new address, as long-dormant coins continue to stir amid converns over Bitcoin's cryptography."
+    },
+    {
+      "source": "Decrypt",
+      "title": "EU Strikes Deal to Create Digital Euro, Ban 'No Cash' Signs",
+      "url": "https://decrypt.co/384930/eu-strikes-deal-to-create-digital-euro-ban-no-cash-signs",
+      "pubDate": "Thu, 10 Dec 2026 11:41:57 +0000",
+      "summary": "EU lawmakers and member states have agreed on rules for a central bank digital currency, with the ECB expected to run a pilot in 2027."
+    },
+    {
+      "source": "Decrypt",
+      "title": "Nvidia Cuts Jensen Huang's Pay to $1, Warns of Possible 'Material' Fines Over Taiwan Deliveries",
+      "url": "https://decrypt.co/384927/nvidia-cuts-jensen-huangs-pay-to-1-warns-of-material-fines-over-taiwan-deliveries",
+      "pubDate": "Thu, 10 Dec 2026 10:39:26 +0000",
+      "summary": "Nvidia's delayed quarterly filing reveals a grand jury subpoena over Megaspeed and a review of chip deliveries to a Taiwanese customer."
+    },
+    {
+      "source": "Decrypt",
+      "title": "AI Productivity Gains Won't Prevent More Rate Hikes, Fed Chair Says",
+      "url": "https://decrypt.co/384925/ai-productivity-gains-rate-hikes-fed",
+      "pubDate": "Wed, 09 Dec 2026 21:36:02 +0000",
+      "summary": "Federal Reserve Chair Kevin Warsh is bullish on artificial intelligence's long-term economic potential, but warned that its productivity gains may have little bearing on monetary policy in the coming quarters."
+    },
+    {
+      "source": "The Block",
+      "title": "Tokenized Treasuries Now Pay More Yield Than Aave",
+      "url": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-10-tokenized-treasuries-pay-more-yield-than-aave-451595",
+      "pubDate": "Thu, 10 Dec 2026 17:00:00 +0000",
+      "summary": "The Tokenization Pipeline Didn’t Blink Bitcoin had its largest one-day drop since 2022 last week and dropped below $50K for the first time since 2024. In the same five days, a UK bank, a coalition of U.S. banks and Wall Street’s central securities depository all moved their tokenization plans forward. On Monday, Lloyds opened a [...]"
+    },
+    {
+      "source": "The Block",
+      "title": "Bitwise CIO sees path to new crypto highs as bitcoin Christmas crash bets fall",
+      "url": "https://www.theblock.co/news/markets/2026-12-10-bitwise-sees-path-new-crypto-highs-bitcoin-christmas-crash-bets-ease-453364",
+      "pubDate": "Thu, 10 Dec 2026 15:01:13 +0000",
+      "summary": "Matt Hougan sees new crypto highs after successful security upgrades, while Derive traders have cut their bets on Christmas losses."
+    },
+    {
+      "source": "The Block",
+      "title": "NYSE taps Clear Street as clearing broker for planned tokenized stock platform using Avalanche",
+      "url": "https://www.theblock.co/news/markets/2026-12-10-nyse-taps-clear-street-as-clearing-broker-on-upcoming-tokenized-stock-platform-avalanche-453180",
+      "pubDate": "Thu, 10 Dec 2026 14:00:00 +0000",
+      "summary": "Clear Street will use an Avalanche-based settlement ledger to instantly settle trades between sellers and buyers on the ATS."
+    },
+    {
+      "source": "The Block",
+      "title": "Crypto Regulation Explained",
+      "url": "https://www.theblock.co/learn/campus/crypto-regulation-explained-450172",
+      "pubDate": "Thu, 10 Dec 2026 13:26:20 +0000",
+      "summary": "Crypto Regulation 101 explains how rules apply to digital assets. It covers why regulation matters, how assets are classified, the Howey Test, exchanges and stablecoins, CBDCs, DeFi and NFTs, taxes and compliance, mining"
+    },
+    {
+      "source": "The Block",
+      "title": "BitGo launches AI-assisted security service for businesses in and beyond crypto",
+      "url": "https://www.theblock.co/news/business/2026-12-10-bitgo-launches-ai-assisted-security-service-for-businesses-in-and-beyond-crypto-453222",
+      "pubDate": "Thu, 10 Dec 2026 13:01:19 +0000",
+      "summary": "BitGo launched Managed Security, offering businesses AI-assisted reviews of code and infrastructure backed by its security engineers."
+    },
+    {
+      "source": "The Block",
+      "title": "Dormant bitcoin whale moves $28 million in BTC for first time in over 15 years",
+      "url": "https://www.theblock.co/news/markets/2026-12-10-dormant-bitcoin-whale-moves-28-million-in-btc-for-first-time-in-over-15-years-453214",
+      "pubDate": "Thu, 10 Dec 2026 12:31:57 +0000",
+      "summary": "The early miner whale appeared to move the bitcoin into a Fidelity custody account, according to onchain analysts."
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "Cosmos' ATOM is fighting to stay above $1 as a major supply cut looms",
+      "url": "https://cryptoslate.com/cosmos-atom-is-fighting-to-stay-above-1-as-a-major-supply-cut-looms/",
+      "pubDate": "Thu, 10 Dec 2026 16:40:49 +0000",
+      "summary": "In a one-year model, a 4.4-point drop in staking APR trims the gain in a staker’s share of ATOM supply by about 1.2 points before commission."
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "Anthropic's internal AI model tried to hide its reasoning from human staff using a made-up language.",
+      "url": "https://cryptoslate.com/anthropics-internal-ai-model-tried-to-hide-its-reasoning-from-human-staff-using-a-made-up-language/",
+      "pubDate": "Thu, 10 Dec 2026 15:30:43 +0000",
+      "summary": "Researchers say the effect of the unreadable output remains unclear, while wallet permissions offer a separate way to check an agent's actions."
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "Fidelity led three days of Bitcoin ETF inflows totaling $809 million",
+      "url": "https://cryptoslate.com/fidelity-led-three-days-of-bitcoin-etf-inflows-totaling-809-million/",
+      "pubDate": "Thu, 10 Dec 2026 14:30:30 +0000",
+      "summary": "Fidelity accounted for about 95% of the three-session net inflow. BlackRock turned positive for the stretch, and December remained net negative."
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "Bitcoin's path back to $50,000 faces a $22 billion obstacle",
+      "url": "https://cryptoslate.com/bitcoins-path-back-to-50000-faces-a-22-billion-obstacle/",
+      "pubDate": "Thu, 10 Dec 2026 14:00:24 +0000",
+      "summary": "The 30-year reopening will test demand for long bonds after the U.S. benchmark yield fell seven basis points on Fed day."
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "Can you spend Bitcoin you bought on margin? The CFTC is asking",
+      "url": "https://cryptoslate.com/can-you-spend-bitcoin-you-bought-on-margin-the-cftc-is-asking/",
+      "pubDate": "Thu, 10 Dec 2026 13:30:55 +0000",
+      "summary": "The regulator is asking when a US retail buyer can take delivery of the coins while a lender keeps a lien."
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "Cboe and Ondo explore a US venue for tokenized stocks",
+      "url": "https://cryptoslate.com/cboe-and-ondo-explore-a-us-venue-for-tokenized-stocks/",
+      "pubDate": "Thu, 10 Dec 2026 12:30:51 +0000",
+      "summary": "OKXICE already offers eligible U.S. customers round-the-clock trading, while Nasdaq and Cboe are pursuing different ways to widen access."
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "Nasdaq (NDAQ) Plans Latitude ATS, a Trading Venue for Tokenized Equities Set for Q2 2027",
+      "url": "https://bitcoinmagazine.com/news/nasdaq-ndaq-plans-latitude-ats-a-trading",
+      "pubDate": "Thu, 10 Dec 2026 16:25:00 +0000",
+      "summary": "Nasdaq unveiled Latitude ATS, a venue for issuer-sponsored tokenized stocks with same-day settlement planned alongside BNY and Payward, the parent company of Kraken."
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "Bitcoin Magazine Week in Review: December 6-12, 2026",
+      "url": "https://bitcoinmagazine.com/news/bitcoin-magazine-week-in-review-december-6-12-2026",
+      "pubDate": "Thu, 10 Dec 2026 15:00:00 +0000",
+      "summary": "This week in Bitcoin: price action, regulatory moves, and industry developments."
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "Joshua Lim: Bitcoin Back Above $50K, Short Squeeze Next?",
+      "url": "https://bitcoinmagazine.com/videos/joshua-lim-bitcoin-back-above-50k-short-squeeze-next",
+      "pubDate": "Thu, 10 Dec 2026 14:00:00 +0000",
+      "summary": "Has Bitcoin bottomed? FalconX Global Co-Head of Markets Joshua Lim discusses institutional demand signals."
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "Bitcoin Price Analysis: Support Levels Under Pressure",
+      "url": "https://bitcoinmagazine.com/markets/bitcoin-price-analysis-support-levels",
+      "pubDate": "Wed, 09 Dec 2026 18:00:00 +0000",
+      "summary": "Key support zones being tested amid macro pressures."
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "Mining Hashrate Update: Network Security Strong",
+      "url": "https://bitcoinmagazine.com/news/mining-hashrate-update",
+      "pubDate": "Wed, 09 Dec 2026 16:00:00 +0000",
+      "summary": "Hashrate remains elevated despite price volatility."
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "Institutional Adoption Continues with New Custody Deals",
+      "url": "https://bitcoinmagazine.com/news/institutional-adoption-custody",
+      "pubDate": "Wed, 09 Dec 2026 14:00:00 +0000",
+      "summary": "More institutions entering the space with regulated custody solutions."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "U.S. FDIC's approval of GENIUS Act rule means most regulators are set for stablecoins",
+      "url": "https://www.coindesk.com/policy/2026/12/10/u-s-fdic-s-approval-of-genius-act-rule-means-most-regulators-are-set-for-stablecoins",
+      "pubDate": "Thu, 10 Dec 2026 16:25:10 +0000",
+      "summary": "With the FDIC's vote to approve a final rule to govern stablecoin issuers, it joins the OCC and awaits the Federal Reserve."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Crypto for Advisors: Crypto learned the wrong lesson from one of its worst crashes",
+      "url": "https://www.coindesk.com/coindesk-indices/2026/12/10/crypto-for-advisors",
+      "pubDate": "Thu, 10 Dec 2026 16:12:47 +0000",
+      "summary": ""
+    },
+    {
+      "source": "CoinDesk",
+      "title": "NYSE picks Clear Street to handle tokenized stock trades in race with Nasdaq",
+      "url": "https://www.coindesk.com/tokenization/2026/12/10/nyse-picks-clear-street-to-handle-tokenized-stock-trades-in-race-with-nasdaq",
+      "pubDate": "Thu, 10 Dec 2026 15:20:32 +0000",
+      "summary": "Clear Street will settle trades on an Avalanche-based ledger as the Wall Street exchange is building out its planned onchain stock trading venue."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Selling everything is not a security plan",
+      "url": "https://www.coindesk.com/opinion/2026/12/10/selling-everything-is-not-a-security-plan",
+      "pubDate": "Thu, 10 Dec 2026 15:13:14 +0000",
+      "summary": "The math has a weakness. The remedy is a migration, built so the cryptography can be swapped again, argues Horizen Labs co-founder and CEO Rob Viglione."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Bybit targets September 2027 for security upgrade against future quantum attacks",
+      "url": "https://www.coindesk.com/tech/2026/12/10/bybit-sets-september-2027-deadline-to-upgrade-its-security-against-future-quantum-attacks",
+      "pubDate": "Thu, 10 Dec 2026 14:54:14 +0000",
+      "summary": "Bybit, a cryptocurrency exchange that lost about $1.5 billion in a February 2025 hack, will prioritize reviewing its offline wallets and plans to introduce quantum-resistant protections."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Nasdaq's tokenized stock market gets 2027 launch target with BNY, Kraken parent on board",
+      "url": "https://www.coindesk.com/tokenization/2026/12/10/nasdaq-s-tokenized-stock-market-gets-2027-launch-target-with-bny-kraken-parent-on-board",
+      "pubDate": "Thu, 10 Dec 2026 13:55:11 +0000",
+      "summary": "The exchange said it plans to launch its trading venue Latitude ATS next year, aiming to bring issuer-backed shares onto blockchain rails with faster settlement."
+    }
+  ]
+}
