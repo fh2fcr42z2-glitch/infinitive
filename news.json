@@ -10,5 +10,76 @@
     "https://www.coindesk.com/arc/outboundfeeds/rss",
     "https://rekt.news"
   ],
-  "items": []
+  "items": [
+    {
+      "source": "CoinTelegraph",
+      "title": "Bitcoin eyes $45K as oil tumbles, tech stocks rebound",
+      "url": "https://cointelegraph.com/markets/bitcoin-45k-oil-tumbles-tech-stocks-rebound",
+      "pubDate": "Fri, 11 Dec 2026 17:43:44 +0000",
+      "summary": "Bitcoin followed US stocks in recovering from early losses as oil prices fell."
+    },
+    {
+      "source": "Decrypt",
+      "title": "Bitcoin Slides Under $46K as Dollar Strength and Fed Rate Hikes Weigh on Crypto",
+      "url": "https://decrypt.co/385009/bitcoin-slides-under-46k-as-dollar-strength-and-fed-rate-hikes-weigh-on-crypto",
+      "pubDate": "Fri, 11 Dec 2026 15:03:37 +0000",
+      "summary": "Bitcoin fell further Friday as the dollar neared resistance, with quantum fears."
+    },
+    {
+      "source": "The Block",
+      "title": "Three dormant Ethereum addresses wake up to move $133 million in ETH after more than 10 years",
+      "url": "https://www.theblock.co/news/markets/2026-12-11-three-dormant-ethereum-addresses-wake-up-to-move-133-million-in-eth-after-more-than-10-years-454704",
+      "pubDate": "Fri, 11 Dec 2026 11:45:59 +0000",
+      "summary": "Three Ethereum addresses moved over 90,000 ETH worth around $133 million."
+    },
+    {
+      "source": "The Block",
+      "title": "Ledger confirms flaw in older Bitcoin app versions, urges affected Taproot users to move funds today",
+      "url": "https://www.theblock.co/news/business/2026-12-11-ledger-confirms-flaw-in-older-bitcoin-app-versions-urges-affected-taproot-users-to-move-funds-today-454711",
+      "pubDate": "Fri, 11 Dec 2026 13:14:57 +0000",
+      "summary": "Ledger urged users who sent bitcoin from Taproot addresses using older app versions to move funds."
+    },
+    {
+      "source": "The Block",
+      "title": "Bitcoin miners face revenue squeeze as hashprice falls 63% below 2022 bear market lows",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-11-bitcoin-miners-face-revenue-squeeze-hashprice-falls-63-below-2022-bear-market-lows-454729",
+      "pubDate": "Fri, 11 Dec 2026 17:00:11 +0000",
+      "summary": "JPMorgan warned that miners were likely selling bitcoin reserves."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Bitcoin nears record losing streak as quantum computing, AI selloff weigh on crypto",
+      "url": "https://www.coindesk.com/markets/2026/12/11/bitcoin-nears-record-losing-streak-as-quantum-computing-ai-selloff-weigh-on-crypto",
+      "pubDate": "Fri, 11 Dec 2026 11:02:33 +0000",
+      "summary": "A Sunday close below $46,492 would break the 2022 record after nine consecutive weekly losses."
+    },
+    {
+      "source": "Decrypt",
+      "title": "Zcash Activates Quantum-Resistant Signatures on Testnet as Mainnet Upgrade Nears",
+      "url": "https://decrypt.co/385001/zcash-activates-quantum-resistant-signatures-on-testnet-as-mainnet-upgrade-nears",
+      "pubDate": "Fri, 11 Dec 2026 12:37:49 +0000",
+      "summary": "Zcash's NU8 upgrade brings hash-based Bonsai addresses."
+    },
+    {
+      "source": "The Block",
+      "title": "FDIC board approves final rule implementing GENIUS Act for payment stablecoins",
+      "url": "https://www.theblock.co/news/regulation/2026-12-11-fdic-board-approves-final-rule-genius-act-454693",
+      "pubDate": "Fri, 11 Dec 2026 09:10:43 +0000",
+      "summary": "The rule mandates 1:1 reserve backing and a two-day redemption window."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Goldman Sachs scraps Bitcoin income ETF as acquisitions change the playbook",
+      "url": "https://cointelegraph.com/news/goldman-sachs-withdraws-bitcoin-income-etf-after-acquisitions",
+      "pubDate": "Fri, 11 Dec 2026 17:05:44 +0000",
+      "summary": "The investment bank withdrew its ETF filing after completing the NEOS acquisition."
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "Chainflip could need $3.6 billion in swaps to raise enough fees to cover its $12.6 million hack",
+      "url": "https://cryptoslate.com/chainflip-could-need-3-6-billion-in-swaps-to-raise-enough-fees-to-cover-its-12-6-million-hack/",
+      "pubDate": "Fri, 11 Dec 2026 01:50:54 +0000",
+      "summary": "SwapKit routes new trades through outside providers while Chainflip's own protocol remains paused."
+    }
+  ]
 }
