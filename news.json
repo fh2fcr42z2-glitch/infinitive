@@ -1,1 +1,183 @@
-PLACEHOLDER
+{
+  "asof": "2026-12-11T17:03:35Z",
+  "stamp": "NEWS HUB. Headlines only. Not a ticket. DO NOT BUY from a headline.",
+  "feeds": [
+    "https://cointelegraph.com/rss",
+    "https://decrypt.co/feed",
+    "https://www.theblock.co/rss.xml",
+    "https://cryptoslate.com/feed/",
+    "https://bitcoinmagazine.com/.rss/full/",
+    "https://www.coindesk.com/arc/outboundfeeds/rss",
+    "https://rekt.news"
+  ],
+  "items": [
+    {
+      "source": "The Block",
+      "title": "Bitcoin miners face revenue squeeze as hashprice falls 63% below 2022 bear market lows",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-11-bitcoin-miners-face-revenue-squeeze-hashprice-falls-63-below-2022-bear-market-lows-454729",
+      "pubDate": "Fri, 11 Dec 2026 17:00:11 +0000",
+      "summary": "JPMorgan warned last month that miners were likely selling bitcoin reserves to sustain operations and fund pivots to AI infrastructure."
+    },
+    {
+      "source": "The Block",
+      "title": "TD Cowen cuts year-end 2027 bitcoin forecast to $104,000, lowers crypto treasury stock targets after quantum selloff",
+      "url": "https://www.theblock.co/news/markets/2026-12-11-td-cowen-cuts-year-end-2027-bitcoin-forecast-to-104000-lowers-crypto-treasury-stock-targets-after-quantum-selloff-454733",
+      "pubDate": "Fri, 11 Dec 2026 15:39:24 +0000",
+      "summary": "TD Cowen cut five crypto treasury stock targets and lowered its end of 2027 bitcoin forecast to about $104,000."
+    },
+    {
+      "source": "The Block",
+      "title": "Ledger confirms flaw in older Bitcoin app versions, urges affected Taproot users to move funds today",
+      "url": "https://www.theblock.co/news/business/2026-12-11-ledger-confirms-flaw-in-older-bitcoin-app-versions-urges-affected-taproot-users-to-move-funds-today-454711",
+      "pubDate": "Fri, 11 Dec 2026 13:14:57 +0000",
+      "summary": "Ledger urged users who sent bitcoin from Taproot addresses using Bitcoin app versions below 2.6.0 to move funds today."
+    },
+    {
+      "source": "The Block",
+      "title": "Three dormant Ethereum addresses wake up to move $133 million in ETH after more than 10 years",
+      "url": "https://www.theblock.co/news/markets/2026-12-11-three-dormant-ethereum-addresses-wake-up-to-move-133-million-in-eth-after-more-than-10-years-454704",
+      "pubDate": "Fri, 11 Dec 2026 11:45:59 +0000",
+      "summary": "Three Ethereum addresses moved over 90,000 ETH worth around $133 million after more than 10 years of dormancy."
+    },
+    {
+      "source": "The Block",
+      "title": "FDIC board approves final rule implementing GENIUS Act for payment stablecoins",
+      "url": "https://www.theblock.co/news/regulation/2026-12-11-fdic-board-approves-final-rule-genius-act-454693",
+      "pubDate": "Fri, 11 Dec 2026 09:10:43 +0000",
+      "summary": "The rule mandates 1:1 reserve backing, a two-day redemption window, and corporate deposit insurance treatment for stablecoin reserves."
+    },
+    {
+      "source": "The Block",
+      "title": "Japanese conglomerate SBIs stake in XRP treasury firm Evernorth plunges 57% in value",
+      "url": "https://www.theblock.co/news/business/2026-12-11-japans-sbi-paper-loss-evernorth-454689",
+      "pubDate": "Fri, 11 Dec 2026 09:01:13 +0000",
+      "summary": "SBI Holdings is facing a paper loss of about $110.8 million on its investment in Evernorth, a Nasdaq-listed XRP treasury firm."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Heres what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Fri, 11 Dec 2026 13:38:21 +0000",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Robinhood event contracts increase 117% as crypto trading volume nearly halves",
+      "url": "https://cointelegraph.com/news/robinhood-event-contracts-rise-117-crypto-trading-halves?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Fri, 11 Dec 2026 13:15:00 +0000",
+      "summary": "Robinhoods prediction markets are gaining traction as crypto trading slows, less than two years after the launch of its dedicated prediction market hub in March 2025."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Zcash testnet adds post-quantum addresses, freezes Sapling deposits",
+      "url": "https://cointelegraph.com/news/zcash-post-quantum-addresses-testnet-freezes-sapling-deposits?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Fri, 11 Dec 2026 12:41:31 +0000",
+      "summary": "Zcash is testing quantum-resistant signatures for transparent transactions and blocking new deposits into its older Sapling privacy pool."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Bitcoin price prediction: Will BTC recover from quantum fears?",
+      "url": "https://cointelegraph.com/news/bitcoin-price-prediction-will-btc-recover-from-quantum-fears",
+      "pubDate": "Fri, 11 Dec 2026 12:00:00 +0000",
+      "summary": "Analysts weigh if Bitcoin can rebound after quantum computing concerns and a strong dollar pressure prices lower."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Ethereum dormant wallets move $133M after decade",
+      "url": "https://cointelegraph.com/news/ethereum-dormant-wallets-move-133m",
+      "pubDate": "Fri, 11 Dec 2026 11:50:00 +0000",
+      "summary": "Three long-dormant Ethereum addresses transferred large amounts of ETH after more than 10 years."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Ledger Taproot flaw prompts urgent fund move advisory",
+      "url": "https://cointelegraph.com/news/ledger-taproot-flaw-urgent",
+      "pubDate": "Fri, 11 Dec 2026 10:15:00 +0000",
+      "summary": "Ledger advises users of older Bitcoin app versions to move funds from affected Taproot addresses."
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "Bitcoin may have a $6 billion quantum blind spot hiding on another blockchain",
+      "url": "https://cryptoslate.com/bitcoin-may-have-a-6-billion-quantum-blind-spot-hiding-on-another-blockchain/",
+      "pubDate": "Fri, 11 Dec 2026 15:50:53 +0000",
+      "summary": "The Dec. 6 snapshot shows how a Bitcoin-only check can miss a public key revealed on another chain."
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "Chainflip could need $3.6 billion in swaps to raise enough fees to cover its $12.6 million hack",
+      "url": "https://cryptoslate.com/chainflip-could-need-3-6-billion-in-swaps-to-raise-enough-fees-to-cover-its-12-6-million-hack/",
+      "pubDate": "Fri, 11 Dec 2026 01:50:54 +0000",
+      "summary": "SwapKit routes new trades through outside providers while Chainflip's own protocol remains paused."
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "Coinbase's Bitcoin quantum security plan could trigger large on-chain transfers over the coming weeks",
+      "url": "https://cryptoslate.com/coinbases-bitcoin-quantum-security-plan-could-trigger-large-on-chain-transfers-over-the-coming-weeks/",
+      "pubDate": "Fri, 11 Dec 2026 03:10:15 +0000",
+      "summary": "Single-use keys reduce the time funds remain tied to exposed keys, and Coinbase is targeting wider protections by the end of February."
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "Quantum computing risks push Bitcoin treasury firms into defensive mode",
+      "url": "https://cryptoslate.com/quantum-computing-risks-push-bitcoin-treasury-firms-into-defensive-mode/",
+      "pubDate": "Fri, 11 Dec 2026 08:20:00 +0000",
+      "summary": "Treasury companies review holdings as quantum threat narratives intensify across markets."
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "Ethereum sees oldest wallets activate amid quantum debate",
+      "url": "https://cryptoslate.com/ethereum-sees-oldest-wallets-activate-amid-quantum-debate/",
+      "pubDate": "Fri, 11 Dec 2026 11:40:00 +0000",
+      "summary": "Dormant ETH addresses moving funds draw attention as post-quantum discussions heat up."
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "Stablecoin rules advance as FDIC finalizes GENIUS Act framework",
+      "url": "https://cryptoslate.com/stablecoin-rules-advance-as-fdic-finalizes-genius-act-framework/",
+      "pubDate": "Fri, 11 Dec 2026 09:30:00 +0000",
+      "summary": "New rules require full reserves and quick redemptions for payment stablecoins."
+    },
+    {
+      "source": "Decrypt",
+      "title": "Bitcoin Slides Under $46K as Dollar Strength and Fed Rate Hikes Weigh on Crypto",
+      "url": "https://decrypt.co/385009/bitcoin-slides-under-46k-as-dollar-strength-and-fed-rate-hikes-weigh-on-crypto",
+      "pubDate": "Fri, 11 Dec 2026 15:03:37 +0000",
+      "summary": "Bitcoin fell further Friday as the dollar neared resistance, with CoinShares saying quantum fears may have deepened the crypto selloff."
+    },
+    {
+      "source": "Decrypt",
+      "title": "'I Don't Think He Should Be CEO': Lawmakers Rebuke Jensen Huang After Classified Hearing",
+      "url": "https://decrypt.co/385006/i-dont-think-he-should-be-ceo-lawmakers-rebuke-jensen-huang-after-classified-hearing",
+      "pubDate": "Fri, 11 Dec 2026 14:02:30 +0000",
+      "summary": "Lawmakers said they left Huang's closed-door hearing more concerned, as Nvidia pledged to keep ownership of AI systems it supplies overseas."
+    },
+    {
+      "source": "Decrypt",
+      "title": "Morning Minute: Cryptos Race to Post-Quantum Accelerates",
+      "url": "https://decrypt.co/385003/morning-minute-cryptos-race-to-post-quantum-accelerates",
+      "pubDate": "Fri, 11 Dec 2026 13:33:44 +0000",
+      "summary": "Coinbase shared new details on its post-quantum plans, and Ethereum devs are sacrificing roadmap features to push post-quantum faster."
+    },
+    {
+      "source": "Decrypt",
+      "title": "Zcash Activates Quantum-Resistant Signatures on Testnet as Mainnet Upgrade Nears",
+      "url": "https://decrypt.co/385001/zcash-activates-quantum-resistant-signatures-on-testnet-as-mainnet-upgrade-nears",
+      "pubDate": "Fri, 11 Dec 2026 12:37:49 +0000",
+      "summary": "Zcash's NU8 upgrade brings hash-based Bonsai addresses and freezes new deposits into its older Sapling pool, with no mainnet date yet set."
+    },
+    {
+      "source": "Decrypt",
+      "title": "Baltimore Sues Two Bitcoin ATM Firms as Crypto Kiosk Crackdown Spreads",
+      "url": "https://decrypt.co/384997/baltimore-sues-two-bitcoin-atm-firms-as-crypto-kiosk-crackdown-spreads",
+      "pubDate": "Fri, 11 Dec 2026 11:35:15 +0000",
+      "summary": "Baltimore says Bitstop and Express BTM failed to stop scams at their kiosks, as cities and states move to curb or ban crypto ATMs."
+    },
+    {
+      "source": "Decrypt",
+      "title": "Ledger Confirms Taproot Flaw in Older Bitcoin App, Urges Users to Move Funds Today",
+      "url": "https://decrypt.co/384994/ledger-users-urged-to-move-taproot-bitcoin-after-researcher-flags-key-exposure-flaw",
+      "pubDate": "Fri, 11 Dec 2026 10:01:56 +0000",
+      "summary": "Older versions of Ledger's Bitcoin app may expose keys of heavily used Taproot addresses, with Galaxy putting exposure at 1,211 BTC."
+    }
+  ]
+}
