@@ -1,1 +1,50 @@
-See full content below
+{
+  "asof": "2026-12-12T14:05:10Z",
+  "stamp": "NEWS HUB. Headlines only. Not a ticket. DO NOT BUY from a headline.",
+  "feeds": [
+    "https://cointelegraph.com/rss",
+    "https://decrypt.co/feed",
+    "https://www.theblock.co/rss.xml",
+    "https://cryptoslate.com/feed/",
+    "https://bitcoinmagazine.com/.rss/full/",
+    "https://www.coindesk.com/arc/outboundfeeds/rss",
+    "https://rekt.news"
+  ],
+  "items": [
+    {
+      "source": "CoinTelegraph",
+      "title": "Here's what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Sat, 12 Dec 2026 13:19:00 +0000",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Coinbase chief Armstrong says crypto will become preferred currency of AI",
+      "url": "https://cointelegraph.com/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Sat, 12 Dec 2026 12:02:00 +0000",
+      "summary": "Crypto comes with mathematical proofs and guarantees that fiat currencies can't provide, he said."
+    },
+    {
+      "source": "Decrypt",
+      "title": "Bitcoin Slides Under $46K as Dollar Strength and Fed Rate Hikes Weigh on Crypto",
+      "url": "https://decrypt.co/385009/bitcoin-slides-under-46k-as-dollar-strength-and-fed-rate-hikes-weigh-on-crypto",
+      "pubDate": "Fri, 11 Dec 2026 15:03:37 +0000",
+      "summary": "Bitcoin fell further Friday as the dollar neared resistance, with CoinShares saying quantum fears may have deepened the crypto selloff."
+    },
+    {
+      "source": "The Block",
+      "title": "Ledger confirms Bitcoin app flaw, BitGo CEO on a Satoshi coin dump, and more",
+      "url": "https://www.theblock.co/newsletters/the-daily/2026-12-12-ledger-confirms-bitcoin-app-flaw-bitgo-ceo-a-satoshi-coin-dump-more-crypto-news-455016",
+      "pubDate": "Sat, 12 Dec 2026 05:40:00 +0000",
+      "summary": "In today's newsletter, Ledger confirms Bitcoin app flaw; BitGo CEO says bitcoin would recover 'pretty fast' from a Satoshi coin dump; and more."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Bitcoin rebounds toward $48,000 as it closes in on snapping nine-week slide",
+      "url": "https://www.coindesk.com/markets/2026/12/12/bitcoin-rebounds-toward-usd48-000-as-it-closes-in-on-snapping-nine-week-slide",
+      "pubDate": "Sat, 12 Dec 2026 13:38:00 +0000",
+      "summary": "Derivatives traders drove the recovery, offsetting $197.2 million in net outflows from U.S. spot bitcoin ETFs on Friday."
+    }
+  ]
+}
