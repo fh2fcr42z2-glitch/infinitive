@@ -1,1 +1,64 @@
-PLACEHOLDER
+{
+  "asof": "2026-12-12T23:02:46Z",
+  "stamp": "NEWS HUB. Headlines only. Not a ticket. DO NOT BUY from a headline.",
+  "feeds": [
+    "https://cointelegraph.com/rss",
+    "https://decrypt.co/feed",
+    "https://www.theblock.co/rss.xml",
+    "https://cryptoslate.com/feed/",
+    "https://bitcoinmagazine.com/.rss/full/",
+    "https://www.coindesk.com/arc/outboundfeeds/rss",
+    "https://rekt.news"
+  ],
+  "items": [
+    {
+      "source": "CoinTelegraph",
+      "title": "Here's what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Sat, 12 Dec 2026 13:19:00 +0000",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Coinbase chief Armstrong says crypto will become preferred currency of AI",
+      "url": "https://cointelegraph.com/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Sat, 12 Dec 2026 12:02:00 +0000",
+      "summary": "Crypto comes with mathematical proofs and guarantees that fiat currencies can't provide, he said."
+    },
+    {
+      "source": "The Block",
+      "title": "'gg no re': Hacker nets $5.2 million from Solana protocol Hylo in 12 seconds",
+      "url": "https://www.theblock.co/news/defi/2026-12-12-gg-no-re-hacker-nets-5-2-million-from-solana-protocol-hylo-in-12-seconds-455033",
+      "pubDate": "Sat, 12 Dec 2026 16:12:33 +0000",
+      "summary": "About 40 minutes after the attack began, the attacker's wallet posted an onchain message bragging about the exploit: \"gg no re see you on x.com.\""
+    },
+    {
+      "source": "The Block",
+      "title": "Bitcoin ETFs snap six-week outflow streak with $571 million weekly inflow, despite Friday losses",
+      "url": "https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042",
+      "pubDate": "Sat, 12 Dec 2026 19:01:02 +0000",
+      "summary": "Bitcoin and Hyperliquid funds were the only two of 15 categories to post weekly inflows, and U.S. spot crypto ETFs took in about $493.3 million combined."
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "A Ledger user says they lost 150 Bitcoin Ordinals from a single wallet",
+      "url": "https://cryptoslate.com/a-ledger-user-says-they-lost-150-bitcoin-ordinals-from-a-single-wallet/",
+      "pubDate": "Sat, 12 Dec 2026 21:10:11 +0000",
+      "summary": "Ledger says users who signed many transactions from one address in an affected app should update first, then move those funds to a new account."
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "Hyperliquid's entry into crypto ETFs reveals who decides which tokens investors own",
+      "url": "https://cryptoslate.com/hype-hashdex-franklin-crypto-etf/",
+      "pubDate": "Sat, 12 Dec 2026 20:10:50 +0000",
+      "summary": "At the end of September, every $100 in Hashdex's crypto index fund included $3.34 worth of HYPE, the token behind Hyperliquid's trading network."
+    },
+    {
+      "source": "Decrypt",
+      "title": "Bitcoin Slides Under $46K as Dollar Strength and Fed Rate Hikes Weigh on Crypto",
+      "url": "https://decrypt.co/385009/bitcoin-slides-under-46k-as-dollar-strength-and-fed-rate-hikes-weigh-on-crypto",
+      "pubDate": "Fri, 11 Dec 2026 15:03:37 +0000",
+      "summary": "Bitcoin fell further Friday as the dollar neared resistance, with CoinShares saying quantum fears may have deepened the crypto selloff."
+    }
+  ]
+}
