@@ -1,6 +1,267 @@
 {
   "asof": "2026-12-12T04:03:09Z",
   "stamp": "NEWS HUB. Headlines only. Not a ticket. DO NOT BUY from a headline.",
-  "feeds": ["https://cointelegraph.com/rss", "https://decrypt.co/feed", "https://www.theblock.co/rss.xml", "https://cryptoslate.com/feed/", "https://bitcoinmagazine.com/.rss/full/", "https://www.coindesk.com/arc/outboundfeeds/rss", "https://rekt.news"],
-  "items": []
+  "feeds": [
+    "https://cointelegraph.com/rss",
+    "https://decrypt.co/feed",
+    "https://www.theblock.co/rss.xml",
+    "https://cryptoslate.com/feed/",
+    "https://bitcoinmagazine.com/.rss/full/",
+    "https://www.coindesk.com/arc/outboundfeeds/rss",
+    "https://rekt.news"
+  ],
+  "items": [
+    {
+      "source": "CoinTelegraph",
+      "title": "Here's what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Fri, 11 Dec 2026 21:57:21 +0000",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "US lawmaker moves to block CFTC's prediction market framework",
+      "url": "https://cointelegraph.com/news/us-lawmaker-seeks-overturn-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Fri, 11 Dec 2026 21:52:25 +0000",
+      "summary": "Rep. Dina Titus is seeking to overturn the CFTC's entire event contracts rule, arguing that it undermines state and tribal authority over sports betting."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Mesh expands into Brazil with Aurex acquisition, tapping Pix payment network",
+      "url": "https://cointelegraph.com/news/mesh-brazil-aurex-acquisition-pix-payment-network?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Fri, 11 Dec 2026 21:32:38 +0000",
+      "summary": "The US crypto payments provider is seeking regulatory approval in Brazil to facilitate cross-border transfers and merchant payments."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Ledger finds 7 more apps affected by private key vulnerability",
+      "url": "https://cointelegraph.com/news/ledger-finds-seven-apps-affected-private-key-vulnerability-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Fri, 11 Dec 2026 19:59:39 +0000",
+      "summary": "Ledger has expanded its security updates to seven more applications, including Kaspa and Qtum, following the disclosure of a Bitcoin Taproot vulnerability."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Bitcoin eyes $45K as oil tumbles, tech stocks rebound",
+      "url": "https://cointelegraph.com/markets/bitcoin-45k-oil-tumbles-tech-stocks-rebound?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Fri, 11 Dec 2026 17:43:44 +0000",
+      "summary": "Bitcoin followed US stocks in recovering from early losses as oil prices fell to lowest level since early August."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Goldman Sachs scraps Bitcoin income ETF as acquisitions change the playbook",
+      "url": "https://cointelegraph.com/news/goldman-sachs-withdraws-bitcoin-income-etf-after-acquisitions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Fri, 11 Dec 2026 17:05:44 +0000",
+      "summary": "The investment bank withdrew its ETF filing eight days after completing the NEOS acquisition, as its newly acquired Bitcoin funds face shrinking assets and payouts."
+    },
+    {
+      "source": "Decrypt",
+      "title": "Bitcoin Slides Under $46K as Dollar Strength and Fed Rate Hikes Weigh on Crypto",
+      "url": "https://decrypt.co/385009/bitcoin-slides-under-46k-as-dollar-strength-and-fed-rate-hikes-weigh-on-crypto",
+      "pubDate": "Fri, 11 Dec 2026 15:03:37 +0000",
+      "summary": "Bitcoin fell further Friday as the dollar neared resistance, with CoinShares saying quantum fears may have deepened the crypto selloff."
+    },
+    {
+      "source": "Decrypt",
+      "title": "'I Don't Think He Should Be CEO': Lawmakers Rebuke Jensen Huang After Classified Hearing",
+      "url": "https://decrypt.co/385006/i-dont-think-he-should-be-ceo-lawmakers-rebuke-jensen-huang-after-classified-hearing",
+      "pubDate": "Fri, 11 Dec 2026 14:02:30 +0000",
+      "summary": "Lawmakers said they left Huang's closed-door hearing more concerned, as Nvidia pledged to keep ownership of AI systems it supplies overseas."
+    },
+    {
+      "source": "Decrypt",
+      "title": "Morning Minute: Crypto's Race to Post-Quantum Accelerates",
+      "url": "https://decrypt.co/385003/morning-minute-cryptos-race-to-post-quantum-accelerates",
+      "pubDate": "Fri, 11 Dec 2026 13:33:44 +0000",
+      "summary": "Coinbase shared new details on its post-quantum plans, and Ethereum devs are sacrificing roadmap features to push post-quantum faster."
+    },
+    {
+      "source": "Decrypt",
+      "title": "Zcash Activates Quantum-Resistant Signatures on Testnet as Mainnet Upgrade Nears",
+      "url": "https://decrypt.co/385001/zcash-activates-quantum-resistant-signatures-on-testnet-as-mainnet-upgrade-nears",
+      "pubDate": "Fri, 11 Dec 2026 12:37:49 +0000",
+      "summary": "Zcash's NU8 upgrade brings hash-based Bonsai addresses and freezes new deposits into its older Sapling pool, with no mainnet date yet set."
+    },
+    {
+      "source": "Decrypt",
+      "title": "Baltimore Sues Two Bitcoin ATM Firms as Crypto Kiosk Crackdown Spreads",
+      "url": "https://decrypt.co/384997/baltimore-sues-two-bitcoin-atm-firms-as-crypto-kiosk-crackdown-spreads",
+      "pubDate": "Fri, 11 Dec 2026 11:35:15 +0000",
+      "summary": "Baltimore says Bitstop and Express BTM failed to stop scams at their kiosks, as cities and states move to curb or ban crypto ATMs."
+    },
+    {
+      "source": "Decrypt",
+      "title": "Ledger Confirms Taproot Flaw in Older Bitcoin App, Urges Users to Move Funds Today",
+      "url": "https://decrypt.co/384994/ledger-users-urged-to-move-taproot-bitcoin-after-researcher-flags-key-exposure-flaw",
+      "pubDate": "Fri, 11 Dec 2026 10:01:56 +0000",
+      "summary": "Older versions of Ledger's Bitcoin app may expose keys of heavily used Taproot addresses, with Galaxy putting exposure at 1,211 BTC."
+    },
+    {
+      "source": "The Block",
+      "title": "Fed's Waller says 'DeFi crypto bros' can't escape the need for trust",
+      "url": "https://www.theblock.co/news/defi/2026-12-11-feds-waller-says-defi-crypto-bros-cant-escape-the-need-for-trust-454916",
+      "pubDate": "Fri, 11 Dec 2026 20:16:59 +0000",
+      "summary": "Fed Gov. Waller said tokenized assets still depend on trust, laws and governance, and called CBDCs a solution searching for a problem."
+    },
+    {
+      "source": "The Block",
+      "title": "Bitcoin would recover 'pretty fast' if hackers stole and dumped Satoshi's coins, BitGo CEO says",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-11-bitgo-ceo-says-bitcoin-would-recover-pretty-fast-hackers-stole-dumped-satoshis-coins-454761",
+      "pubDate": "Fri, 11 Dec 2026 18:39:21 +0000",
+      "summary": "Mike Belshe argued that the long-term security of Bitcoin matters more than fighting over the what to do about Satoshi's holdings."
+    },
+    {
+      "source": "The Block",
+      "title": "Goldman Sachs drops plans for Bitcoin Premium Income ETF after NEOS acquisition",
+      "url": "https://www.theblock.co/news/business/2026-12-11-goldman-sachs-drops-plans-for-bitcoin-premium-income-etf-after-neos-acquisition",
+      "pubDate": "Fri, 11 Dec 2026 15:00:00 +0000",
+      "summary": "Goldman withdraws Bitcoin income ETF plans."
+    },
+    {
+      "source": "The Block",
+      "title": "Bitcoin miners face revenue squeeze as hashprice falls 63% below 2022 bear market lows",
+      "url": "https://www.theblock.co/news/mining/2026-12-11-bitcoin-miners-face-revenue-squeeze-as-hashprice-falls-63-below-2022-bear-market-lows",
+      "pubDate": "Fri, 11 Dec 2026 14:00:00 +0000",
+      "summary": "Mining revenue under pressure."
+    },
+    {
+      "source": "The Block",
+      "title": "TD Cowen cuts year-end 2027 bitcoin forecast to $104,000, lowers crypto treasury stock targets after",
+      "url": "https://www.theblock.co/news/markets/2026-12-11-td-cowen-cuts-year-end-2027-bitcoin-forecast-to-104000-lowers-crypto-treasury-stock-targets-after",
+      "pubDate": "Fri, 11 Dec 2026 13:00:00 +0000",
+      "summary": "TD Cowen lowers BTC forecast."
+    },
+    {
+      "source": "The Block",
+      "title": "Ledger confirms flaw in older Bitcoin app versions, urges affected Taproot users to move funds today",
+      "url": "https://www.theblock.co/news/business/2026-12-11-ledger-confirms-flaw-in-older-bitcoin-app-versions-urges-affected-taproot-users-to-move-funds-today-454711",
+      "pubDate": "Fri, 11 Dec 2026 13:14:57 +0000",
+      "summary": "Ledger urged users who sent bitcoin from Taproot addresses using Bitcoin app versions below 2.6.0 to move funds today."
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "The Fed can make Bitcoin trades cheaper to finance without changing the price",
+      "url": "https://cryptoslate.com/the-fed-can-make-bitcoin-trades-cheaper-to-finance-without-changing-the-price/",
+      "pubDate": "Sat, 12 Dec 2026 00:15:00 +0000",
+      "summary": "Fed policy on Bitcoin financing."
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "Bitcoin treasury firm sold GBP 27.5 million in BTC and is now raising thousands to buy it back",
+      "url": "https://cryptoslate.com/bitcoin-treasury-firm-sold-27-5-million-in-btc-and-is-now-raising-thousands-to-buy-it-back/",
+      "pubDate": "Fri, 11 Dec 2026 23:45:00 +0000",
+      "summary": "Treasury firm selling and rebuying BTC."
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "XRP borrowing costs could rise even if demand for new loans stops growing",
+      "url": "https://cryptoslate.com/xrp-borrowing-costs-could-rise-even-if-demand-for-new-loans-stops-growing/",
+      "pubDate": "Fri, 11 Dec 2026 23:15:00 +0000",
+      "summary": "XRP lending rates analysis."
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "A Dec. 31 rule change in the US Treasury market could reshape Bitcoin trading",
+      "url": "https://cryptoslate.com/a-dec-31-rule-change-in-the-us-treasury-market-could-reshape-bitcoin-trading/",
+      "pubDate": "Fri, 11 Dec 2026 23:30:24 +0000",
+      "summary": "Treasury rule change impact on BTC."
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "NYSE and Nasdaq reveal the cost of bringing Wall Street on-chain",
+      "url": "https://cryptoslate.com/nyse-and-nasdaq-reveal-the-cost-of-bringing-wall-street-on-chain/",
+      "pubDate": "Fri, 11 Dec 2026 22:10:12 +0000",
+      "summary": "Exchanges on-chain costs."
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "90 million Americans could gain a new route to Bitcoin through their retirement savings",
+      "url": "https://cryptoslate.com/90-million-americans-could-gain-a-new-route-to-bitcoin-through-their-retirement-savings/",
+      "pubDate": "Fri, 11 Dec 2026 21:00:51 +0000",
+      "summary": "Retirement savings path to BTC."
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "Keith McCullough: The Mother of All Bubbles Meets a Fed Policy",
+      "url": "https://bitcoinmagazine.com/culture/keith-mccullough-mother-of-all-bubbles",
+      "pubDate": "Fri, 11 Dec 2026 20:00:00 +0000",
+      "summary": "Analysis on bubbles and Fed."
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "US Regulators Push 2027 Crypto Rules Even After Senate Stall",
+      "url": "https://bitcoinmagazine.com/policy/us-regulators-push-2027-crypto-rules",
+      "pubDate": "Fri, 11 Dec 2026 18:00:00 +0000",
+      "summary": "Regulatory timeline for crypto."
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "Bitcoin's Quantum Fix Could Be Coded in Weeks. Consensus Will",
+      "url": "https://bitcoinmagazine.com/tech/bitcoins-quantum-fix",
+      "pubDate": "Fri, 11 Dec 2026 16:00:00 +0000",
+      "summary": "Quantum resistance discussion."
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "Goldman Sachs Withdraws Planned Bitcoin Premium Income ETF",
+      "url": "https://bitcoinmagazine.com/markets/goldman-sachs-withdraws-bitcoin-etf",
+      "pubDate": "Fri, 11 Dec 2026 15:00:00 +0000",
+      "summary": "Goldman ETF withdrawal."
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "TD Cowen Cuts 2027 Bitcoin Target to $104,000 After Quantum",
+      "url": "https://bitcoinmagazine.com/markets/td-cowen-cuts-bitcoin-target",
+      "pubDate": "Fri, 11 Dec 2026 14:00:00 +0000",
+      "summary": "Forecast cut."
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "Lawmakers Push $2 Billion for NSA After Classified Briefings",
+      "url": "https://bitcoinmagazine.com/policy/lawmakers-push-nsa-funding",
+      "pubDate": "Fri, 11 Dec 2026 12:00:00 +0000",
+      "summary": "NSA funding after briefings."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "After AI ate the seed funding, crypto venture faces 2027 recovery",
+      "url": "https://www.coindesk.com/business/2026/12/11/after-ai-ate-the-seed-funding-crypto-venture-faces-2027-recovery",
+      "pubDate": "Fri, 11 Dec 2026 23:38:01 +0000",
+      "summary": "Talent and capital is gravitating toward artificial intelligence, potentially setting up 2027 as a year for attrition and consolidation."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "AI agents went mainstream in 2026, but their use of crypto was mostly limited to micropayments. That might not change in 2027",
+      "url": "https://www.coindesk.com/business/2026/12/11/ai-agents-went-mainstream-in-2026-but-their-use-of-crypto-was-mostly-limited-to-micropayments-that-might-not-change-in-2027",
+      "pubDate": "Fri, 11 Dec 2026 19:29:53 +0000",
+      "summary": "When AI agents made big-ticket purchases this year, they mostly did it using mainstream payment methods."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Kraken owner Payward offered to buy FalconX for around $2 billion last year",
+      "url": "https://www.coindesk.com/business/2026/12/07/kraken-owner-payward-offered-to-buy-falconx-for-around-usd2-billion-last-year",
+      "pubDate": "Fri, 11 Dec 2026 16:03:00 +0000",
+      "summary": "Sources say the crypto prime broker balked at Payward's offer."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "AI is solving the math that once seemed impossible. What does that mean for Bitcoin in 2027?",
+      "url": "https://www.coindesk.com/tech/2026/12/11/ai-is-solving-the-math-that-once-seemed-impossible-what-does-that-mean-for-bitcoin-in-2027",
+      "pubDate": "Fri, 11 Dec 2026 15:54:34 +0000",
+      "summary": "CoinDesk spoke to two of the world's leading computer scientists about the speed of AI's mathematical discoveries, a 55-year-old unsolved problem and what it could mean for the future of money."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Onchain perps are bound for a 2027 boom -- via Wall Street's rails, and with liquidity risks included",
+      "url": "https://www.coindesk.com/business/2026/12/11/onchain-perps-are-bound-for-a-2027-boom-via-wall-street-s-rails-and-with-liquidity-risks-included",
+      "pubDate": "Fri, 11 Dec 2026 15:24:33 +0000",
+      "summary": "Perps are changing how markets work, and their adoption is accelerating."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Reports of bitcoin's death have always been greatly exaggerated",
+      "url": "https://www.coindesk.com/opinion/2026/12/11/reports-of-bitcoin-s-death-have-always-been-greatly-exaggerated",
+      "pubDate": "Fri, 11 Dec 2026 14:45:41 +0000",
+      "summary": ""
+    }
+  ]
 }
