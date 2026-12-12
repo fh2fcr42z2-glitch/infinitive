@@ -1,1 +1,36 @@
-PLACEHOLDER - will replace if needed
+{
+  "asof": "2026-12-12T21:02:17Z",
+  "stamp": "NEWS HUB. Headlines only. Not a ticket. DO NOT BUY from a headline.",
+  "feeds": [
+    "https://cointelegraph.com/rss",
+    "https://decrypt.co/feed",
+    "https://www.theblock.co/rss.xml",
+    "https://cryptoslate.com/feed/",
+    "https://bitcoinmagazine.com/.rss/full/",
+    "https://www.coindesk.com/arc/outboundfeeds/rss",
+    "https://rekt.news"
+  ],
+  "items": [
+    {
+      "source": "The Block",
+      "title": "'gg no re': Hacker nets $5.2 million from Solana protocol Hylo in 12 seconds",
+      "url": "https://www.theblock.co/news/defi/2026-12-12-gg-no-re-hacker-nets-5-2-million-from-solana-protocol-hylo-in-12-seconds-455033",
+      "pubDate": "Sat, 12 Dec 2026 16:12:33 +0000",
+      "summary": "Hacker nets $5.2 million from Solana protocol Hylo in 12 seconds."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Bitcoin staking pioneer Babylon sees deposits plunge 92% in 17 days as Kraken exits",
+      "url": "https://www.coindesk.com/business/2026/12/12/bitcoin-staking-pioneer-babylon-sees-deposits-plunge-92-in-17-days-as-kraken-exits",
+      "pubDate": "Sat, 12 Dec 2026 18:55:27 +0000",
+      "summary": "Staked BTC dropped from roughly 41,600 to 5,400 in eight days, with Kraken withdrawing."
+    },
+    {
+      "source": "The Block",
+      "title": "Bitcoin ETFs snap six-week outflow streak with $571 million weekly inflow, despite Friday losses",
+      "url": "https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042",
+      "pubDate": "Sat, 12 Dec 2026 19:01:02 +0000",
+      "summary": "Bitcoin and Hyperliquid funds were the only two of 15 categories to post weekly inflows."
+    }
+  ]
+}
