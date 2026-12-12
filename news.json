@@ -1,5 +1,5 @@
 {
-  "asof": "2026-12-11T23:02:41Z",
+  "asof": "2026-12-12T00:03:32Z",
   "stamp": "NEWS HUB. Headlines only. Not a ticket. DO NOT BUY from a headline.",
   "feeds": [
     "https://cointelegraph.com/rss",
@@ -138,88 +138,46 @@
       "summary": "Ledger urged users who sent bitcoin from Taproot addresses using Bitcoin app versions below 2.6.0 to move funds today."
     },
     {
-      "source": "CryptoSlate",
-      "title": "NYSE and Nasdaq reveal the cost of bringing Wall Street on-chain",
-      "url": "https://cryptoslate.com/nyse-and-nasdaq-reveal-the-cost-of-bringing-wall-street-on-chain/",
-      "pubDate": "Fri, 11 Dec 2026 22:10:12 +0000",
-      "summary": "The proposed NYSE venue would swap stablecoins for shares immediately, while Nasdaq's Latitude would net trades during the day and leave the official record for its equity tokens with issuers or their"
-    },
-    {
-      "source": "CryptoSlate",
-      "title": "90 million Americans could gain a new route to Bitcoin through their retirement savings",
-      "url": "https://cryptoslate.com/90-million-americans-could-gain-a-new-route-to-bitcoin-through-their-retirement-savings/",
-      "pubDate": "Fri, 11 Dec 2026 21:00:51 +0000",
-      "summary": "The Labor Department's $240 billion illustration counts entire funds that include alternatives, and Bitcoin exposure would depend on which investments plans select and where contributions go."
-    },
-    {
-      "source": "CryptoSlate",
-      "title": "An experiment with Claude reveals why giving AI agents more freedom may backfire",
-      "url": "https://cryptoslate.com/an-experiment-with-claude-reveals-why-giving-ai-agents-more-freedom-may-backfire/",
-      "pubDate": "Fri, 11 Dec 2026 19:40:12 +0000",
-      "summary": "Anydevice's benchmark put LingBot-VA at 1.31 seconds per cycle with engineer-written checks, down from 2.98 seconds without feedback."
-    },
-    {
-      "source": "CryptoSlate",
-      "title": "Hyperliquid helped create a $1 trillion market that Binance is now dominating",
-      "url": "https://cryptoslate.com/hyperliquid-helped-create-a-1-trillion-market-that-binance-is-now-dominating/",
-      "pubDate": "Fri, 11 Dec 2026 18:20:07 +0000",
-      "summary": "Glassnode's November comparison shows a gap that also appeared in one-day snapshots of NVIDIA and SOXL perpetuals."
-    },
-    {
-      "source": "CryptoSlate",
-      "title": "Bitcoin ETFs were built to track its price but could end up shaping its future",
-      "url": "https://cryptoslate.com/bitcoin-etfs-were-built-to-track-its-price-but-could-end-up-shaping-its-future/",
-      "pubDate": "Fri, 11 Dec 2026 17:00:01 +0000",
-      "summary": "The HOLD Act would generally require a 180-day hold after a split and make issuers disclose whether they plan to distribute the assets."
-    },
-    {
-      "source": "CryptoSlate",
-      "title": "Bitcoin may have a $6 billion quantum blind spot hiding on another blockchain",
-      "url": "https://cryptoslate.com/bitcoin-may-have-a-6-billion-quantum-blind-spot-hiding-on-another-blockchain/",
-      "pubDate": "Fri, 11 Dec 2026 15:50:53 +0000",
-      "summary": "The Dec. 6 snapshot shows how a Bitcoin-only check can miss a public key revealed on another chain."
-    },
-    {
       "source": "Bitcoin Magazine",
       "title": "Keith McCullough: \"The Mother of All Bubbles\" Meets a Fed Policy Mistake",
       "url": "https://bitcoinmagazine.com/videos/keith-mccullough-the-mother-of-all-bubbles-meets-a-fed-policy-mistake",
       "pubDate": "Fri, 11 Dec 2026 21:19:38 +0000",
-      "summary": "The Fed hiked again, and Keith McCullough calls it a classic rear-view policy mistake."
+      "summary": "Bitcoin Magazine Keith McCullough: \"The Mother of All Bubbles\" Meets a Fed Policy Mistake The Fed hiked again, and Keith McCullough calls it a classic rear-view policy mistake. This post Keith McCull"
     },
     {
       "source": "Bitcoin Magazine",
       "title": "US Regulators Push 2027 Crypto Rules Even After Senate Stalls CLARITY Act",
       "url": "https://bitcoinmagazine.com/news/us-regulators-push-2027-crypto",
       "pubDate": "Fri, 11 Dec 2026 18:40:20 +0000",
-      "summary": "SEC, CFTC and banking agencies are writing crypto rules under existing authority after the Senate blocked the CLARITY Act."
+      "summary": "Bitcoin Magazine US Regulators Push 2027 Crypto Rules Even After Senate Stalls CLARITY Act SEC, CFTC and banking agencies are writing crypto rules under existing authority after the Senate blocked the"
     },
     {
       "source": "Bitcoin Magazine",
       "title": "Bitcoin's Quantum Fix Could Be Coded in Weeks. Consensus Will Take Longer",
       "url": "https://bitcoinmagazine.com/videos/bitcoins-quantum-fix-could-be-coded-in-weeks-consensus-will-take-longer",
       "pubDate": "Fri, 11 Dec 2026 17:30:21 +0000",
-      "summary": "Aaron van Wirdum, author of The Genesis Book, says the code for a quantum-safe Bitcoin upgrade could be written in weeks."
+      "summary": "Bitcoin Magazine Bitcoin's Quantum Fix Could Be Coded in Weeks. Consensus Will Take Longer Aaron van Wirdum, author of The Genesis Book, says the code for a quantum-safe Bitcoin upgrade could be writ"
     },
     {
       "source": "Bitcoin Magazine",
       "title": "Goldman Sachs Withdraws Planned Bitcoin Premium Income ETF Before Launch",
       "url": "https://bitcoinmagazine.com/news/goldman-sachs-gs-withdraws-planned-bitcoin",
       "pubDate": "Fri, 11 Dec 2026 17:15:00 +0000",
-      "summary": "Goldman Sachs ETF Trust asked the SEC on Thursday to withdraw its Bitcoin Premium Income ETF, eight days after the NEOS acquisition."
+      "summary": "Bitcoin Magazine Goldman Sachs Withdraws Planned Bitcoin Premium Income ETF Before Launch Goldman Sachs ETF Trust asked the SEC on Thursday to withdraw its Bitcoin Premium Income ETF, eight days after"
     },
     {
       "source": "Bitcoin Magazine",
       "title": "TD Cowen Cuts 2027 Bitcoin Target to $104,000 After Quantum Selloff",
       "url": "https://bitcoinmagazine.com/news/td-cowen-cuts-2027-bitcoin-target",
       "pubDate": "Fri, 11 Dec 2026 16:15:00 +0000",
-      "summary": "TD Cowen analyst Lance Vitanza cut the firm's end-2027 bitcoin forecast to about $104,000 from $159,000."
+      "summary": "Bitcoin Magazine TD Cowen Cuts 2027 Bitcoin Target to $104,000 After Quantum Selloff TD Cowen analyst Lance Vitanza cut the firm's end-2027 bitcoin forecast to about $104,000 from $159,000 and lowered"
     },
     {
       "source": "Bitcoin Magazine",
       "title": "Lawmakers Push $2 Billion for NSA After Classified Briefings on AI and Encryption",
       "url": "https://bitcoinmagazine.com/news/lawmakers-push-2-billion-for-nsa",
       "pubDate": "Fri, 11 Dec 2026 15:30:00 +0000",
-      "summary": "The House passed a stopgap bill Wednesday with $2 billion for Pentagon cybersecurity and AI."
+      "summary": "Bitcoin Magazine Lawmakers Push $2 Billion for NSA After Classified Briefings on AI and Encryption The House passed a stopgap bill Wednesday with $2 billion for Pentagon cybersecurity and AI, money la"
     }
   ]
 }
