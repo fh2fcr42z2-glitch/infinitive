@@ -1,5 +1,5 @@
 {
-  "asof": "2026-12-13T18:02:00Z",
+  "asof": "2026-12-13T19:02:08Z",
   "stamp": "NEWS HUB. Headlines only. Not a ticket. DO NOT BUY from a headline.",
   "feeds": [
     "https://cointelegraph.com/rss",
@@ -139,10 +139,17 @@
     },
     {
       "source": "CryptoSlate",
+      "title": "LND moves closer to letting Bitcoin merchants reuse one Lightning QR code at checkout",
+      "url": "https://cryptoslate.com/lnd-moves-closer-to-letting-bitcoin-merchants-reuse-one-lightning-qr-code-at-checkout/",
+      "pubDate": "Sun, 13 Dec 2026 18:30:58 +0000",
+      "summary": "The Dec. 9 merge enables BOLT 12 receiving in standard builds of the updated code, which has yet to appear in a published release. Read the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+    },
+    {
+      "source": "CryptoSlate",
       "title": "Crypto exchanges publish billions in liquidations and leave their own earnings a mystery",
       "url": "https://cryptoslate.com/who-gets-money-crypto-liquidations/",
       "pubDate": "Sun, 13 Dec 2026 17:30:03 +0000",
-      "summary": "When Bitcoin fell below $42,000 at the beginning of December, one trader on Binance had a $52 million position forcibly closed. According to Alphractal data, exchanges liquidated more than 832,000 positions worth over $7 billion on Dec. 3 and 4, and nearly $6 billion came from lo"
+      "summary": "When Bitcoin fell below $42,000 at the beginning of December, one trader on Binance had a $52 million position forcibly closed. According to Alphractal data, exchanges liquidated more than 832,000 positions worth over $7 billion on Dec. 3 and 4, and nearly $6 billion came from longs. While that soun"
     },
     {
       "source": "CryptoSlate",
@@ -163,7 +170,7 @@
       "title": "A Stanford robot learned to pour wine in 22 minutes and passed all 16 pouring tests",
       "url": "https://cryptoslate.com/a-stanford-robot-learned-to-pour-wine-in-22-minutes-and-passed-all-16-pouring-tests/",
       "pubDate": "Sun, 13 Dec 2026 14:15:14 +0000",
-      "summary": "A two-armed robot passed every paper-cutting and wine-pouring trial after live training, while needle threading exposed the limits of hand-guided corrections. Read the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in y"
+      "summary": "A two-armed robot passed every paper-cutting and wine-pouring trial after live training, while needle threading exposed the limits of hand-guided corrections. Read the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
     },
     {
       "source": "CryptoSlate",
@@ -173,11 +180,88 @@
       "summary": "An indicative 1.7 BTC basket shows how eligible holders can exchange existing coins for new shares through an approved intermediary. Read the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
     },
     {
-      "source": "CryptoSlate",
-      "title": "XRP Ledger came days away from activating lending software that could double-charge borrowers",
-      "url": "https://cryptoslate.com/xrp-ledger-lending-validator-vote/",
-      "pubDate": "Sun, 13 Dec 2026 11:30:00 +0000",
-      "summary": "Plans to launch built-in lending and shared asset vaults on the XRP Ledger are on hold after late-stage audits uncovered software bugs. Vaults were set to activate on Dec. 9, followed by institutional lending on Dec. 11, until validators pulled their support and stopped the count"
+      "source": "Bitcoin Magazine",
+      "title": "Shinobi: Bitcoin's Post-Quantum Tripwire Design \"Coercive\" - Users MUST be Free to Choose",
+      "url": "https://bitcoinmagazine.com/videos/shinobi-bitcoins-post-quantum-tripwire-design-coercive-users-must-be-free-to-choose",
+      "pubDate": "Sat, 12 Dec 2026 15:00:16 +0000",
+      "summary": "?Bitcoin Magazine Shinobi: Bitcoin's Post-Quantum Tripwire Design \"Coercive\" - Users MUST be Free to Choose The core developers' post-quantum design includes a \"tripwire\" that could switch off elliptic curve spending. This post Shinobi: Bitcoin's Post-Quantum Tripwire Design \"Coercive\" - Users MUST "
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "Keith McCullough: \"The Mother of All Bubbles\" Meets a Fed Policy Mistake",
+      "url": "https://bitcoinmagazine.com/videos/keith-mccullough-the-mother-of-all-bubbles-meets-a-fed-policy-mistake",
+      "pubDate": "Fri, 11 Dec 2026 21:19:38 +0000",
+      "summary": "?Bitcoin Magazine Keith McCullough: \"The Mother of All Bubbles\" Meets a Fed Policy Mistake The Fed hiked again, and Keith McCullough calls it a classic rear-view policy mistake. This post Keith McCullough: \"The Mother of All Bubbles\" Meets a Fed Policy Mistake first appeared on Bitcoin Magazine and "
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "US Regulators Push 2027 Crypto Rules Even After Senate Stalls CLARITY Act",
+      "url": "https://bitcoinmagazine.com/news/us-regulators-push-2027-crypto",
+      "pubDate": "Fri, 11 Dec 2026 18:40:20 +0000",
+      "summary": "Bitcoin Magazine US Regulators Push 2027 Crypto Rules Even After Senate Stalls CLARITY Act SEC, CFTC and banking agencies are writing crypto rules under existing authority after the Senate blocked the CLARITY Act 49-50, with an SEC official aiming to finish within two years. This post US Regulators "
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "Bitcoin's Quantum Fix Could Be Coded in Weeks. Consensus Will Take Longer",
+      "url": "https://bitcoinmagazine.com/videos/bitcoins-quantum-fix-could-be-coded-in-weeks-consensus-will-take-longer",
+      "pubDate": "Fri, 11 Dec 2026 17:30:21 +0000",
+      "summary": "?Bitcoin Magazine Bitcoin's Quantum Fix Could Be Coded in Weeks. Consensus Will Take Longer Aaron van Wirdum, author of The Genesis Book, says the code for a quantum-safe Bitcoin upgrade could be written and deployed in weeks. This post Bitcoin's Quantum Fix Could Be Coded in Weeks. Consensus Will T"
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "Goldman Sachs Withdraws Planned Bitcoin Premium Income ETF Before Launch",
+      "url": "https://bitcoinmagazine.com/news/goldman-sachs-gs-withdraws-planned-bitcoin",
+      "pubDate": "Fri, 11 Dec 2026 17:15:00 +0000",
+      "summary": "Bitcoin Magazine Goldman Sachs Withdraws Planned Bitcoin Premium Income ETF Before Launch Goldman Sachs ETF Trust asked the SEC on Thursday to withdraw its Bitcoin Premium Income ETF, eight days after Goldman closed its purchase of options-fund manager NEOS Investments. This post Goldman Sachs Withd"
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "TD Cowen Cuts 2027 Bitcoin Target to $104,000 After Quantum Selloff",
+      "url": "https://bitcoinmagazine.com/news/td-cowen-cuts-2027-bitcoin-target",
+      "pubDate": "Fri, 11 Dec 2026 16:15:00 +0000",
+      "summary": "Bitcoin Magazine TD Cowen Cuts 2027 Bitcoin Target to $104,000 After Quantum Selloff TD Cowen analyst Lance Vitanza cut the firm's end-2027 bitcoin forecast to about $104,000 from $159,000 and lowered its Strategy (MSTR) target to $180 from $260, keeping a Buy rating. This post TD Cowen Cuts 2027 Bi"
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Blockchain-based bank N3XT bets on full-reserve banking as AI threatens to speed up bank runs",
+      "url": "https://www.coindesk.com/business/2026/12/13/blockchain-based-bank-n3xt-bets-on-full-reserve-banking-as-ai-threatens-to-speed-up-bank-runs",
+      "pubDate": "Sun, 13 Dec 2026 17:56:09 +0000",
+      "summary": "The Wyoming bank backs deposits 1:1 with cash and short-term Treasuries to support around-the-clock payments."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Bitcoin's security scare raises a question for Wall Street's tokenized stocks",
+      "url": "https://www.coindesk.com/tokenization/2026/12/13/bitcoin-s-security-scare-raises-a-question-for-wall-street-s-tokenized-stocks",
+      "pubDate": "Sun, 13 Dec 2026 17:32:11 +0000",
+      "summary": "Advances in AI and quantum computing rattled crypto prices and raised questions about institutional blockchain adoption. But much of the modern financial system relies on the same tech, and blockchains actually may have an edge."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Rare bitcoin collectibles linked to $30 million in transfers amid quantum debate",
+      "url": "https://www.coindesk.com/tech/2026/12/13/rare-bitcoin-collectibles-linked-to-usd30-million-in-transfers-amid-quantum-debate",
+      "pubDate": "Sun, 13 Dec 2026 15:31:17 +0000",
+      "summary": "Addresses associated with 29 vintage physical bitcoins were spent from on Saturday, including three 100 BTC bars. Developers are debating how to protect sealed coins without forcing collectors to destroy them."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Ethereum's 25-day staking wait has flipped from getting in to getting out",
+      "url": "https://www.coindesk.com/tech/2026/12/13/ethereum-s-25-day-staking-wait-has-flipped-from-getting-in-to-getting-out",
+      "pubDate": "Sun, 13 Dec 2026 15:29:42 +0000",
+      "summary": "Nearly 1.5 million ETH is waiting to leave staking, reversing the queue seen in October. Separately, developers rejected Lido's request to delay Ethereum's next major upgrade."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Bitcoin staking pioneer Babylon sees deposits plunge 92% in 17 days as Kraken exits",
+      "url": "https://www.coindesk.com/business/2026/12/12/bitcoin-staking-pioneer-babylon-sees-deposits-plunge-92-in-17-days-as-kraken-exits",
+      "pubDate": "Sat, 12 Dec 2026 18:55:27 +0000",
+      "summary": "Staked BTC dropped from roughly 41,600 to 5,400 in eight days, with Kraken withdrawing an estimated 33,000 bitcoin before discontinuing service."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "A bitcoin miner scoops up $1.1 million in misplaced BTC after apparent transfer error",
+      "url": "https://www.coindesk.com/business/2026/12/12/a-bitcoin-miner-scoops-up-usd1-1-million-in-misplaced-btc-after-apparent-transfer-error",
+      "pubDate": "Sat, 12 Dec 2026 17:43:48 +0000",
+      "summary": "Galaxy Digital's Alex Thorn highlighted the event, which occurred amid growing concerns over cryptographic security threats."
     }
   ]
 }
