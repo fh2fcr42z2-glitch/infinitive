@@ -1,12 +1,1 @@
-{
-  "asof": "2026-12-14T02:02:14Z",
-  "stamp": "NEWS HUB. Headlines only. Not a ticket. DO NOT BUY from a headline.",
-  "feeds": ["https://cointelegraph.com/rss", "https://decrypt.co/feed", "https://www.theblock.co/rss.xml", "https://cryptoslate.com/feed/", "https://bitcoinmagazine.com/.rss/full/", "https://www.coindesk.com/arc/outboundfeeds/rss", "https://rekt.news"],
-  "items": [
-    {"source": "CoinTelegraph", "title": "Bitcoin snaps 9-week losing streak with nearly 3% gain", "url": "https://cointelegraph.com/markets/bitcoin-snaps-9-week-losing-streak-with-nearly-3-gain", "pubDate": "Mon, 14 Dec 2026 00:02:43 +0000", "summary": "Bitcoin snaps 9-week losing streak."},
-    {"source": "The Block", "title": "Saylor hints at another bitcoin buy as Strategy STRC buybacks top $2 billion this quarter", "url": "https://www.theblock.co/news/business/2026-12-13-saylor-hints-at-another-bitcoin-buy-as-strategys-strc-buybacks-top-2-billion-this-quarter-455068", "pubDate": "Sun, 13 Dec 2026 19:49:19 +0000", "summary": "Strategy STRC buybacks top $2B."},
-    {"source": "The Block", "title": "gg no re: Hacker nets $5.2 million from Solana protocol Hylo in 12 seconds", "url": "https://www.theblock.co/news/defi/2026-12-12-gg-no-re-hacker-nets-5-2-million-from-solana-protocol-hylo-in-12-seconds-455033", "pubDate": "Sat, 12 Dec 2026 16:12:33 +0000", "summary": "Hylo Solana exploit."},
-    {"source": "CoinDesk", "title": "Ethereums 25-day staking wait has flipped from getting in to getting out", "url": "https://www.coindesk.com/tech/2026/12/13/ethereum-s-25-day-staking-wait-has-flipped-from-getting-in-to-getting-out", "pubDate": "Sun, 13 Dec 2026 15:29:42 +0000", "summary": "ETH staking queue reversed."},
-    {"source": "Decrypt", "title": "Bitcoin Slides Under $46K as Dollar Strength and Fed Rate Hikes Weigh on Crypto", "url": "https://decrypt.co/385009/bitcoin-slides-under-46k-as-dollar-strength-and-fed-rate-hikes-weigh-on-crypto", "pubDate": "Fri, 11 Dec 2026 15:03:37 +0000", "summary": "BTC under 46K."}
-  ]
-}
+PLACEHOLDER
