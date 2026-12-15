@@ -11,47 +11,15 @@
     "https://rekt.news"
   ],
   "items": [
-    {
-      "source": "CoinTelegraph",
-      "title": "Euroclear, French central bank launch tokenized debt in $322B market",
-      "url": "https://cointelegraph.com/news/euroclear-french-central-bank-tokenized-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Tue, 15 Dec 2026 11:39:06 +0000",
-      "summary": "France?s central bank and Euroclear have launched infrastructure for tokenized commercial paper, with eight issuers expected to join the first wave."
-    },
-    {
-      "source": "CoinTelegraph",
-      "title": "Perpetuals targets perps trading losses with mandatory stop-loss contracts",
-      "url": "https://cointelegraph.com/news/perpetuals-crypto-trading-losses-with-mandatory-stop-loss-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Tue, 15 Dec 2026 11:30:00 +0000",
-      "summary": "The company?s launch of barrier options in Europe comes amid increased regulatory scrutiny of leveraged crypto trading."
-    },
-    {
-      "source": "CoinTelegraph",
-      "title": "EU regulator urges crypto users to avoid unauthorized providers",
-      "url": "https://cointelegraph.com/news/esma-urge-avoid-unauthorized-providers-mica?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Tue, 15 Dec 2026 10:57:55 +0000",
-      "summary": "The EU?s securities watchdog is advising crypto users to verify their providers? MiCA authorization or risk losing access to regulatory protections."
-    },
-    {
-      "source": "CoinTelegraph",
-      "title": "Crypto hackers shatter theft records with $9.6B haul in 2026: CertiK",
-      "url": "https://cointelegraph.com/news/crypto-hackers-shatter-theft-records-with-96b-haul-in-2026-certik?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Tue, 15 Dec 2026 09:48:27 +0000",
-      "summary": "Crypto security losses rose 149% in 2026, with the Binance hack accounting for two-thirds of losses as wallet compromises surged."
-    },
-    {
-      "source": "CoinTelegraph",
-      "title": "Bitcoin falls below $45K as tech sell-off spreads to Asia",
-      "url": "https://cointelegraph.com/markets/bitcoin-below-45k-tech-sell-off-asia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Tue, 15 Dec 2026 07:49:13 +0000",
-      "summary": "Bitcoin extended losses as concerns over AI financing rattled global markets, with a market analyst identifying $40,000 as a potential support level."
-    },
-    {
-      "source": "CoinTelegraph",
-      "title": "Here?s what happened in crypto today",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Tue, 15 Dec 2026 05:43:28 +0000",
-      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
-    }
+    {"source": "CoinTelegraph", "title": "Euroclear, French central bank launch tokenized debt in $322B market", "url": "https://cointelegraph.com/news/euroclear-french-central-bank-tokenized-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound", "pubDate": "Tue, 15 Dec 2026 11:39:06 +0000", "summary": "France central bank and Euroclear launched tokenized commercial paper infrastructure."},
+    {"source": "CoinTelegraph", "title": "Bitcoin falls below $45K as tech sell-off spreads to Asia", "url": "https://cointelegraph.com/markets/bitcoin-below-45k-tech-sell-off-asia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound", "pubDate": "Tue, 15 Dec 2026 07:49:13 +0000", "summary": "Bitcoin extended losses as AI financing concerns rattled global markets."},
+    {"source": "Decrypt", "title": "Vitalik Buterin Says Ethereum Should Move to 160-Bit Security as AI Threat Looms", "url": "https://decrypt.co/385131/vitalik-buterin-says-ethereum-should-move-to-160-bit-security-as-ai-threat-looms", "pubDate": "Tue, 15 Dec 2026 11:50:46 +0000", "summary": "Ethereum co-founder said 128-bit security may not be future-proof as AI advances."},
+    {"source": "Decrypt", "title": "Bitcoin Dips to $44K as Strong Dollar and Central Bank Week Weigh on Crypto", "url": "https://decrypt.co/385126/bitcoin-dips-to-44k-as-strong-dollar-and-central-bank-week-weigh-on-crypto", "pubDate": "Tue, 15 Dec 2026 10:40:27 +0000", "summary": "Hawkish Fed, strong dollar and rate decisions draining risk appetite."},
+    {"source": "CoinTelegraph", "title": "Crypto hackers shatter theft records with $9.6B haul in 2026: CertiK", "url": "https://cointelegraph.com/news/crypto-hackers-shatter-theft-records-with-96b-haul-in-2026-certik?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound", "pubDate": "Tue, 15 Dec 2026 09:48:27 +0000", "summary": "Crypto security losses rose 149% in 2026, Binance hack large portion."},
+    {"source": "Decrypt", "title": "Cyprus Operation Breaks Up $52M Crypto Investment Scam With 2,600 Victims", "url": "https://decrypt.co/385129/cyprus-operation-breaks-up-52m-crypto-investment-scam-with-2600-victims", "pubDate": "Tue, 15 Dec 2026 11:11:07 +0000", "summary": "French prosecutors broke up network using fake trading platforms."},
+    {"source": "CoinTelegraph", "title": "EU regulator urges crypto users to avoid unauthorized providers", "url": "https://cointelegraph.com/news/esma-urge-avoid-unauthorized-providers-mica?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound", "pubDate": "Tue, 15 Dec 2026 10:57:55 +0000", "summary": "ESMA advising users to verify MiCA authorization."},
+    {"source": "CoinTelegraph", "title": "Perpetuals targets perps trading losses with mandatory stop-loss contracts", "url": "https://cointelegraph.com/news/perpetuals-crypto-trading-losses-with-mandatory-stop-loss-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound", "pubDate": "Tue, 15 Dec 2026 11:30:00 +0000", "summary": "Launch of barrier options amid scrutiny of leveraged trading."},
+    {"source": "Decrypt", "title": "Looksmaxxing Influencer Clavicular Was About to Unmask Satoshi. Then He Wasn't.", "url": "https://decrypt.co/385103/looksmaxxing-influencer-clavicular-bitcoin-satoshi-nakamoto", "pubDate": "Mon, 14 Dec 2026 22:36:03 +0000", "summary": "Clavicular backed off identifying Bitcoin creator after family concerns."},
+    {"source": "Decrypt", "title": "Stablecoin Issuers Have Five Weeks to Beat the GENIUS Act Deadline as OCC Opens Its Doors", "url": "https://decrypt.co/385114/stablecoin-issuers-five-weeks-genius-act-deadline-occ-opens-doors", "pubDate": "Mon, 14 Dec 2026 22:09:44 +0000", "summary": "OCC taking stablecoin charter applications ahead of Jan 18 deadline."}
   ]
 }
