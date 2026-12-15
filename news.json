@@ -1,1 +1,57 @@
-PLACEHOLDER_CONTENT
+{
+  "asof": "2026-12-15T13:04:41Z",
+  "stamp": "NEWS HUB. Headlines only. Not a ticket. DO NOT BUY from a headline.",
+  "feeds": [
+    "https://cointelegraph.com/rss",
+    "https://decrypt.co/feed",
+    "https://www.theblock.co/rss.xml",
+    "https://cryptoslate.com/feed/",
+    "https://bitcoinmagazine.com/.rss/full/",
+    "https://www.coindesk.com/arc/outboundfeeds/rss",
+    "https://rekt.news"
+  ],
+  "items": [
+    {
+      "source": "CoinTelegraph",
+      "title": "Euroclear, French central bank launch tokenized debt in $322B market",
+      "url": "https://cointelegraph.com/news/euroclear-french-central-bank-tokenized-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Tue, 15 Dec 2026 11:39:06 +0000",
+      "summary": "France?s central bank and Euroclear have launched infrastructure for tokenized commercial paper, with eight issuers expected to join the first wave."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Perpetuals targets perps trading losses with mandatory stop-loss contracts",
+      "url": "https://cointelegraph.com/news/perpetuals-crypto-trading-losses-with-mandatory-stop-loss-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Tue, 15 Dec 2026 11:30:00 +0000",
+      "summary": "The company?s launch of barrier options in Europe comes amid increased regulatory scrutiny of leveraged crypto trading."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "EU regulator urges crypto users to avoid unauthorized providers",
+      "url": "https://cointelegraph.com/news/esma-urge-avoid-unauthorized-providers-mica?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Tue, 15 Dec 2026 10:57:55 +0000",
+      "summary": "The EU?s securities watchdog is advising crypto users to verify their providers? MiCA authorization or risk losing access to regulatory protections."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Crypto hackers shatter theft records with $9.6B haul in 2026: CertiK",
+      "url": "https://cointelegraph.com/news/crypto-hackers-shatter-theft-records-with-96b-haul-in-2026-certik?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Tue, 15 Dec 2026 09:48:27 +0000",
+      "summary": "Crypto security losses rose 149% in 2026, with the Binance hack accounting for two-thirds of losses as wallet compromises surged."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Bitcoin falls below $45K as tech sell-off spreads to Asia",
+      "url": "https://cointelegraph.com/markets/bitcoin-below-45k-tech-sell-off-asia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Tue, 15 Dec 2026 07:49:13 +0000",
+      "summary": "Bitcoin extended losses as concerns over AI financing rattled global markets, with a market analyst identifying $40,000 as a potential support level."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Here?s what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Tue, 15 Dec 2026 05:43:28 +0000",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
+    }
+  ]
+}
