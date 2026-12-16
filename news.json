@@ -1,1 +1,99 @@
-PLACEHOLDER
+{
+  "asof": "2026-12-16T01:04:16Z",
+  "stamp": "NEWS HUB. Headlines only. Not a ticket. DO NOT BUY from a headline.",
+  "feeds": [
+    "https://cointelegraph.com/rss",
+    "https://decrypt.co/feed",
+    "https://www.theblock.co/rss.xml",
+    "https://cryptoslate.com/feed/",
+    "https://bitcoinmagazine.com/.rss/full/",
+    "https://www.coindesk.com/arc/outboundfeeds/rss",
+    "https://rekt.news"
+  ],
+  "items": [
+    {
+      "source": "CoinTelegraph",
+      "title": "Here's what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
+      "pubDate": "Tue, 15 Dec 2026 22:31:49 +0000",
+      "summary": "Latest news on daily trends impacting Bitcoin, DeFi, Web3."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Bitcoin dormant for 15 years moves at record pace: Galaxy",
+      "url": "https://cointelegraph.com/news/record-23100-btc-dormant-15-years-moves-galaxy",
+      "pubDate": "Tue, 15 Dec 2026 22:02:20 +0000",
+      "summary": "Record movement of early Bitcoin holdings amid migration to safer addresses."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "WisdomTree secures SEC relief for tokenized ETF shares",
+      "url": "https://cointelegraph.com/news/wisdomtree-gets-sec-no-action-letter-for-tokenized-etf-shares",
+      "pubDate": "Tue, 15 Dec 2026 21:47:40 +0000",
+      "summary": "Regulatory relief could open trading channels for US ETF industry."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Aave proposal seeks to scale back token borrowing",
+      "url": "https://cointelegraph.com/news/aave-proposal-scale-back-token-borrowing-risks-revenue",
+      "pubDate": "Tue, 15 Dec 2026 21:10:26 +0000",
+      "summary": "LlamaRisk wants to halt new borrowing of tokens including LINK and GNO."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Bank of England lays out final terms for sterling stablecoins",
+      "url": "https://cointelegraph.com/news/bank-of-england-final-rules-systemic-sterling-stablecoins",
+      "pubDate": "Tue, 15 Dec 2026 20:44:48 +0000",
+      "summary": "Issuers face issuance cap and restrictions on reserve income."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Ethereum tests faster staking exits as $2B in ETH awaits withdrawal",
+      "url": "https://cointelegraph.com/news/ethereum-tests-faster-staking-exits-2b-eth-awaits-withdrawal",
+      "pubDate": "Tue, 15 Dec 2026 19:10:43 +0000",
+      "summary": "Glamsterdam upgrade could increase daily withdrawal capacity."
+    },
+    {
+      "source": "Decrypt",
+      "title": "Zcash Is Preparing to Go Quantum-Resistant",
+      "url": "https://decrypt.co/385211/zcash-quantum-resistant-upgrade-mainnet",
+      "pubDate": "Tue, 15 Dec 2026 20:46:03 +0000",
+      "summary": "Zebra 8.0.0 sets stage for quantum-resistant signatures."
+    },
+    {
+      "source": "The Block",
+      "title": "DOJ charges alleged facilitator of crypto scam center in Myanmar",
+      "url": "https://www.theblock.co/news/regulation/2026-12-15-doj-charges-alleged-facilitator-multimillion-dollar-crypto-scam-center-myanmar-455701",
+      "pubDate": "Tue, 15 Dec 2026 21:56:53 +0000",
+      "summary": "US also sanctioned Laos Mobile for scam center internet."
+    },
+    {
+      "source": "The Block",
+      "title": "Share of bitcoin supply held at a loss hits 11-year high",
+      "url": "https://www.theblock.co/news/markets/2026-12-15-share-bitcoin-supply-held-at-loss-11-year-high-btc-erases-first-weekly-gain-since-october-455632",
+      "pubDate": "Tue, 15 Dec 2026 16:05:02 +0000",
+      "summary": "K33 said 60.7% of bitcoin supply held at a loss."
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "Ethereum faces a potential $2 billion supply overhang",
+      "url": "https://cryptoslate.com/ethereum-faces-a-potential-2-billion-supply-overhang-as-staking-withdrawals-surge-nearly-40-fold/",
+      "pubDate": "Tue, 15 Dec 2026 19:40:16 +0000",
+      "summary": "More ETH waiting to leave staking than enter."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Saylor's Strategy acknowledges mistakes: We did over-issue STRC",
+      "url": "https://www.coindesk.com/markets/2026/12/15/saylor-s-strategy-acknowledges-mistakes-we-did-over-issue-strc",
+      "pubDate": "Tue, 15 Dec 2026 14:55:50 +0000",
+      "summary": "Strategy forced to sell common stock to defend STRC."
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "Strategy (MSTR) Admits It Over-Issued STRC Preferred Stock",
+      "url": "https://bitcoinmagazine.com/news/strategy-mstr-admits-it-over-issued-strc",
+      "pubDate": "Tue, 15 Dec 2026 16:30:00 +0000",
+      "summary": "Over-issued STRC from buybacks topping $2.6B."
+    }
+  ]
+}
