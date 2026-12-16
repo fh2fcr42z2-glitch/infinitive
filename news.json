@@ -1,1 +1,183 @@
-PLACEHOLDER
+{
+  "asof": "2026-12-16T16:03:08Z",
+  "stamp": "NEWS HUB. Headlines only. Not a ticket. DO NOT BUY from a headline.",
+  "feeds": [
+    "https://cointelegraph.com/rss",
+    "https://decrypt.co/feed",
+    "https://www.theblock.co/rss.xml",
+    "https://cryptoslate.com/feed/",
+    "https://bitcoinmagazine.com/.rss/full/",
+    "https://www.coindesk.com/arc/outboundfeeds/rss",
+    "https://rekt.news"
+  ],
+  "items": [
+    {
+      "source": "CoinTelegraph",
+      "title": "Here's what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Wed, 16 Dec 2026 13:44:09 +0000",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Ethereum staking holds up despite 1.5M ETH exit queue: Figment",
+      "url": "https://cointelegraph.com/news/ethereum-staking-holds-up-exit-queue-figment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Wed, 16 Dec 2026 13:15:00 +0000",
+      "summary": "Ethereum's staking exit queue reaches 1.52 million ETH as Figment says the Glamsterdam upgrade could cut exit waits from 26 days to about a week."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "AI paper claims cryptographic advance, poses no immediate Bitcoin threat",
+      "url": "https://cointelegraph.com/news/ai-paper-cryptographic-advance-no-bitcoin-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Wed, 16 Dec 2026 13:05:34 +0000",
+      "summary": "A proposed classical algorithm offers no practical shortcut to recovering Bitcoin private keys but could challenge long-standing security assumptions."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "ZKsync votes to end mandatory tokenholder approval for protocol upgrades",
+      "url": "https://cointelegraph.com/news/zksync-protocol-upgrades-pass-without-tokenholder-approval?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Wed, 16 Dec 2026 10:26:07 +0000",
+      "summary": "The proposal is part of a November governance overhaul that removed the ZKsync Guardians and transferred their veto powers to the ZKsync Foundation."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Strategy admits STRC overissuance, eyes cash for Bitcoin downturns",
+      "url": "https://cointelegraph.com/news/strategy-strc-overissued-cash-bitcoin-downturns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Wed, 16 Dec 2026 10:05:34 +0000",
+      "summary": "Strategy is weighing a more cautious approach to preferred stock sales after issuing 75.3 million STRC shares in the first half of 2026."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
+      "url": "https://cointelegraph.com/markets/bitcoin-could-bottom-40k-sink-30k-cryptoquant-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Wed, 16 Dec 2026 08:43:09 +0000",
+      "summary": "Bitcoin trades near $44,000 after the Crypto Fear & Greed Index matched its record low, with analysts weighing a potential market bottom."
+    },
+    {
+      "source": "Decrypt",
+      "title": "From Apple Shares to Treasuries: Coinbase Adds BlackRock ETFs to Its Base Lineup",
+      "url": "https://decrypt.co/385223/coinbase-blackrock-etfs-base-lineup",
+      "pubDate": "Wed, 16 Dec 2026 13:01:02 +0000",
+      "summary": "The exchange is adding Coinbase-issued tokens tied to 11 iShares funds-spanning Treasuries, gold and international equities-letting eligible non-U.S. investors trade diversified exposure permission..."
+    },
+    {
+      "source": "Decrypt",
+      "title": "xQc's Rage Coding Session Shows Why AI Prompt Engineering Is Officially Dead",
+      "url": "https://decrypt.co/385215/xqc-rage-coding-ai-prompt-engineering-officially-dead",
+      "pubDate": "Tue, 15 Dec 2026 22:32:00 +0000",
+      "summary": "The popular streamer is building a Roblox game by yelling at AI agents, threatening to fire them, and throwing money at them. Welcome to rage coding."
+    },
+    {
+      "source": "Decrypt",
+      "title": "Zcash Is Preparing to Go Quantum-Resistant: Here's How",
+      "url": "https://decrypt.co/385211/zcash-quantum-resistant-upgrade-mainnet",
+      "pubDate": "Tue, 15 Dec 2026 20:46:03 +0000",
+      "summary": "The Zcash Foundation released Zebra 8.0.0, setting the stage for Thursday's network upgrade, which introduces quantum-resistant signatures for transparent payments and begins retiring the cryptocur..."
+    },
+    {
+      "source": "Decrypt",
+      "title": "Nvidia Halts Shipments to China of AI Chips It Is Legally Allowed to Sell",
+      "url": "https://decrypt.co/385210/nvidia-halts-shipments-china-ai-chips",
+      "pubDate": "Tue, 15 Dec 2026 20:26:28 +0000",
+      "summary": "The chipmaker's retreat puts billions of dollars in potential sales in question, just days before Commerce Secretary Howard Lutnick faces lawmakers over Washington's handling of restrictions on adv..."
+    },
+    {
+      "source": "Decrypt",
+      "title": "Anthropic Stock Jumps as Claude Maker Secures $1.9 Billion Australian Data Center Deal",
+      "url": "https://decrypt.co/385193/anthropic-stock-jumps-claude-maker-australian-data-center-deal",
+      "pubDate": "Tue, 15 Dec 2026 19:16:03 +0000",
+      "summary": "Anthropic shares hit a fresh high after securing a 15-year lease in Sydney, as bullish Wall Street forecasts and growing computing demand fuel the AI company's post-IPO stock rally."
+    },
+    {
+      "source": "Decrypt",
+      "title": "The SEC Just Cleared the Way for WisdomTree to Put ETF Shares Directly Onchain",
+      "url": "https://decrypt.co/385204/sec-clears-wisdomtree-etf-shares-onchain",
+      "pubDate": "Tue, 15 Dec 2026 18:46:03 +0000",
+      "summary": "The first-of-its-kind no-action letter lets a single 1940 Act fund issue shares in both conventional and tokenized form, convertible one-for-one, with the token serving as the actual fund share."
+    },
+    {
+      "source": "The Block",
+      "title": "Bitcoin stalls below $44,000 as ETF outflows raise doubts over sustained demand",
+      "url": "https://www.theblock.co/news/markets/2026-12-16-bitcoin-stalls-below-44000-etf-outflows-raise-doubts-over-sustained-demand-455803",
+      "pubDate": "Wed, 16 Dec 2026 15:15:50 +0000",
+      "summary": "Bitcoin trades below $44,000 as four days of spot ETF outflows nearly erase last week's $809 million in net inflows."
+    },
+    {
+      "source": "The Block",
+      "title": "Securitize's tokenized funds can now be used as DeFi collateral on Injective",
+      "url": "https://www.theblock.co/news/business/2026-12-16-securitize-injective-tokenized-funds-hinc-stac-scope-455710",
+      "pubDate": "Wed, 16 Dec 2026 14:00:00 +0000",
+      "summary": "Securitize adds Neuberger's HINC, a AAA CLO fund, and Hamilton Lane's SCOPE to Injective, where the tokenized funds can be used as DeFi collateral."
+    },
+    {
+      "source": "The Block",
+      "title": "AI-generated research claims new theoretical advance in breaking cryptography used by Bitcoin, but method remains impractical",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-16-ai-generated-research-claims-new-theoretical-advance-in-breaking-cryptography-used-by-bitcoin-but-method-remains-impractical-455792",
+      "pubDate": "Wed, 16 Dec 2026 13:55:46 +0000",
+      "summary": "Research generated largely by OpenAI's Codex claimed a theoretical advance in breaking elliptic curve cryptography used by Bitcoin."
+    },
+    {
+      "source": "The Block",
+      "title": "Coinbase launches tokens tracking BlackRock's IBIT and 10 other iShares ETFs on Base",
+      "url": "https://www.theblock.co/news/markets/2026-12-16-coinbase-tokenized-blackrock-ishares-etfs-base-455714",
+      "pubDate": "Wed, 16 Dec 2026 13:00:00 +0000",
+      "summary": "Coinbase launches tokens tracking 11 BlackRock iShares ETFs, including IBIT, IVV, SOXX, and IAU, offering eligible non-U.S. investors 24/7 trading on Base."
+    },
+    {
+      "source": "The Block",
+      "title": "Curve Finance integrates Chainlink into Block Oracle to work alongside LayerZero",
+      "url": "https://www.theblock.co/news/defi/2026-12-16-curve-finance-chainlink-layerzero-455755",
+      "pubDate": "Wed, 16 Dec 2026 11:00:00 +0000",
+      "summary": "The project opted for a 2-of-3 setup, including the Curve Emergency DAO, to resolve disagreements between Chainlink and LayerZero."
+    },
+    {
+      "source": "The Block",
+      "title": "Ark Invest buys Coinbase and Circle shares as both hit fresh 52-week lows",
+      "url": "https://www.theblock.co/news/business/2026-12-16-ark-buys-coinbase-circle-fresh-52-week-lows-455746",
+      "pubDate": "Wed, 16 Dec 2026 06:34:54 +0000",
+      "summary": "Cathie Wood-led Ark Invest bought $8.1 million in Coinbase shares and $8.1 million in Circle shares through its ARKK ETF on Tuesday."
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "Bitcoin falls below $44,000 as Wall Street prepares for another major test of the AI boom",
+      "url": "https://cryptoslate.com/bitcoin-falls-below-44000-as-wall-street-prepares-for-another-major-test-of-the-ai-boom/",
+      "pubDate": "Wed, 16 Dec 2026 15:30:20 +0000",
+      "summary": "Bitcoin's daily close was near $44,200 as Oracle rallied, and Micron's earnings offer a test of whether a broader tech advance can reach BTC."
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "Singapore hospital recorded 17 fewer specialist follow-ups per 100 patients in AI-assisted allergy care",
+      "url": "https://cryptoslate.com/singapore-hospital-recorded-17-fewer-specialist-follow-ups-per-100-patients-in-ai-assisted-allergy-care/",
+      "pubDate": "Wed, 16 Dec 2026 14:30:28 +0000",
+      "summary": "The matched study at one hospital counted 90-day return visits and left open how much follow-up care moved elsewhere."
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "Why the UK's 24-hour stablecoin deadline could still leave you waiting until Monday",
+      "url": "https://cryptoslate.com/why-the-uks-24-hour-stablecoin-deadline-could-still-leave-you-waiting-until-monday/",
+      "pubDate": "Wed, 16 Dec 2026 13:30:20 +0000",
+      "summary": "A valid payment order can satisfy the Bank of England's deadline, while the payout route determines when the holder can spend the pounds."
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "Ethereum's quantum upgrade could undermine one of the biggest conveniences of crypto payments",
+      "url": "https://cryptoslate.com/ethereums-quantum-upgrade-could-undermine-one-of-the-biggest-conveniences-of-crypto-payments/",
+      "pubDate": "Wed, 16 Dec 2026 12:30:13 +0000",
+      "summary": "In a Hegota simulation, a legacy approval failed after migration and two routes that asked the wallet to verify a new signature worked."
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "Core Lightning urges Bitcoin operators to upgrade but its newest release comes with a catch",
+      "url": "https://cryptoslate.com/core-lightning-urges-bitcoin-operators-to-upgrade-but-its-newest-release-comes-with-a-catch/",
+      "pubDate": "Wed, 16 Dec 2026 11:10:20 +0000",
+      "summary": "The Dec. 15 maintenance release carries the same fixes as v26.12 and retains the bundled Validating Lightning Signer."
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "Bitcoin got lower inflation and falling Treasury yields but buyers are still missing",
+      "url": "https://cryptoslate.com/bitcoin-got-lower-inflation-and-falling-treasury-yields-but-buyers-are-still-missing/",
+      "pubDate": "Wed, 16 Dec 2026 10:00:09 +0000",
+      "summary": "Bitcoin recovered before the US producer-price report, and stronger spot buying plus recurring ETF inflows would make a sustained rebound more convincing."
+    }
+  ]
+}
