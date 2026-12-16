@@ -1,1 +1,22 @@
-PLACEHOLDER
+{
+  "asof": "2026-12-16T20:01:42Z",
+  "stamp": "NEWS HUB. Headlines only. Not a ticket. DO NOT BUY from a headline.",
+  "feeds": [
+    "https://cointelegraph.com/rss",
+    "https://decrypt.co/feed",
+    "https://www.theblock.co/rss.xml",
+    "https://cryptoslate.com/feed/",
+    "https://bitcoinmagazine.com/.rss/full/",
+    "https://www.coindesk.com/arc/outboundfeeds/rss",
+    "https://rekt.news"
+  ],
+  "items": [
+    {
+      "source": "CoinTelegraph",
+      "title": "Gemini seeks $50M debt raise, flags potential Bitcoin sales",
+      "url": "https://cointelegraph.com/news/gemini-50m-debt-raise-flags-potential-bitcoin-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Wed, 16 Dec 2026 18:54:11 +0000",
+      "summary": "The proposed unsecured notes would fund margin lending and general corporate purposes as Gemini's shares have fallen nearly 90% this year."
+    }
+  ]
+}
