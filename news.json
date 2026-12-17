@@ -1,1 +1,183 @@
-PLACEHOLDER
+{
+  "asof": "2026-12-17T04:01:40Z",
+  "stamp": "NEWS HUB. Headlines only. Not a ticket. DO NOT BUY from a headline.",
+  "feeds": [
+    "https://cointelegraph.com/rss",
+    "https://decrypt.co/feed",
+    "https://www.theblock.co/rss.xml",
+    "https://cryptoslate.com/feed/",
+    "https://bitcoinmagazine.com/.rss/full/",
+    "https://www.coindesk.com/arc/outboundfeeds/rss",
+    "https://rekt.news"
+  ],
+  "items": [
+    {
+      "source": "CoinTelegraph",
+      "title": "SEC staff says certain DeFi lending activities don't require registration",
+      "url": "https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Thu, 17 Dec 2026 00:44:15 +0000",
+      "summary": "Decentralized lending protocols hold nearly $37 billion in total value locked, with Aave and Morpho accounting for more than half of the market."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Robinhood joins crypto firms seeking US national bank charters",
+      "url": "https://cointelegraph.com/news/robinhood-joins-crypto-firms-seeking-us-national-bank-charters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Wed, 16 Dec 2026 23:54:23 +0000",
+      "summary": "Robinhood follows crypto exchange OKX and payments firm MoonPay in seeking a national trust bank charter in recent weeks."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Here's what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Wed, 16 Dec 2026 22:18:37 +0000",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Bitcoin mining could make a comeback as AI economics shift: Schwab strategist",
+      "url": "https://cointelegraph.com/interview/bitcoin-mining-comeback-ai-economics-shift-schwab-strategist?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Wed, 16 Dec 2026 21:44:46 +0000",
+      "summary": "Schwab strategist sees Bitcoin mining economics improving as AI data center demand shifts power dynamics."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Commodity markets split on 24/7 trading as crypto platforms gain ground",
+      "url": "https://cointelegraph.com/news/commodity-markets-split-24-trading-crypto-platforms-gain-ground?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Wed, 16 Dec 2026 21:19:53 +0000",
+      "summary": "Traditional commodity markets debate round-the-clock trading while crypto platforms already operate continuously."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Drift Foundation says recovery efforts will continue despite Velocity closure",
+      "url": "https://cointelegraph.com/news/drift-foundation-recovery-efforts-continue-despite-velocity-closure?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Wed, 16 Dec 2026 20:55:12 +0000",
+      "summary": "Drift Foundation continues recovery work after Velocity closure impact."
+    },
+    {
+      "source": "Decrypt",
+      "title": "From Reading Lips to Guessing PINs: GPT-6.3 Astra Is Getting Creepy",
+      "url": "https://decrypt.co/from-reading-lips-to-guessing-pins-gpt-6-3-astra-is-getting-creepy",
+      "pubDate": "Wed, 16 Dec 2026 23:30:00 +0000",
+      "summary": "AI capabilities raise privacy concerns with advanced inference."
+    },
+    {
+      "source": "Decrypt",
+      "title": "Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography-Should Holders Be Worried?",
+      "url": "https://decrypt.co/chinese-researcher-uses-openai-to-attack-bitcoins-cryptography",
+      "pubDate": "Wed, 16 Dec 2026 22:45:00 +0000",
+      "summary": "Researcher demonstrates potential cryptographic attacks using AI tools."
+    },
+    {
+      "source": "Decrypt",
+      "title": "Anthropic Refuses to Share Full AI Safety Report With UK Lawmakers, Even in Confidence",
+      "url": "https://decrypt.co/anthropic-refuses-to-share-full-ai-safety-report",
+      "pubDate": "Wed, 16 Dec 2026 21:20:00 +0000",
+      "summary": "Anthropic withholds full safety report from regulators."
+    },
+    {
+      "source": "Decrypt",
+      "title": "Cathie Wood Buys the Dip Again: ARK Adds $16M of Coinbase and Circle at One-Year Lows",
+      "url": "https://decrypt.co/cathie-wood-buys-the-dip-ark-adds-coinbase-circle",
+      "pubDate": "Wed, 16 Dec 2026 20:10:00 +0000",
+      "summary": "ARK Invest adds positions in Coinbase and Circle."
+    },
+    {
+      "source": "Decrypt",
+      "title": "US Justice Department Hit by AI-Powered Hackers Exploiting Microsoft Flaw",
+      "url": "https://decrypt.co/us-justice-department-hit-by-ai-powered-hackers",
+      "pubDate": "Wed, 16 Dec 2026 19:00:00 +0000",
+      "summary": "AI-assisted exploit targets US DOJ via Microsoft vulnerability."
+    },
+    {
+      "source": "Decrypt",
+      "title": "Nvidia's Jensen Huang Admits to More Affairs as Legal Troubles Mount",
+      "url": "https://decrypt.co/nvidia-jensen-huang-affairs-legal-troubles",
+      "pubDate": "Wed, 16 Dec 2026 18:15:00 +0000",
+      "summary": "Personal and legal issues for Nvidia CEO."
+    },
+    {
+      "source": "The Block",
+      "title": "SEC clarifies certain lending pools fall outside securities registration requirements",
+      "url": "https://www.theblock.co/news/regulation/2026-12-16-sec-clarifies-certain-lending-pools-fall-outside-securities-registration-requirements",
+      "pubDate": "Wed, 16 Dec 2026 23:10:00 +0000",
+      "summary": "SEC staff guidance on DeFi lending activities."
+    },
+    {
+      "source": "The Block",
+      "title": "Robinhood seeks OCC national trust bank charter to provide crypto custody",
+      "url": "https://www.theblock.co/news/companies/2026-12-16-robinhood-seeks-occ-national-trust-bank-charter",
+      "pubDate": "Wed, 16 Dec 2026 22:00:00 +0000",
+      "summary": "Robinhood applies for national trust bank charter."
+    },
+    {
+      "source": "The Block",
+      "title": "Bitcoin supply exposed to quantum risk drops by 919,000 BTC as coins move: CryptoQuant",
+      "url": "https://www.theblock.co/news/markets/2026-12-16-bitcoin-supply-exposed-to-quantum-risk-drops",
+      "pubDate": "Wed, 16 Dec 2026 18:30:00 +0000",
+      "summary": "CryptoQuant notes movement of BTC reducing quantum exposure."
+    },
+    {
+      "source": "The Block",
+      "title": "Stablecoin Supply Lowest Level Since 2025",
+      "url": "https://www.theblock.co/news/markets/2026-12-16-stablecoin-supply-lowest-level-since-2025",
+      "pubDate": "Wed, 16 Dec 2026 17:45:00 +0000",
+      "summary": "Stablecoin circulating supply hits multi-year low."
+    },
+    {
+      "source": "The Block",
+      "title": "Initia hit with $3.5 million exploit in third attack in less than two months",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-16-initia-hit-with-3-5-million-exploit-third-attack-in-less-two-months-455821",
+      "pubDate": "Wed, 16 Dec 2026 16:07:03 +0000",
+      "summary": "Three exploits on Initia since late October have resulted in roughly $6.8 million in losses."
+    },
+    {
+      "source": "The Block",
+      "title": "Bitcoin stalls below $44,000 as ETF outflows raise doubts over sustained demand",
+      "url": "https://www.theblock.co/news/markets/2026-12-16-bitcoin-stalls-below-44000-etf-outflows-raise-doubts-over-sustained-demand-455803",
+      "pubDate": "Wed, 16 Dec 2026 15:15:50 +0000",
+      "summary": "Bitcoin trades below $44,000 as four days of spot ETF outflows nearly erase last week's $809 million in net inflows."
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "WisdomTree sees tokenization helping US ETFs reach $50 trillion, but liquidity remains a m",
+      "url": "https://cryptoslate.com/wisdomtree-sees-tokenization-helping-us-etfs-reach-50-trillion/",
+      "pubDate": "Wed, 16 Dec 2026 23:00:00 +0000",
+      "summary": "Tokenization could expand ETF market but liquidity challenges persist."
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "BlackRock and Fidelity wipe out nearly all of Bitcoin ETFs' $809 million rebound",
+      "url": "https://cryptoslate.com/blackrock-and-fidelity-wipe-out-nearly-all-of-bitcoin-etfs-809-million-rebound/",
+      "pubDate": "Wed, 16 Dec 2026 22:30:22 +0000",
+      "summary": "BlackRock and Fidelity accounted for $719 million in net outflows over four sessions through Dec. 15."
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "An AI robot controller went from 97% success to 18% when researchers put obstacles in its",
+      "url": "https://cryptoslate.com/ai-robot-controller-success-drop-obstacles/",
+      "pubDate": "Wed, 16 Dec 2026 21:00:00 +0000",
+      "summary": "AI robustness issues in robotics under real-world conditions."
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "Nearly $6.5 million in Bitcoin exposed by signing errors the network could not detect",
+      "url": "https://cryptoslate.com/bitcoin-exposed-signing-errors/",
+      "pubDate": "Wed, 16 Dec 2026 19:30:00 +0000",
+      "summary": "Signing errors leave BTC vulnerable without network detection."
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "Anthropic's AI agents could match March's work volume in 3.8 hours by October",
+      "url": "https://cryptoslate.com/anthropic-ai-agents-work-volume/",
+      "pubDate": "Wed, 16 Dec 2026 18:00:00 +0000",
+      "summary": "AI agent productivity projections."
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "Why a new shortcut still leaves Bitcoin private keys out of reach",
+      "url": "https://cryptoslate.com/bitcoin-private-keys-shortcut-out-of-reach/",
+      "pubDate": "Wed, 16 Dec 2026 16:45:00 +0000",
+      "summary": "Cryptographic analysis on key recovery attempts."
+    }
+  ]
+}
