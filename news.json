@@ -1,1 +1,43 @@
-FULL_CONTENT_HERE
+{
+  "asof": "2026-12-17T20:01:34Z",
+  "stamp": "NEWS HUB. Headlines only. Not a ticket. DO NOT BUY from a headline.",
+  "feeds": [
+    "https://cointelegraph.com/rss",
+    "https://decrypt.co/feed",
+    "https://www.theblock.co/rss.xml",
+    "https://cryptoslate.com/feed/",
+    "https://bitcoinmagazine.com/.rss/full/",
+    "https://www.coindesk.com/arc/outboundfeeds/rss",
+    "https://rekt.news"
+  ],
+  "items": [
+    {
+      "source": "CoinTelegraph",
+      "title": "Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
+      "url": "https://cointelegraph.com/news/bitcoin-reclaims-45k-tech-stocks-rally-ecb-raises-rates",
+      "pubDate": "Thu, 17 Dec 2026 17:35:38 +0000",
+      "summary": "Bitcoin jumped nearly 5% on Thursday despite tighter monetary policy in Europe and over $1 billion in ETF outflows."
+    },
+    {
+      "source": "The Block",
+      "title": "Bitcoin rebounds back above $45,000 as 24-hour liquidations top $500 million",
+      "url": "https://www.theblock.co/news/markets/2026-12-17-bitcoin-rebounds-above-45000-24-hour-liquidations-top-500-million-455966",
+      "pubDate": "Thu, 17 Dec 2026 16:20:22 +0000",
+      "summary": "Bitcoin rose 6.3% over the past 24 hours to climb back above $45,500, with at least $500 million in crypto derivative liquidations."
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "Drift's comeback fails as victims of its $285 million hack face one cent on the dollar",
+      "url": "https://cryptoslate.com/drifts-comeback-fails-as-victims-of-its-285-million-hack-face-one-cent-on-the-dollar/",
+      "pubDate": "Thu, 17 Dec 2026 16:30:02 +0000",
+      "summary": "Velocity says trading revenue never unlocked the partner payments, leaving Drift's claims pool dependent on any stolen funds the foundation recovers."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Crypto theft hits record $10B in 2026 as AI reshapes security threats: Chainalysis",
+      "url": "https://cointelegraph.com/news/crypto-theft-hits-record-10b-2026-ai-security-threats-chainalysis",
+      "pubDate": "Thu, 17 Dec 2026 14:00:00 +0000",
+      "summary": "Suspected North Korean hackers stole nearly $8 billion in 2026, as the release of new AI models coincided with a rise in code-related crypto exploits."
+    }
+  ]
+}
