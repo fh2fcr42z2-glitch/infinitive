@@ -10,5 +10,48 @@
     "https://www.coindesk.com/arc/outboundfeeds/rss",
     "https://rekt.news"
   ],
-  "items": []
+  "items": [
+    {
+      "source": "CoinTelegraph",
+      "title": "Coinbase joins OKX in offering retail perpetual futures in Australia",
+      "url": "https://cointelegraph.com/news/coinbase-joins-okx-in-offering-retail-perpetual-futures-in-australia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Fri, 18 Dec 2026 01:45:14 +0000",
+      "summary": "The launch adds to competition among crypto exchanges racing to become everything exchanges in Australia and globally."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Block agrees to $964M penalty over Cash App anti-money laundering failures",
+      "url": "https://cointelegraph.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Fri, 18 Dec 2026 00:18:02 +0000",
+      "summary": "Prosecutors said Block failed to adequately address the money laundering risks associated with Bitcoin transactions despite knowing criminals were exploiting the platform."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "North Korean hackers record $8B haul, AI IPOs could hit crypto: Asia Express",
+      "url": "https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Thu, 17 Dec 2026 22:02:28 +0000",
+      "summary": "North Korean hackers have stolen almost $8 billion in crypto this year. Bybit CEO says DeepSeek and Open AI's IPOs could suck investment from crypto over the next six months."
+    },
+    {
+      "source": "Decrypt",
+      "title": "Jack Dorsey's Block to Pay Nearly $1 Billion Over Cash App's Money-Laundering Failures",
+      "url": "https://decrypt.co/385348/jack-dorsey-block-pay-nearly-1-billion-cash-app-money-laundering-failures",
+      "pubDate": "Thu, 17 Dec 2026 22:41:13 +0000",
+      "summary": "Prosecutors say the Cash App maker willfully gutted its anti-money-laundering controls, letting fraud, trafficking proceeds and illicit Bitcoin flows move through the app for years."
+    },
+    {
+      "source": "Decrypt",
+      "title": "Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker's Reviews Vendor",
+      "url": "https://decrypt.co/385337/ledger-customer-data-exposed-bitcoin-wallet-yotpo-breach",
+      "pubDate": "Thu, 17 Dec 2026 22:59:41 +0000",
+      "summary": "Ledger says a breach at its product reviews provider may have exposed which hardware wallet customers bought and when, giving scammers a convincing way to impersonate the company."
+    },
+    {
+      "source": "The Block",
+      "title": "JPMorgan says bitcoin positioning turns extremely bearish amid quantum fears",
+      "url": "https://www.theblock.co/news/markets/jpmorgan-bitcoin-positioning-extremely-bearish-quantum-fears",
+      "pubDate": "Thu, 17 Dec 2026 21:00:00 +0000",
+      "summary": "Institutional positioning has shifted sharply lower as quantum computing concerns resurface."
+    }
+  ]
 }
