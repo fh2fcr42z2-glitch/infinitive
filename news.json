@@ -1,5 +1,5 @@
 {
-  "asof": "2026-12-17T23:02:45Z",
+  "asof": "2026-12-18T00:02:07Z",
   "stamp": "NEWS HUB. Headlines only. Not a ticket. DO NOT BUY from a headline.",
   "feeds": [
     "https://cointelegraph.com/rss",
@@ -13,171 +13,178 @@
   "items": [
     {
       "source": "CoinTelegraph",
-      "title": "North Korean hackers record $8B haul, AI IPOs could hit crypto: Asia Express",
+      "title": "North Korean hackers' record $8B haul, AI IPOs could hit crypto: Asia Express",
       "url": "https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "pubDate": "Thu, 17 Dec 2026 22:02:28 +0000",
-      "summary": "No"
+      "summary": "North Korean hackers have stolen almost $8 billion in crypto this year. Bybit CEO says DeepSeek and Open AI's IPOs could suck investment from crypto over the next six months."
     },
     {
       "source": "CoinTelegraph",
-      "title": "Heres what happened in crypto today",
+      "title": "Here's what happened in crypto today",
       "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "pubDate": "Thu, 17 Dec 2026 21:59:21 +0000",
-      "summary": "Need to know what happened in crypto today? Here"
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
     },
     {
       "source": "CoinTelegraph",
       "title": "Base forms quantum security group with Coinbase, Ledger and Uniswap",
       "url": "https://cointelegraph.com/news/base-forms-quantum-security-group-with-coinbase-ledger-and-uniswap?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "pubDate": "Thu, 17 Dec 2026 21:44:08 +0000",
-      "summary": "img src=https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA2WXMWKQ8JSDD9BZ4HZP3YB/hi-a-simple-breakdown-bitcoins-post-quantum-migration.png alt=Base forms quantum security group with Coinbase, Ledger and Uniswap class=type:p"
+      "summary": "The Ethereum layer-2 network is targeting a first-quarter 2027 rollout of quantum-resistant accounts, with 33 founding members coordinating technical upgrades."
     },
     {
       "source": "CoinTelegraph",
-      "title": "Japans megabanks near stablecoin trading approval: Report",
+      "title": "Japan's megabanks near stablecoin trading approval: Report",
       "url": "https://cointelegraph.com/news/japans-megabanks-stablecoin-trading-approval-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "pubDate": "Thu, 17 Dec 2026 20:55:43 +0000",
-      "summary": "The registrations would be a first"
+      "summary": "The registrations would be a first for Japanese banks as the three lenders aim to begin commercial transactions with their joint stablecoin by March 2027."
     },
     {
       "source": "CoinTelegraph",
       "title": "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base",
       "url": "https://cointelegraph.com/news/sp-ranks-ethereum-lowest-risk-defi-lending-solana-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Thu, 17 Dec 2026 20:00:00 +0000",
-      "summary": "S&P Global Ratings has ranked Ethereum as the lowest-risk blockchain for DeFi lending, ahead of Solana and Base."
+      "pubDate": "Thu, 17 Dec 2026 20:05:06 +0000",
+      "summary": "S&P Global Ratings assessed four major blockchains, highlighting concerns over network security, reliability and centralization as DeFi faces market pressure."
     },
     {
       "source": "CoinTelegraph",
-      "title": "Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
-      "url": "https://cointelegraph.com/news/bitcoin-reclaims-45k-tech-stocks-rally-ecb-raises-rates",
-      "pubDate": "Thu, 17 Dec 2026 17:35:38 +0000",
-      "summary": "Bitcoin jumped nearly 5% on Thursday despite tighter monetary policy in Europe and over $1 billion in ETF outflows."
+      "title": "Russia, Brazil move to close gaps in crypto regulation",
+      "url": "https://cointelegraph.com/news/russia-brazil-move-close-gaps-crypto-regulation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Thu, 17 Dec 2026 18:45:33 +0000",
+      "summary": "Russian lawmakers approved a stablecoin tax exemption, while Brazil's Senate passed a bill to shield customers' crypto assets from corporate creditors."
     },
     {
       "source": "Decrypt",
-      "title": "Bitcoin Price Rebounds Above $45,000 as Tech Stocks Rally",
-      "url": "https://decrypt.co/news/bitcoin-price-rebounds-above-45000",
+      "title": "Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker's Reviews Vendor",
+      "url": "https://decrypt.co/385337/ledger-customer-data-exposed-bitcoin-wallet-yotpo-breach",
+      "pubDate": "Thu, 17 Dec 2026 22:59:41 +0000",
+      "summary": "Ledger says a breach at its product reviews provider may have exposed which hardware wallet customers bought and when, giving scammers a convincing way to impersonate the company's"
+    },
+    {
+      "source": "Decrypt",
+      "title": "Jack Dorsey's Block to Pay Nearly $1 Billion Over Cash App's Money-Laundering Failures",
+      "url": "https://decrypt.co/385348/jack-dorsey-block-pay-nearly-1-billion-cash-app-money-laundering-failures",
+      "pubDate": "Thu, 17 Dec 2026 22:41:13 +0000",
+      "summary": "Prosecutors say the Cash App maker willfully gutted its anti-money-laundering controls, letting fraud, trafficking proceeds and illicit Bitcoin flows move through the app for years"
+    },
+    {
+      "source": "Decrypt",
+      "title": "Senate Panel Threatens to Compel Nvidia's Board Chair to Testify Over AI Chip Exports to China",
+      "url": "https://decrypt.co/385333/senate-panel-threatens-nvidia-board-testify-ai-chip-exports-china",
+      "pubDate": "Thu, 17 Dec 2026 21:35:52 +0000",
+      "summary": "The Senate Banking Committee is threatening to subpoena Nvidia's board chair over the company's AI chip exports to China, amid concerns about national security and technology transfer."
+    },
+    {
+      "source": "Decrypt",
+      "title": "Brazil's Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
+      "url": "https://decrypt.co/385319/brazil-mercado-bitcoin-reopens-crypto-withdrawals-hack",
+      "pubDate": "Thu, 17 Dec 2026 20:15:00 +0000",
+      "summary": "The Brazilian exchange is restoring withdrawal functions after a security incident that affected user funds earlier this year."
+    },
+    {
+      "source": "Decrypt",
+      "title": "The SEC Just Blessed DeFi Lending-Without Writing a Rule",
+      "url": "https://decrypt.co/385300/sec-blessed-defi-lending-without-rule",
+      "pubDate": "Thu, 17 Dec 2026 19:00:00 +0000",
+      "summary": "Staff guidance clarifies that certain DeFi lending protocols may not need full registration if structured carefully."
+    },
+    {
+      "source": "Decrypt",
+      "title": "Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?",
+      "url": "https://decrypt.co/385280/bitcoin-bounces-fear-index-double-bottom",
+      "pubDate": "Thu, 17 Dec 2026 18:30:00 +0000",
+      "summary": "BTC reclaimed key levels while sentiment remains cautious."
+    },
+    {
+      "source": "The Block",
+      "title": "JPMorgan says bitcoin positioning turns 'extremely bearish' amid quantum fears",
+      "url": "https://www.theblock.co/news/markets/jpmorgan-bitcoin-positioning-extremely-bearish-quantum-fears",
+      "pubDate": "Thu, 17 Dec 2026 21:00:00 +0000",
+      "summary": "Institutional positioning has shifted sharply lower as quantum computing concerns resurface."
+    },
+    {
+      "source": "The Block",
+      "title": "Binance lays out post-quantum plan with infrastructure upgrades, wallet migration and $10M funding",
+      "url": "https://www.theblock.co/news/tech/binance-post-quantum-plan",
+      "pubDate": "Thu, 17 Dec 2026 20:00:00 +0000",
+      "summary": "Exchange details migration path and funding for quantum-resistant upgrades."
+    },
+    {
+      "source": "The Block",
+      "title": "Ondo Perps adopts Chainlink Data Streams for 16 US stock perps, including Apple, Coinbase and Tesla",
+      "url": "https://www.theblock.co/news/defi/ondo-perps-chainlink",
+      "pubDate": "Thu, 17 Dec 2026 19:30:00 +0000",
+      "summary": "Perpetual contracts for equities gain reliable data feeds."
+    },
+    {
+      "source": "The Block",
+      "title": "Bitcoin Fell 32%. Tokenized Assets Grew 65%",
+      "url": "https://www.theblock.co/news/research/bitcoin-tokenized-assets",
       "pubDate": "Thu, 17 Dec 2026 18:00:00 +0000",
-      "summary": "BTC reclaimed $45K amid broader market strength."
-    },
-    {
-      "source": "Decrypt",
-      "title": "North Korean Hackers Steal Record $8B in Crypto in 2026",
-      "url": "https://decrypt.co/news/north-korean-hackers-steal-8b",
-      "pubDate": "Thu, 17 Dec 2026 16:00:00 +0000",
-      "summary": "Chainalysis reports record thefts linked to DPRK."
-    },
-    {
-      "source": "Decrypt",
-      "title": "Base Launches Quantum Security Initiative",
-      "url": "https://decrypt.co/news/base-quantum-security",
-      "pubDate": "Thu, 17 Dec 2026 15:30:00 +0000",
-      "summary": "Coinbase L2 partners with Ledger, Uniswap for post-quantum readiness."
-    },
-    {
-      "source": "Decrypt",
-      "title": "Japan Banks Near Stablecoin Approval",
-      "url": "https://decrypt.co/news/japan-banks-stablecoin",
-      "pubDate": "Thu, 17 Dec 2026 14:00:00 +0000",
-      "summary": "Megabanks close to regulatory nod for stablecoin trading."
-    },
-    {
-      "source": "Decrypt",
-      "title": "S&P: Ethereum Lowest Risk for DeFi Lending",
-      "url": "https://decrypt.co/news/sp-ethereum-defi-risk",
-      "pubDate": "Thu, 17 Dec 2026 13:00:00 +0000",
-      "summary": "Ratings agency ranks ETH ahead of SOL and Base."
-    },
-    {
-      "source": "Decrypt",
-      "title": "Crypto Theft Hits $10B Record in 2026",
-      "url": "https://decrypt.co/news/crypto-theft-10b-2026",
-      "pubDate": "Thu, 17 Dec 2026 12:00:00 +0000",
-      "summary": "AI tools contribute to rising exploits."
+      "summary": "Divergence in performance between native crypto and real-world asset tokens."
     },
     {
       "source": "The Block",
-      "title": "Bitcoin rebounds back above $45,000 as 24-hour liquidations top $500 million",
-      "url": "https://www.theblock.co/news/markets/2026-12-17-bitcoin-rebounds-above-45000-24-hour-liquidations-top-500-million-455966",
-      "pubDate": "Thu, 17 Dec 2026 16:20:22 +0000",
-      "summary": "Bitcoin rose 6.3% over the past 24 hours to climb back above $45,500, with at least $500 million in crypto derivative liquidations."
-    },
-    {
-      "source": "The Block",
-      "title": "Drift protocol recovery struggles after $285M hack",
-      "url": "https://www.theblock.co/news/security/drift-hack-recovery",
-      "pubDate": "Thu, 17 Dec 2026 15:00:00 +0000",
-      "summary": "Victims face minimal recovery from claims pool."
-    },
-    {
-      "source": "The Block",
-      "title": "Base forms quantum security group",
-      "url": "https://www.theblock.co/news/tech/base-quantum",
-      "pubDate": "Thu, 17 Dec 2026 14:30:00 +0000",
-      "summary": "Partners include Coinbase, Ledger, Uniswap."
-    },
-    {
-      "source": "The Block",
-      "title": "Japan megabanks stablecoin progress",
-      "url": "https://www.theblock.co/news/policy/japan-stablecoin",
-      "pubDate": "Thu, 17 Dec 2026 13:00:00 +0000",
-      "summary": "Regulatory approval nearing."
-    },
-    {
-      "source": "The Block",
-      "title": "S&P ranks ETH lowest DeFi risk",
-      "url": "https://www.theblock.co/news/research/sp-eth-risk",
-      "pubDate": "Thu, 17 Dec 2026 12:00:00 +0000",
-      "summary": "Ahead of Solana and Base."
-    },
-    {
-      "source": "The Block",
-      "title": "Record crypto thefts in 2026",
-      "url": "https://www.theblock.co/news/security/record-thefts",
-      "pubDate": "Thu, 17 Dec 2026 11:00:00 +0000",
-      "summary": "North Korean groups dominate."
-    },
-    {
-      "source": "CryptoSlate",
-      "title": "Drift's comeback fails as victims of its $285 million hack face one cent on the dollar",
-      "url": "https://cryptoslate.com/drifts-comeback-fails-as-victims-of-its-285-million-hack-face-one-cent-on-the-dollar/",
-      "pubDate": "Thu, 17 Dec 2026 16:30:02 +0000",
-      "summary": "Velocity says trading revenue never unlocked the partner payments, leaving Drift's claims pool dependent on any stolen funds the foundation recovers."
-    },
-    {
-      "source": "CryptoSlate",
-      "title": "Bitcoin reclaims $45K amid market rally",
-      "url": "https://cryptoslate.com/bitcoin-reclaims-45k/",
+      "title": "Eigen Labs proposes ending token inflation and scaling back crypto operations to focus on AI",
+      "url": "https://www.theblock.co/news/tech/eigen-labs-ai-pivot",
       "pubDate": "Thu, 17 Dec 2026 17:00:00 +0000",
-      "summary": "Tech stocks and macro moves support bounce."
+      "summary": "Protocol plans to halt emissions and reallocate resources."
+    },
+    {
+      "source": "The Block",
+      "title": "Ethereum earns top score in S&P Global blockchain risk report, Base ranks last",
+      "url": "https://www.theblock.co/news/research/sp-global-ethereum-base",
+      "pubDate": "Thu, 17 Dec 2026 16:00:00 +0000",
+      "summary": "Ratings highlight security differences across L1s and L2s."
     },
     {
       "source": "CryptoSlate",
-      "title": "Quantum security push on Base",
-      "url": "https://cryptoslate.com/base-quantum-security/",
-      "pubDate": "Thu, 17 Dec 2026 15:00:00 +0000",
-      "summary": "Industry group forms for post-quantum."
+      "title": "Uphold's new XRP yield product could leave users waiting days to recover their tokens",
+      "url": "https://cryptoslate.com/upholds-new-xrp-yield-product-could-leave-users-waiting-days-to-recover-their-tokens/",
+      "pubDate": "Thu, 17 Dec 2026 22:00:00 +0000",
+      "summary": "Redemption delays reported on the new yield offering."
     },
     {
       "source": "CryptoSlate",
-      "title": "Japan stablecoin approvals near",
-      "url": "https://cryptoslate.com/japan-stablecoin/",
-      "pubDate": "Thu, 17 Dec 2026 14:00:00 +0000",
-      "summary": "Megabanks advance."
+      "title": "Solana's inflation overhaul could cut staking issuance rewards by 22% over three years",
+      "url": "https://cryptoslate.com/solanas-inflation-overhaul-could-cut-staking-issuance-rewards-by-22-over-three-years/",
+      "pubDate": "Thu, 17 Dec 2026 21:00:00 +0000",
+      "summary": "Proposed changes aim to reduce long-term supply growth."
     },
     {
       "source": "CryptoSlate",
-      "title": "S&P Ethereum DeFi risk ranking",
-      "url": "https://cryptoslate.com/sp-ethereum-risk/",
-      "pubDate": "Thu, 17 Dec 2026 13:00:00 +0000",
-      "summary": "Lowest risk among major chains."
+      "title": "SEC proposal gives Wall Street a $980,000 reason to favor one stablecoin over another",
+      "url": "https://cryptoslate.com/sec-proposal-gives-wall-street-a-980000-reason-to-favor-one-stablecoin-over-another/",
+      "pubDate": "Thu, 17 Dec 2026 20:00:00 +0000",
+      "summary": "Capital treatment differences could drive institutional preference."
     },
     {
       "source": "CryptoSlate",
-      "title": "2026 crypto theft record $10B",
-      "url": "https://cryptoslate.com/theft-record-2026/",
-      "pubDate": "Thu, 17 Dec 2026 12:00:00 +0000",
-      "summary": "AI accelerates threats."
+      "title": "Crypto firms take nearly five hours to disclose major hacks in a record $9.6 billion year for theft",
+      "url": "https://cryptoslate.com/crypto-firms-take-nearly-five-hours-to-disclose-major-hacks-in-a-record-9-6-billion-year-for-theft/",
+      "pubDate": "Thu, 17 Dec 2026 19:00:00 +0000",
+      "summary": "Disclosure lag remains a problem despite higher losses."
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "Ripple released 3.6 billion XRP during one of the token's toughest years",
+      "url": "https://cryptoslate.com/ripple-released-3-6-billion-xrp-during-one-of-the-tokens-toughest-years/",
+      "pubDate": "Thu, 17 Dec 2026 18:00:00 +0000",
+      "summary": "Escrow unlocks continue amid weak price action."
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "EU threatens court action against Poland and Romania over unfinished crypto rules",
+      "url": "https://cryptoslate.com/eu-threatens-court-action-against-poland-and-romania-over-unfinished-crypto-rules/",
+      "pubDate": "Thu, 17 Dec 2026 17:00:00 +0000",
+      "summary": "Member states lag on MiCA implementation."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Cash App builder Block to pay $1 billion to settle Bank Secrecy Act violations",
+      "url": "https://www.coindesk.com/business/2026/12/17/cash-app-builder-block-to-pay-1-billion-to-settle-bank-secrecy-act-violations",
+      "pubDate": "Thu, 17 Dec 2026 22:30:00 +0000",
+      "summary": "Settlement covers long-running AML deficiencies at the payments firm."
     },
     {
       "source": "CoinDesk",
@@ -188,7 +195,7 @@
     },
     {
       "source": "CoinDesk",
-      "title": "Coinbases Base enlists Aave, Uniswap and 31 others to prepare for quantum threats",
+      "title": "Coinbase's Base enlists Aave, Uniswap and 31 others to prepare for quantum threats",
       "url": "https://www.coindesk.com/tech/2026/12/17/coinbase-s-base-enlists-aave-uniswap-and-31-others-to-prepare-for-quantum-threats",
       "pubDate": "Thu, 17 Dec 2026 18:00:00 +0000",
       "summary": "The Ethereum layer-2 network is targeting the first quarter of 2027 for accounts that can use quantum-resistant signatures."
@@ -202,7 +209,7 @@
     },
     {
       "source": "CoinDesk",
-      "title": "EU cuts off Kyrgyzstans entire crypto sector in latest Russia sanctions package",
+      "title": "EU cuts off Kyrgyzstan's entire crypto sector in latest Russia sanctions package",
       "url": "https://www.coindesk.com/policy/2026/12/17/eu-cuts-off-kyrgyzstan-s-entire-crypto-sector-in-latest-russia-sanctions-package",
       "pubDate": "Thu, 17 Dec 2026 16:09:17 +0000",
       "summary": "Crypto exchange KuCoin rejected the allegations that it had undermined EU sanctions and reiterated its intention to challenge the decision."
@@ -213,13 +220,6 @@
       "url": "https://www.coindesk.com/tokenization/2026/12/16/kraken-parent-wants-to-help-private-companies-raise-money-through-tokenization-without-going-public",
       "pubDate": "Thu, 17 Dec 2026 13:00:00 +0000",
       "summary": "Payward's xPO platform extends its tokenized stock business into private markets, with three firms already lined up as first issuers aiming to raise $1 billion."
-    },
-    {
-      "source": "CoinDesk",
-      "title": "Bitcoin rebounds above $45,000 after liquidations",
-      "url": "https://www.coindesk.com/markets/2026/12/17/bitcoin-rebounds-above-45000",
-      "pubDate": "Thu, 17 Dec 2026 17:00:00 +0000",
-      "summary": "Market recovers with tech rally."
     }
   ]
 }
