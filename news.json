@@ -10,5 +10,41 @@
     "https://www.coindesk.com/arc/outboundfeeds/rss",
     "https://rekt.news"
   ],
-  "items": []
+  "items": [
+    {
+      "source": "CoinTelegraph",
+      "title": "How the fight against financial crime is helping criminals",
+      "url": "https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals",
+      "pubDate": "Sun, 20 Dec 2026 14:00:00 +0000",
+      "summary": "A leaked address and a Bitcoin balance can make someone a target for violent crime, and UK tax officials should explain how they're addressing that risk."
+    },
+    {
+      "source": "Decrypt",
+      "title": "North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
+      "url": "https://decrypt.co/385402/north-korea-drain-crypto-exchange-minutes-cashing-takes-months",
+      "pubDate": "Sun, 20 Dec 2026 15:01:04 +0000",
+      "summary": "Chainalysis says North Korea now moves stolen stablecoins in minutes using cross-chain bridges, mixers and automation."
+    },
+    {
+      "source": "The Block",
+      "title": "Bitcoin developers clash over Hashstone quantum upgrade as Waystone co-author warns of systemic risk",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-20-bitcoin-developers-clash-over-hashstone-quantum-upgrade-as-waystone-co-author-warns-of-systemic-risk-456236",
+      "pubDate": "Sun, 20 Dec 2026 18:12:08 +0000",
+      "summary": "Two competing proposals for keeping new Bitcoin wallets safe from cryptographic advances and quantum computers have split Bitcoin developers."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Auditor downgraded pricing flaw 5 months before it cost Hylo depositors $9.9 million",
+      "url": "https://www.coindesk.com/business/2026/12/19/auditor-downgraded-pricing-flaw-5-months-before-it-cost-hylo-depositors-usd9-9-million",
+      "pubDate": "Sat, 19 Dec 2026 15:00:00 +0000",
+      "summary": "An attacker manipulated hyloSOL token backing via direct transfers and exploited stored price discrepancies using flash loans."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Bitcoin tops $47,000 after 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts",
+      "url": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts",
+      "pubDate": "Sat, 19 Dec 2026 12:39:00 +0000",
+      "summary": "Short covering drove BTC gains while open interest fell."
+    }
+  ]
 }
