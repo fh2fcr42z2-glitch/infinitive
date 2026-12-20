@@ -19,6 +19,13 @@
       "summary": "A leaked address and a Bitcoin balance can make someone a target for violent crime, and UK tax officials should explain how they're addressing that risk."
     },
     {
+      "source": "CoinTelegraph",
+      "title": "Ethereum wallets should be quantum-safe without moving funds in 2027",
+      "url": "https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027",
+      "pubDate": "Sun, 20 Dec 2026 09:05:00 +0000",
+      "summary": "Developers have scheduled two upgrades for the Hegota fork next year"
+    },
+    {
       "source": "Decrypt",
       "title": "North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
       "url": "https://decrypt.co/385402/north-korea-drain-crypto-exchange-minutes-cashing-takes-months",
@@ -26,11 +33,32 @@
       "summary": "Chainalysis says North Korea now moves stolen stablecoins in minutes using cross-chain bridges, mixers and automation."
     },
     {
+      "source": "Decrypt",
+      "title": "Crypto Thefts Topped a Record $10 Billion in 2026-With North Korea Behind Most of It",
+      "url": "https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea",
+      "pubDate": "Fri, 18 Dec 2026 21:36:02 +0000",
+      "summary": "Chainalysis says more than $10 billion was stolen this year, over double 2025, with North Korea behind about 86% of it."
+    },
+    {
       "source": "The Block",
       "title": "Bitcoin developers clash over Hashstone quantum upgrade as Waystone co-author warns of systemic risk",
       "url": "https://www.theblock.co/news/ecosystems/2026-12-20-bitcoin-developers-clash-over-hashstone-quantum-upgrade-as-waystone-co-author-warns-of-systemic-risk-456236",
       "pubDate": "Sun, 20 Dec 2026 18:12:08 +0000",
       "summary": "Two competing proposals for keeping new Bitcoin wallets safe from cryptographic advances and quantum computers have split Bitcoin developers."
+    },
+    {
+      "source": "The Block",
+      "title": "Audited DeFi protocols Panoptic and EVAA lose over $1.5 million in separate exploits",
+      "url": "https://www.theblock.co/news/defi/2026-12-19-audited-defi-protocols-panoptic-and-evaa-lose-over-1-5-million-in-separate-exploits-456225",
+      "pubDate": "Sat, 19 Dec 2026 21:47:34 +0000",
+      "summary": "The attacks show the limits of security audits in finding novel vulnerabilities in commonly-used decentralized finance protocols"
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "When can France's tax rules block a Bitcoin withdrawal?",
+      "url": "https://cryptoslate.com/frances-year-end-tax-id-check-can-put-bitcoin-trades-on-hold/",
+      "pubDate": "Sun, 20 Dec 2026 18:18:22 +0000",
+      "summary": "A Jan. 1 deadline applies to existing customers' declarations, while two reminders and a 60-day period determine when a covered provider must block transactions."
     },
     {
       "source": "CoinDesk",
@@ -45,6 +73,13 @@
       "url": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts",
       "pubDate": "Sat, 19 Dec 2026 12:39:00 +0000",
       "summary": "Short covering drove BTC gains while open interest fell."
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "America's Energy Bottleneck is Forcing a Race for the Arctic",
+      "url": "https://bitcoinmagazine.com/videos/americas-energy-bottleneck-is-forcing-a-race-for-the-arctic",
+      "pubDate": "Sat, 19 Dec 2026 18:30:04 +0000",
+      "summary": "Bitzero CEO Mohammed Bakhashwain says America's energy bottleneck is pushing data center demand north to Norway and Finland."
     }
   ]
 }
