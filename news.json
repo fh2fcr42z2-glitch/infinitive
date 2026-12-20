@@ -1,1 +1,50 @@
-PLACEHOLDER
+{
+  "asof": "2026-12-20T16:02:54Z",
+  "stamp": "NEWS HUB. Headlines only. Not a ticket. DO NOT BUY from a headline.",
+  "feeds": [
+    "https://cointelegraph.com/rss",
+    "https://decrypt.co/feed",
+    "https://www.theblock.co/rss.xml",
+    "https://cryptoslate.com/feed/",
+    "https://bitcoinmagazine.com/.rss/full/",
+    "https://www.coindesk.com/arc/outboundfeeds/rss",
+    "https://rekt.news"
+  ],
+  "items": [
+    {
+      "source": "CoinTelegraph",
+      "title": "How the fight against financial crime is helping criminals",
+      "url": "https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals",
+      "pubDate": "Sun, 20 Dec 2026 14:00:00 +0000",
+      "summary": "A leaked address and a Bitcoin balance can make someone a target for violent crime."
+    },
+    {
+      "source": "Decrypt",
+      "title": "North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
+      "url": "https://decrypt.co/385402/north-korea-drain-crypto-exchange-minutes-cashing-takes-months",
+      "pubDate": "Sun, 20 Dec 2026 15:01:04 +0000",
+      "summary": "Chainalysis says North Korea now moves stolen stablecoins in minutes."
+    },
+    {
+      "source": "The Block",
+      "title": "Senate confirms SEC and CFTC commissioners as crypto, prediction markets oversight looms",
+      "url": "https://www.theblock.co/news/regulation/2026-12-20-senate-confirms-sec-cftc-commissioners-crypto-prediction-markets-oversight-looms-451179",
+      "pubDate": "Sun, 20 Dec 2026 14:53:50 +0000",
+      "summary": "On Sunday morning, the full Senate voted to put President Trump's commissioner picks in their spots at the SEC and CFTC."
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "Bitcoin slips below $47,000 as weekend spot buying fades",
+      "url": "https://cryptoslate.com/bitcoin-slips-below-47000-as-weekend-spot-buying-fades/",
+      "pubDate": "Sun, 20 Dec 2026 15:00:50 +0000",
+      "summary": "Selling elsewhere nearly offset Binance's spot buying ahead of Monday's U.S. stock market open."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Auditor downgraded pricing flaw 5 months before it cost Hylo depositors $9.9 million",
+      "url": "https://www.coindesk.com/business/2026/12/19/auditor-downgraded-pricing-flaw-5-months-before-it-cost-hylo-depositors-usd9-9-million",
+      "pubDate": "Sat, 19 Dec 2026 15:00:00 +0000",
+      "summary": "An attacker manipulated hyloSOL token backing."
+    }
+  ]
+}
