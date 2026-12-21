@@ -1,5 +1,5 @@
 {
-  "asof": "2026-12-21T03:03:30Z",
+  "asof": "2026-12-21T04:01:48Z",
   "stamp": "NEWS HUB. Headlines only. Not a ticket. DO NOT BUY from a headline.",
   "feeds": [
     "https://cointelegraph.com/rss",
@@ -11,6 +11,13 @@
     "https://rekt.news"
   ],
   "items": [
+    {
+      "source": "CoinTelegraph",
+      "title": "Michael Saylor sees \u2018no case\u2019 for forcing Bitcoin holders to migrate",
+      "url": "https://cointelegraph.com/news/michael-saylor-sees-no-case-for-forcing-bitcoin-holders-to-migrate?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Mon, 21 Dec 2026 03:52:03 +0000",
+      "summary": "Saylor said a quantum attack on Bitcoin is far enough away that Bitcoiners would have plenty of time to move funds voluntarily."
+    },
     {
       "source": "CoinTelegraph",
       "title": "Microsoft CEO warns AI risks tipping the scales in favor of hackers",
@@ -45,13 +52,6 @@
       "url": "https://cointelegraph.com/news/microsoft-speeds-up-post-quantum-encryption-overhaul-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "pubDate": "Sun, 20 Dec 2026 11:53:00 +0000",
       "summary": "Microsoft \u200bwill advance its transition \u200bto hybrid cryptography to end-2027 from 2029."
-    },
-    {
-      "source": "CoinTelegraph",
-      "title": "Ethereum wallets should be quantum-safe without moving funds in 2027",
-      "url": "https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Sun, 20 Dec 2026 09:05:00 +0000",
-      "summary": "Developers have scheduled two upgrades for the Heg\u00f3t\u00e1 fork next year"
     },
     {
       "source": "Decrypt",
@@ -178,90 +178,6 @@
       "url": "https://cryptoslate.com/bitcoin-slips-below-47000-as-weekend-spot-buying-fades/",
       "pubDate": "Sun, 20 Dec 2026 15:00:50 +0000",
       "summary": "Selling elsewhere nearly offset Binance\u2019s spot buying ahead of Monday\u2019s U.S. stock market open."
-    },
-    {
-      "source": "Bitcoin Magazine",
-      "title": "America\u2019s Energy Bottleneck is Forcing a Race for the Arctic",
-      "url": "https://bitcoinmagazine.com/videos/americas-energy-bottleneck-is-forcing-a-race-for-the-arctic",
-      "pubDate": "Sat, 19 Dec 2026 18:30:04 +0000",
-      "summary": "Bitcoin Magazine America\u2019s Energy Bottleneck is Forcing a Race for the Arctic Bitzero CEO Mohammed Bakhashwain says America's energy bottleneck is pushing data center demand north to Norway and Finland."
-    },
-    {
-      "source": "Bitcoin Magazine",
-      "title": "Playing the Fed Pivot: Bitcoin Will BEAT Real Estate | Leon Wankum",
-      "url": "https://bitcoinmagazine.com/videos/playing-the-fed-pivot-bitcoin-will-beat-real-estate-leon-wankum",
-      "pubDate": "Sat, 19 Dec 2026 16:00:11 +0000",
-      "summary": "Bitcoin Magazine Playing the Fed Pivot: Bitcoin Will BEAT Real Estate | Leon Wankum Real estate developer and Digital Real Estate author Leon Wankum explains why Bitcoin will outperform property once the Fed pivots to lower rates."
-    },
-    {
-      "source": "Bitcoin Magazine",
-      "title": "Marty Bent: The Real Endgame Behind the AI and Quantum Panic",
-      "url": "https://bitcoinmagazine.com/videos/marty-bent-the-real-endgame-behind-the-ai-and-quantum-panic",
-      "pubDate": "Fri, 18 Dec 2026 21:00:02 +0000",
-      "summary": "Bitcoin Magazine Marty Bent: The Real Endgame Behind the AI and Quantum Panic TFTC founder Marty Bent argues frontier AI labs and the government have a strong incentive to fearmonger about AI and quantum threats."
-    },
-    {
-      "source": "Bitcoin Magazine",
-      "title": "Tyler Evans: Institutional Capital Will Come Only After Bitcoin Upgrades",
-      "url": "https://bitcoinmagazine.com/videos/tyler-evans-institutional-capital-will-come-only-after-bitcoin-upgrades",
-      "pubDate": "Fri, 18 Dec 2026 19:16:12 +0000",
-      "summary": "Bitcoin Magazine Tyler Evans: Institutional Capital Will Come Only After Bitcoin Upgrades UTXO Management co-founder and CIO Tyler Evans says a lot of institutional capital is sitting on the sidelines waiting on Bitcoin's post-quantum upgrade."
-    },
-    {
-      "source": "Bitcoin Magazine",
-      "title": "UTXO Management Says Dropping the Tripwire Makes Waystone Bullish for Bitcoin",
-      "url": "https://bitcoinmagazine.com/news/utxo-management-says-dropping-the-tripwire",
-      "pubDate": "Fri, 18 Dec 2026 16:55:00 +0000",
-      "summary": "UTXO Management Says Dropping the Tripwire Makes Waystone Bullish for Bitcoin UTXO Management said dropping the built-in Tripwire from Bitcoin\u2019s revised cryptography proposal removed its most contentious piece and showed institutions that developers"
-    },
-    {
-      "source": "Bitcoin Magazine",
-      "title": "Bitcoin Developers Publish Waystone Proposal to Upgrade Bitcoin\u2019s Cryptography, Dropping Tripwire",
-      "url": "https://bitcoinmagazine.com/news/bitcoin-developers-publish-waystone",
-      "pubDate": "Fri, 18 Dec 2026 16:30:00 +0000",
-      "summary": "Bitcoin Developers Publish Waystone Proposal to Upgrade Bitcoin\u2019s Cryptography, Dropping Tripwire Several Bitcoin developers published Waystone, a revised proposal for upgrading Bitcoin\u2019s cryptography."
-    },
-    {
-      "source": "CoinDesk",
-      "title": "Adam Back sparks speculation with comment about Satoshi moving bitcoin",
-      "url": "https://www.coindesk.com/markets/2026/12/20/adam-back-sparks-speculation-with-comment-about-satoshi-moving-bitcoin",
-      "pubDate": "Sun, 20 Dec 2026 23:10:00 +0000",
-      "summary": "Blockstream CEO Adam Back made a brief remark that some interpreted as hinting at possible Satoshi activity."
-    },
-    {
-      "source": "CoinDesk",
-      "title": "U.S. Senate confirms SEC, CFTC nominees who will have say over crypto rules",
-      "url": "https://www.coindesk.com/policy/2026/12/20/u-s-senate-confirms-sec-cftc-nominees-who-will-have-say-over-crypto-rules",
-      "pubDate": "Sun, 20 Dec 2026 22:21:27 +0000",
-      "summary": "The two new commissioners for each agency - including one Democrat each - will soon be weighing in on policies for crypto, prediction markets and other sectors."
-    },
-    {
-      "source": "CoinDesk",
-      "title": "Auditor downgraded pricing flaw 5 months before it cost Hylo depositors $9.9 million",
-      "url": "https://www.coindesk.com/business/2026/12/19/auditor-downgraded-pricing-flaw-5-months-before-it-cost-hylo-depositors-usd9-9-million",
-      "pubDate": "Sat, 19 Dec 2026 15:00:00 +0000",
-      "summary": "An attacker manipulated hyloSOL token backing via direct transfers and exploited stored price discrepancies using flash loans."
-    },
-    {
-      "source": "CoinDesk",
-      "title": "Tether says it can put more money behind USDT after risky bitcoin, gold bets revive scrutiny",
-      "url": "https://www.coindesk.com/business/2026/12/19/tether-says-it-can-put-more-money-behind-usdt-after-risky-bitcoin-gold-bets-revive-scrutiny",
-      "pubDate": "Sat, 19 Dec 2026 13:00:00 +0000",
-      "summary": "Experts call for a bigger capital cushion as falling asset prices renew concerns about USDT's backing. Tether pointed to its separate $20 billion portfolio as a potential source."
-    },
-    {
-      "source": "CoinDesk",
-      "title": "Bitcoin tops $47,000 after 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts",
-      "url": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts",
-      "pubDate": "Sat, 19 Dec 2026 12:39:00 +0000",
-      "summary": "Short covering drove BTC gains while open interest fell 1.74% and in contrast ETH open interest grew 0.71%."
-    },
-    {
-      "source": "CoinDesk",
-      "title": "Army sergeant who won $400,000 on Polymarket Maduro trade convicted of wire fraud",
-      "url": "https://www.coindesk.com/policy/2026/12/18/army-sergeant-who-won-usd400-000-on-polymarket-maduro-trade-convicted-of-wire-fraud",
-      "pubDate": "Fri, 18 Dec 2026 23:42:28 +0000",
-      "summary": "Master Sergeant Gannon Ken Van Dyke was tried on five charges, including theft of nonpublic government information and commodities fraud."
     }
   ]
 }
