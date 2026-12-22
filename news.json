@@ -1,1 +1,288 @@
-PLACEHOLDER_CONTENT
+{
+  "asof": "2026-12-22T16:02:47Z",
+  "stamp": "NEWS HUB. Headlines only. Not a ticket. DO NOT BUY from a headline.",
+  "feeds": [
+    {
+      "name": "CoinTelegraph",
+      "url": "https://cointelegraph.com/rss"
+    },
+    {
+      "name": "Decrypt",
+      "url": "https://decrypt.co/feed"
+    },
+    {
+      "name": "The Block",
+      "url": "https://www.theblock.co/rss.xml"
+    },
+    {
+      "name": "CryptoSlate",
+      "url": "https://cryptoslate.com/feed/"
+    },
+    {
+      "name": "Bitcoin Magazine",
+      "url": "https://bitcoinmagazine.com/.rss/full/"
+    },
+    {
+      "name": "CoinDesk",
+      "url": "https://www.coindesk.com/arc/outboundfeeds/rss"
+    },
+    {
+      "name": "Rekt",
+      "url": "https://rekt.news"
+    }
+  ],
+  "items": [
+    {
+      "source": "CoinTelegraph",
+      "title": "USDC issuer Circle commits $300M to Arc derivatives deal with Variational",
+      "url": "https://cointelegraph.com/news/circle-300-million-variational-arc-derivatives-deal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Tue, 22 Dec 2026 14:04:58 +0000",
+      "summary": "Circle's derivatives partnership with Variational includes a $100 million Series B investment and plans to develop an institutional trading platform."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Here's what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Tue, 22 Dec 2026 13:37:09 +0000",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Stacks moves up post-quantum upgrade target to Q1 2027",
+      "url": "https://cointelegraph.com/news/stacks-quantum-resistant-bitcoin-transactions-q1-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Tue, 22 Dec 2026 13:32:19 +0000",
+      "summary": "Stacks Labs is targeting a February mainnet launch for a vault that requires a second, quantum-resistant signature for withdrawals."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Bitcoin's quantum dilemma could split the network in two, Shaulov says",
+      "url": "https://cointelegraph.com/magazine/bitcoin-split-freezing-coins-risk-quantum-theft-shaulov?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Tue, 22 Dec 2026 13:00:00 +0000",
+      "summary": "Fireblocks CEO Michael Shaulov says Bitcoin investors have a financial incentive to support a chain that opts to freeze vulnerable coins."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Russia passes bill with up to 5 years in prison for illegal crypto mining",
+      "url": "https://cointelegraph.com/news/russia-pass-bill-prison-illegal-crypto-mining?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Tue, 22 Dec 2026 12:21:50 +0000",
+      "summary": "Russian lawmakers have approved criminal penalties for illegal crypto mining, including fines of up to $18,000 for unregistered operators under the basic offense."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Banks vs crypto: Who is more resilient to AI and quantum threats?",
+      "url": "https://cointelegraph.com/news/banks-vs-crypto-ai-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Tue, 22 Dec 2026 12:01:57 +0000",
+      "summary": "Banks can restore account access and potentially reimburse losses, while self-custody offers fewer recovery options after a cryptographic attack."
+    },
+    {
+      "source": "Decrypt",
+      "title": "'Leverage Has Not Left the Market' as Bitcoin Holds Near $45K",
+      "url": "https://decrypt.co/385608/leverage-has-not-left-the-market-as-bitcoin-holds-near-45k",
+      "pubDate": "Tue, 22 Dec 2026 15:18:13 +0000",
+      "summary": "Futures and options positions sit at record highs in coin terms, while most Bitcoin is now held at a loss, according to the analytics firm."
+    },
+    {
+      "source": "Decrypt",
+      "title": "Morning Minute: Tom Lee's Bitmine Hits 5% of Ethereum-Now What?",
+      "url": "https://decrypt.co/385603/morning-minute-tom-lees-bitmine-hits-5-of-ethereum-now-what",
+      "pubDate": "Tue, 22 Dec 2026 13:06:49 +0000",
+      "summary": "Tom Lee's Bitmine finally reached his goal of accumulating 5% of the ETH supply. So what is he focused on next?"
+    },
+    {
+      "source": "Decrypt",
+      "title": "Galaxy Digital Must Pay BitGo $100M for Scrapping $1.2B Crypto Merger, Judge Rules",
+      "url": "https://decrypt.co/385602/galaxy-must-pay-bitgo-100m-for-scrapping-1-2b-crypto-merger-judge-rules",
+      "pubDate": "Tue, 22 Dec 2026 12:56:57 +0000",
+      "summary": "The court also found that Galaxy concealed an SEC enforcement letter from BitGo as the two companies renegotiated the terms of their deal."
+    },
+    {
+      "source": "Decrypt",
+      "title": "DOJ Seizes 48 Domains Behind 'PO Wealth Sharing' Crypto Ponzi Scheme",
+      "url": "https://decrypt.co/385599/doj-seizes-48-domains-behind-po-wealth-sharing-crypto-ponzi-scheme",
+      "pubDate": "Tue, 22 Dec 2026 10:05:07 +0000",
+      "summary": "The Scam Center Strike Force said PO Wealth Sharing and Vantapeak charged 20% withdrawal fees and paid early investors with newer deposits."
+    },
+    {
+      "source": "Decrypt",
+      "title": "Top 10 Best-Performing Crypto Assets of 2026",
+      "url": "https://decrypt.co/385515/top-10-best-performing-crypto-assets-2026",
+      "pubDate": "Mon, 21 Dec 2026 19:01:03 +0000",
+      "summary": "Bitcoin lost nearly half its value and the median coin in our snapshot fell 65%, but a handful of tokens tied to buybacks, AI, and privacy still posted big gains."
+    },
+    {
+      "source": "Decrypt",
+      "title": "Decrypt's Person of the Year 2026: Jensen Huang, the Man the AI Industry Can't Afford to Lose",
+      "url": "https://decrypt.co/385280/decrypt-person-year-2026-nvidia-jensen-huang",
+      "pubDate": "Mon, 21 Dec 2026 17:01:03 +0000",
+      "summary": "From powering the AI boom to rattling global markets with his resignation, Nvidia's founder demonstrated in 2026 just how much of the technology industry depends on one man in a leather jacket."
+    },
+    {
+      "source": "The Block",
+      "title": "Circle backs Variational with $300 million as Omni moves to Arc",
+      "url": "https://www.theblock.co/news/business/2026-12-22-circle-backs-variational-with-300-million-as-omni-moves-to-arc-456579",
+      "pubDate": "Tue, 22 Dec 2026 15:07:29 +0000",
+      "summary": "Circle has committed $300 million to a strategic partnership with derivatives platform Variational, including a $100 million investment in its Series B round."
+    },
+    {
+      "source": "The Block",
+      "title": "BitGo shares jump 8% after court orders Galaxy Digital to pay $100 million over failed merger",
+      "url": "https://www.theblock.co/news/regulation/2026-12-22-bitgo-court-orders-galaxy-pay-100-million-456490",
+      "pubDate": "Tue, 22 Dec 2026 07:43:19 +0000",
+      "summary": "Galaxy terminated the acquisition deal in August 2022, citing BitGo's failure to deliver compliant audited financial statements."
+    },
+    {
+      "source": "The Block",
+      "title": "Strategy's Saylor warns against rushing Bitcoin's quantum upgrade, Ethereum OG moves $152 million, and more",
+      "url": "https://www.theblock.co/newsletters/the-daily/2026-12-21-strategys-saylor-bitcoin-quantum-upgrade-ethereum-og-moves-152-million-more-crypto-news-456446",
+      "pubDate": "Tue, 22 Dec 2026 04:45:00 +0000",
+      "summary": "In today's newsletter, Saylor says cracking Bitcoin keys would take 4 quadrillion years; Ethereum OG moves $152 million in ETH after six years; and more."
+    },
+    {
+      "source": "The Block",
+      "title": "DOJ shuts down 48 websites allegedly tied to crypto Ponzi-style scheme",
+      "url": "https://www.theblock.co/news/regulation/2026-12-21-doj-shuts-down-48-websites-allegedly-tied-to-crypto-ponzi-style-scheme-456459",
+      "pubDate": "Mon, 21 Dec 2026 21:46:39 +0000",
+      "summary": "The DOJ's Scam Center Strike Force said it brought down 48 websites that they say were used to target Americans."
+    },
+    {
+      "source": "The Block",
+      "title": "House passes bill banning prediction market bets on war and death, sending it to Trump's desk",
+      "url": "https://www.theblock.co/news/regulation/2026-12-21-house-passes-bill-banning-prediction-market-bets-war-death-trump-desk-456425",
+      "pubDate": "Mon, 21 Dec 2026 20:33:31 +0000",
+      "summary": "For the better part of the year, the CFTC has said it has \"exclusive jurisdiction\" over prediction markets, but some states disagree."
+    },
+    {
+      "source": "The Block",
+      "title": "Arch Network acquires crypto quant trading firm Velox for $35 million in deal valuing Arch at $200 million",
+      "url": "https://www.theblock.co/news/deals/2026-12-21-arch-network-acquires-crypto-quant-trading-firm-velox-35-million-deal-valuing-arch-200-million-456339",
+      "pubDate": "Mon, 21 Dec 2026 17:05:02 +0000",
+      "summary": "Mudano also confirmed that Arch plans to launch a token and expand into options and foreign exchange trading."
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "Bitcoin reclaims $45,000 as massive wallet reshuffling distorts market signals",
+      "url": "https://cryptoslate.com/bitcoin-reclaims-45000-as-massive-wallet-reshuffling-distorts-market-signals/",
+      "pubDate": "Tue, 22 Dec 2026 16:00:34 +0000",
+      "summary": "Bitcoin's estimated cost basis still fell after CoinGlass filtered internal transfers. Wednesday's U.S. releases will test whether spot buyers can sustain the rebound. Read the full story on CryptoSla"
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "Metis says its Ethereum bridge is back online but a 12,025-token funding gap remains",
+      "url": "https://cryptoslate.com/metis-says-its-ethereum-bridge-is-back-online-but-a-12025-token-funding-gap-remains/",
+      "pubDate": "Tue, 22 Dec 2026 14:40:38 +0000",
+      "summary": "The estimate assumes full redemption on Andromeda and includes three unpaid claims whose tokens have already been burned. Read the full story on CryptoSlateUnderstand the crypto stories that matter an"
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "Bitcoin's lending market faces a $319 million liquidation cliff",
+      "url": "https://cryptoslate.com/bitcoins-lending-market-faces-a-319-million-liquidation-cliff/",
+      "pubDate": "Tue, 22 Dec 2026 13:30:34 +0000",
+      "summary": "The Bitcoin Credit Stack's Dec. 21 snapshot found $12.64 million within a 10% decline, with both bands measured against each venue's own mark. Read the full story on CryptoSlateUnderstand the crypto s"
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "Bitcoin Lightning is modernizing its wallet infrastructure but the transition comes with a catch",
+      "url": "https://cryptoslate.com/bitcoin-lightning-is-modernizing-its-wallet-infrastructure-but-the-transition-comes-with-a-catch/",
+      "pubDate": "Tue, 22 Dec 2026 12:10:42 +0000",
+      "summary": "The beta adds SQLite and PostgreSQL for fresh wallet setups. Operators using a separate signer must choose watch-only mode when creating a SQL wallet. Read the full story on CryptoSlateUnderstand the "
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "Coinbase could bring stablecoins to 43 million users without convincing them to own crypto",
+      "url": "https://cryptoslate.com/coinbase-could-bring-stablecoins-to-43-million-users-without-convincing-them-to-own-crypto/",
+      "pubDate": "Tue, 22 Dec 2026 11:00:27 +0000",
+      "summary": "Eligible Kakao Pay Securities customers earn interest on won cash, while South Korea proposes barring stablecoin issuers from paying it. Read the full story on CryptoSlateUnderstand the crypto stories"
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "Bitcoin ETFs are losing billions in a reversal even the dot-com crash failed to produce",
+      "url": "https://cryptoslate.com/bitcoin-etfs-are-losing-billions-in-a-reversal-even-the-dot-com-crash-failed-to-produce/",
+      "pubDate": "Tue, 22 Dec 2026 09:50:59 +0000",
+      "summary": "Bitcoin ETFs have given back 13% of their first two years' inflows. Gold, silver and the Nasdaq-100 kept attracting money at the same stage, even through some extraordinary losses. Read the full story"
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "South Korea's Bitmax Plans to Sell All 551.5 Bitcoin for USDT as Shares Hit Daily Limit",
+      "url": "https://bitcoinmagazine.com/news/south-korean-bitmax-plans-to-sell-all",
+      "pubDate": "Tue, 22 Dec 2026 16:00:00 +0000",
+      "summary": "Bitcoin Magazine South Korea's Bitmax Plans to Sell All 551.5 Bitcoin for USDT as Shares Hit Daily Limit Bitmax said it plans to sell its 551.5 bitcoin for 25.77 million USDT by Dec. 31, and its share"
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "DOJ Seizes 48 Web Domains Used in Crypto Ponzi Scheme Targeting Americans",
+      "url": "https://bitcoinmagazine.com/news/doj-seizes-48-web-domains-used-in-crypto",
+      "pubDate": "Tue, 22 Dec 2026 15:45:00 +0000",
+      "summary": "Bitcoin Magazine DOJ Seizes 48 Web Domains Used in Crypto Ponzi Scheme Targeting Americans The Justice Department's Scam Center Strike Force seized 48 domains tied to the PO Wealth Sharing and Vantape"
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "BitGo (BTGO) Wins $100 Million Judgment Against Galaxy Digital (GLXY) Over Scrapped Merger",
+      "url": "https://bitcoinmagazine.com/news/bitgo-btgo-wins-100-million-judgment",
+      "pubDate": "Tue, 22 Dec 2026 15:15:00 +0000",
+      "summary": "Bitcoin Magazine BitGo (BTGO) Wins $100 Million Judgment Against Galaxy Digital (GLXY) Over Scrapped Merger A Delaware court ruled that Galaxy breached its agreement when it ended its $1.2 billion dea"
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "Bitcoin Price Holds Near $45,000 and Heads for Worst Quarter Since 2022",
+      "url": "https://bitcoinmagazine.com/markets/bitcoin-price-holds-near-45000-heads",
+      "pubDate": "Tue, 22 Dec 2026 14:32:59 +0000",
+      "summary": "Bitcoin Magazine Bitcoin Price Holds Near $45,000 and Heads for Worst Quarter Since 2022 The bitcoin price traded near $45,100 Tuesday morning after a drop to $44,586.90 at 1:42 a.m. ET, leaving bitco"
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "Coinbase CEO Brian Armstrong Says Bitcoin Is What 'Actually Works,' Calls Most Crypto Tokens 'Noise'",
+      "url": "https://bitcoinmagazine.com/news/coinbase-ceo-brian-armstrong-says-bitcoin",
+      "pubDate": "Tue, 22 Dec 2026 00:45:45 +0000",
+      "summary": "Bitcoin Magazine Coinbase CEO Brian Armstrong Says Bitcoin Is What 'Actually Works,' Calls Most Crypto Tokens 'Noise' Coinbase CEO Brian Armstrong wrote on X on Sunday that most crypto tokens were noi"
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "Former Bitcoin Core Dev Responds to Google's Cryptography Warning",
+      "url": "https://bitcoinmagazine.com/videos/former-bitcoin-core-dev-responds-to-googles-cryptography-warning-2",
+      "pubDate": "Mon, 21 Dec 2026 23:46:24 +0000",
+      "summary": "?Bitcoin Magazine Former Bitcoin Core Dev Responds to Google's Cryptography Warning Former Bitcoin Core developer Carl Dong, founder and CEO of Obscura VPN, responds to Google's move to stop trusting "
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Kraken parent names Abra, Virgo as first firms to raise capital through tokenization platform",
+      "url": "https://www.coindesk.com/tokenization/2026/12/22/kraken-parent-names-abra-virgo-as-first-firms-to-raise-capital-through-tokenization-platform",
+      "pubDate": "Tue, 22 Dec 2026 13:42:49 +0000",
+      "summary": "Payward said earlier it is targeting more than $1 billion in combined fundraising across three token offerings planned for January."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Live updates: Bitcoin steady near $45,000 as tech sector stumbles",
+      "url": "https://www.coindesk.com/tech/2026/12/22/live-updates-bitcoin-steady-near-usd45-000-as-tech-sector-stumbles",
+      "pubDate": "Tue, 22 Dec 2026 12:58:36 +0000",
+      "summary": "After a dramatic four-day run higher, Nasdaq-100 futures are down nearly 1.5%, led by declines of 4%- 5% in Anthropic, Nvidia, Broadcom, and Micron."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "VanEck targets fintechs, stablecoin firms with new tokenized money market fund",
+      "url": "https://www.coindesk.com/tokenization/2026/12/22/vaneck-targets-fintechs-stablecoin-firms-with-new-tokenized-money-market-fund",
+      "pubDate": "Tue, 22 Dec 2026 12:23:21 +0000",
+      "summary": "The U.S. asset manager's fund would issue shares on Ethereum through Superstate, joining a growing number of traditional financial firms looking to manage the assets backing digital dollars."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "BitGo wins $100 million in lawsuit against Galaxy Digital",
+      "url": "https://www.coindesk.com/policy/2026/12/22/bitgo-wins-usd100-million-in-lawsuit-against-galaxy-digital",
+      "pubDate": "Tue, 22 Dec 2026 11:55:12 +0000",
+      "summary": "The payout follows Galaxy's decision to pull out of a $1.2 million acquisition in 2022 as crypto markets crumbled."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Binance responds to Coinbase's Armstrong: What looked like noise was actually progress in technology",
+      "url": "https://www.coindesk.com/markets/2026/12/22/binance-responds-to-coinbase-s-armstrong-what-looked-like-noise-was-actually-progress-in-technology",
+      "pubDate": "Tue, 22 Dec 2026 09:32:09 +0000",
+      "summary": "In an exclusive interview, Binance's Catherine Chen said frothy early cycles built real technological foundations and argues tokens tied to genuine usage will endure alongside bitcoin and stablecoins."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "U.S. seizes 48 domains tied to crypto-linked Ponzi scheme PO Wealth Sharing, Vantapeak",
+      "url": "https://www.coindesk.com/policy/2026/12/22/u-s-seizes-48-domains-tied-to-crypto-linked-ponzi-scheme-po-wealth-sharing-vantapeak",
+      "pubDate": "Tue, 22 Dec 2026 08:10:47 +0000",
+      "summary": "The U.S. Department of Justice's Scam Center Strike Force has seized 48 web domains linked to a multi-year cryptocurrency Ponzi scheme operating as PO Wealth Sharing and Vantapeak."
+    }
+  ]
+}
