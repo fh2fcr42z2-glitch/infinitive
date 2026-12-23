@@ -1,5 +1,5 @@
 {
-  "asof": "2026-12-22T23:03:34Z",
+  "asof": "2026-12-23T03:02:24Z",
   "stamp": "NEWS HUB. Headlines only. Not a ticket. DO NOT BUY from a headline.",
   "feeds": [
     {
@@ -34,10 +34,24 @@
   "items": [
     {
       "source": "CoinTelegraph",
+      "title": "US lawmakers urge crypto, banks to go post-quantum in 'no-fail mission'",
+      "url": "https://cointelegraph.com/news/us-lawmakers-urge-crypto-banks-to-go-post-quantum-in-no-fail-mission?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Wed, 23 Dec 2026 00:55:18 +0000",
+      "summary": "The bipartisan letter was sent to 48 financial industry organizations, including four crypto groups, amid growing concerns over advances in AI-powered cryptanalysis."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Crypto exchange Paribu halts withdrawals after hot wallet incident",
+      "url": "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Tue, 22 Dec 2026 23:02:28 +0000",
+      "summary": "Paribu founder Yasin Oral said customer funds are safe and the majority of its assets are stored in cold wallets."
+    },
+    {
+      "source": "CoinTelegraph",
       "title": "Here's what happened in crypto today",
       "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "pubDate": "Tue, 22 Dec 2026 22:41:22 +0000",
-      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regula"
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
     },
     {
       "source": "CoinTelegraph",
@@ -58,35 +72,21 @@
       "title": "CoinDesk sale talk surfaces 3 years after Bullish takeover",
       "url": "https://cointelegraph.com/news/coindesk-sale-talk-surfaces-3-years-after-bullish-takeover?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "pubDate": "Tue, 22 Dec 2026 19:22:24 +0000",
-      "summary": "The crypto news outlet has cut jobs and is eyeing paid subscriptions as Bullish moves ahead with its $4.2 billion Equiniti acquisition, saddling it with more th"
-    },
-    {
-      "source": "CoinTelegraph",
-      "title": "VanEck joins race for stablecoin reserves ahead of GENIUS Act rollout",
-      "url": "https://cointelegraph.com/news/vaneck-tokenized-money-market-fund-stablecoin-genius-act?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Tue, 22 Dec 2026 19:09:44 +0000",
-      "summary": "The money market fund targets stablecoin issuers and limits its holdings to assets eligible under new US reserve requirements."
-    },
-    {
-      "source": "CoinTelegraph",
-      "title": "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data",
-      "url": "https://cointelegraph.com/markets/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "pubDate": "Tue, 22 Dec 2026 17:15:35 +0000",
-      "summary": "Bitcoin struggled to regain momentum as semiconductor stocks slid and December ETF outflows neared $2 billion."
+      "summary": "The crypto news outlet has cut jobs and is eyeing paid subscriptions as Bullish moves ahead with its $4.2 billion Equiniti acquisition, saddling it with more than $1.8 billion in additional debt."
     },
     {
       "source": "Decrypt",
       "title": "Five of the Best-Performing Crypto Stocks of 2026",
       "url": "https://decrypt.co/385506/five-best-performing-crypto-stocks-2026",
       "pubDate": "Tue, 22 Dec 2026 19:01:02 +0000",
-      "summary": "Despite a brutal crypto winter, several crypto-related companies delivered impressive gains in 2026, driven by multibillion-dollar AI deals, alternative cryptoc"
+      "summary": "Despite a brutal crypto winter, several crypto-related companies delivered impressive gains in 2026, driven by multibillion-dollar AI deals, alternative cryptocurrency investments, and new business models beyond traditio"
     },
     {
       "source": "Decrypt",
       "title": "Decrypt's Emerging Tech Trend of the Year 2026: Agentic AI",
       "url": "https://decrypt.co/385281/decrypt-emerging-tech-trend-2026-agentic-ai",
       "pubDate": "Tue, 22 Dec 2026 17:01:03 +0000",
-      "summary": "OpenClaw and Hermes helped turn autonomous AI assistants into a global phenomenon in 2026, pushing tech giants to rethink how people interact with software, the"
+      "summary": "OpenClaw and Hermes helped turn autonomous AI assistants into a global phenomenon in 2026, pushing tech giants to rethink how people interact with software, the internet, and even digital money."
     },
     {
       "source": "Decrypt",
@@ -160,45 +160,87 @@
     },
     {
       "source": "CryptoSlate",
+      "title": "Ecuador moves to open its multibillion-dollar remittance market to stablecoins",
+      "url": "https://cryptoslate.com/ecuador-moves-to-open-its-multibillion-dollar-remittance-market-to-stablecoins/",
+      "pubDate": "Wed, 23 Dec 2026 02:30:51 +0000",
+      "summary": "The Assembly approved a bill that would let eligible stablecoins help move remittances, with final settlement in U.S. dollars inside Ecuador. Read the full story on CryptoSlateUnderstand the crypto stories that matter an"
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "BlackRock investors pour $101 million into Ethereum as its Bitcoin ETF loses $119 million",
+      "url": "https://cryptoslate.com/blackrock-investors-pour-101-million-into-ethereum-as-its-bitcoin-etf-loses-119-million/",
+      "pubDate": "Wed, 23 Dec 2026 01:10:05 +0000",
+      "summary": "US spot Ethereum exchange-traded funds (ETFs) recorded their longest inflow streak since September as investors resumed withdrawing capital from Bitcoin funds. According to Farside Investors, Ethereum ETFs attracted $26."
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "Stripe is moving its stablecoin business into a bank with rules on who can cash out",
+      "url": "https://cryptoslate.com/stripe-is-moving-its-stablecoin-business-into-a-bank-with-rules-on-who-can-cash-out/",
+      "pubDate": "Tue, 22 Dec 2026 23:50:41 +0000",
+      "summary": "The OCC cleared Bridge to move reserves and liabilities, while access to dollars depends on issuer terms and the withdrawal services holders use. Read the full story on CryptoSlateUnderstand the crypto stories that matte"
+    },
+    {
+      "source": "CryptoSlate",
       "title": "Flare's 148 million XRP vault reveals why backing and liquidity are different",
       "url": "https://cryptoslate.com/flares-148-million-xrp-vault-reveals-why-backing-and-liquidity-are-different/",
       "pubDate": "Tue, 22 Dec 2026 22:40:49 +0000",
-      "summary": "The Core Vault held 17.94 million XRP in its wallet on Dec. 22, and the two redemption routes set different conditions for payouts. Read the full story on Crypt"
+      "summary": "The Core Vault held 17.94 million XRP in its wallet on Dec. 22, and the two redemption routes set different conditions for payouts. Read the full story on CryptoSlateUnderstand the crypto stories that matter and what to "
     },
     {
       "source": "CryptoSlate",
       "title": "Ethereum's layer-2 shakeout deepens as Eclipse becomes the latest blockchain to shut down",
       "url": "https://cryptoslate.com/ethereums-layer-2-shakeout-deepens-as-eclipse-becomes-the-latest-blockchain-to-shut-down/",
       "pubDate": "Tue, 22 Dec 2026 21:30:07 +0000",
-      "summary": "Eclipse Labs disclosed $65 million in funding, and users must start ETH withdrawals through the official bridge by Feb. 15. Read the full story on CryptoSlateUn"
+      "summary": "Eclipse Labs disclosed $65 million in funding, and users must start ETH withdrawals through the official bridge by Feb. 15. Read the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch ne"
     },
     {
       "source": "CryptoSlate",
       "title": "South Korea could lose 40% of its publicly listed corporate Bitcoin holdings in one sale",
       "url": "https://cryptoslate.com/south-korea-could-lose-40-of-its-publicly-listed-corporate-bitcoin-holdings-in-one-sale/",
       "pubDate": "Tue, 22 Dec 2026 20:10:22 +0000",
-      "summary": "The Kosdaq-listed company estimated it would receive about 25.77 million USDT, with the final amount set by trades on a crypto exchange. Read the full story on "
+      "summary": "The Kosdaq-listed company estimated it would receive about 25.77 million USDT, with the final amount set by trades on a crypto exchange. Read the full story on CryptoSlateUnderstand the crypto stories that matter and wha"
     },
     {
-      "source": "CryptoSlate",
-      "title": "A recruiter asked an AI decoy for $50. The crypto wallets took in over $320,000",
-      "url": "https://cryptoslate.com/a-recruiter-asked-an-ai-decoy-for-50-the-crypto-wallets-took-in-over-320000/",
-      "pubDate": "Tue, 22 Dec 2026 19:00:54 +0000",
-      "summary": "One suspected job scam gave blockchain analysts a trail to wallets that received more than $320,000 over three days in December 2025. Read the full story on Cry"
+      "source": "CoinDesk",
+      "title": "Bitcoin jumps to $48,000 as Anthropic's Claude has good things to say on cryptography upgrades",
+      "url": "https://www.coindesk.com/markets/2026/12/22/bitcoin-jumps-to-usd48-000-as-anthropic-s-claude-has-good-things-to-say-on-cryptography-upgrades",
+      "pubDate": "Tue, 22 Dec 2026 22:04:29 +0000",
+      "summary": "The notes examine a proposed Bitcoin upgrade and the future of private payments on Zcash, weeks after Anthropic and OpenAI warned that AI had uncovered weaknesses in some of the cryptography protecting the internet."
     },
     {
-      "source": "CryptoSlate",
-      "title": "Bybit extends KuCoin transfer restrictions beyond the EU",
-      "url": "https://cryptoslate.com/bybit-extends-kucoin-transfer-restrictions-beyond-the-eu/",
-      "pubDate": "Tue, 22 Dec 2026 18:00:14 +0000",
-      "summary": "Bybit has restricted transfers to and from KuCoin on its global platform, extending the impact of European Union sanctions to customers outside the bloc. Binanc"
+      "source": "CoinDesk",
+      "title": "CFTC sues California over Kalshi legal action, adding to slate of states it's fighting",
+      "url": "https://www.coindesk.com/policy/2026/12/22/cftc-sues-california-over-kalshi-legal-action-adding-to-slate-of-states-it-s-fighting",
+      "pubDate": "Tue, 22 Dec 2026 16:39:20 +0000",
+      "summary": "The CFTC has sued numerous states for trying to force local gambling regulations onto prediction markets."
     },
     {
-      "source": "CryptoSlate",
-      "title": "Cardano founding entity exits voting role, putting nearly 554 million ADA in voting power in play",
-      "url": "https://cryptoslate.com/cardano-founding-entity-exits-voting-role-putting-nearly-554-million-ada-in-voting-power-in-play/",
-      "pubDate": "Tue, 22 Dec 2026 17:00:44 +0000",
-      "summary": "Some ADA holders need a new governance choice to withdraw rewards. Their decisions could also shift Mithril's Dec. 30 funding vote. Read the full story on Crypt"
+      "source": "CoinDesk",
+      "title": "Circle bets on booming crypto-style trading of stocks, oil with $300 million Variational deal",
+      "url": "https://www.coindesk.com/business/2026/12/22/circle-bets-on-booming-crypto-style-trading-of-stocks-oil-with-usd300-million-variational-deal",
+      "pubDate": "Tue, 22 Dec 2026 16:28:39 +0000",
+      "summary": "The stablecoin issuer is betting on growing demand for around-the-clock trading of derivatives linked to stocks, commodities and currencies as it diversifies beyond USDC."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Kraken parent names Abra, Virgo as first firms to raise capital through tokenization platform",
+      "url": "https://www.coindesk.com/tokenization/2026/12/22/kraken-parent-names-abra-virgo-as-first-firms-to-raise-capital-through-tokenization-platform",
+      "pubDate": "Tue, 22 Dec 2026 13:42:49 +0000",
+      "summary": "Payward said earlier it is targeting more than $1 billion in combined fundraising across three token offerings planned for January."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Live updates: Bitcoin jolted higher after Anthropic research note on cryptography",
+      "url": "https://www.coindesk.com/tech/2026/12/22/live-updates-bitcoin-steady-near-usd45-000-as-tech-sector-stumbles",
+      "pubDate": "Tue, 22 Dec 2026 12:58:36 +0000",
+      "summary": "After a dramatic four-day run higher, the Nasdaq is down nearly 2%, led by declines of 4%- 5% in Anthropic, Nvidia, Broadcom, and Micron."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "VanEck targets fintechs, stablecoin firms with new tokenized money market fund",
+      "url": "https://www.coindesk.com/tokenization/2026/12/22/vaneck-targets-fintechs-stablecoin-firms-with-new-tokenized-money-market-fund",
+      "pubDate": "Tue, 22 Dec 2026 12:23:21 +0000",
+      "summary": "The U.S. asset manager's fund would issue shares on Ethereum through Superstate, joining a growing number of traditional financial firms looking to manage the assets backing digital dollars."
     }
   ]
 }
