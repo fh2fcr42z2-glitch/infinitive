@@ -1,1 +1,29 @@
-PLACEHOLDER
+{
+  "asof": "2026-12-23T13:05:29Z",
+  "stamp": "NEWS HUB. Headlines only. Not a ticket. DO NOT BUY from a headline.",
+  "feeds": [
+    {"name": "CoinTelegraph", "url": "https://cointelegraph.com/rss"},
+    {"name": "Decrypt", "url": "https://decrypt.co/feed"},
+    {"name": "The Block", "url": "https://www.theblock.co/rss.xml"},
+    {"name": "CryptoSlate", "url": "https://cryptoslate.com/feed/"},
+    {"name": "Bitcoin Magazine", "url": "https://bitcoinmagazine.com/.rss/full/"},
+    {"name": "CoinDesk", "url": "https://www.coindesk.com/arc/outboundfeeds/rss"},
+    {"name": "Rekt", "url": "https://rekt.news"}
+  ],
+  "items": [
+    {"source": "CoinTelegraph", "title": "UAE investor exits 49% WLFI stake ahead of US probes: Report", "url": "https://cointelegraph.com/news/uae-investor-exit-world-liberty-stake-us-probes", "pubDate": "Wed, 23 Dec 2026 12:54:54 +0000", "summary": "A UAE royal-backed investor donated its 49% stake in World Liberty Financial to a US charitable trust."},
+    {"source": "CoinTelegraph", "title": "Ethereum devs back PQ Orbit for post-quantum consensus upgrade", "url": "https://cointelegraph.com/news/ethereum-devs-pq-orbit-post-quantum-consensus-upgrade", "pubDate": "Wed, 23 Dec 2026 12:30:44 +0000", "summary": "PQ Orbit would introduce quantum-resistant validator signatures on Ethereum."},
+    {"source": "CoinTelegraph", "title": "Paribu puts hot wallet theft at $13.6M as withdrawals resume", "url": "https://cointelegraph.com/news/paribu-13-6-million-hot-wallet-theft-withdrawals", "pubDate": "Wed, 23 Dec 2026 11:46:08 +0000", "summary": "Paribu CEO said hackers stole $13.6 million from the exchange's hot wallets in 12 minutes."},
+    {"source": "CoinTelegraph", "title": "Bitcoin pares gains after rallying to $49K on Anthropic quantum review", "url": "https://cointelegraph.com/markets/bitcoin-pares-rallying-49k-anthropic-quantum-review", "pubDate": "Wed, 23 Dec 2026 09:38:14 +0000", "summary": "Bitcoin topped $49,000 after Anthropic published an AI-assisted review of quantum-resistant proposals."},
+    {"source": "Decrypt", "title": "Zcash, Bitcoin Surge As Anthropic Highlights Post-Quantum Cryptography Efforts", "url": "https://decrypt.co/385506", "pubDate": "Wed, 23 Dec 2026 10:43:50 +0000", "summary": "Privacy coin Zcash jumped as the AI firm singled out its cryptography."},
+    {"source": "The Block", "title": "'No-fail mission': US lawmakers press financial and crypto firms on quantum readiness", "url": "https://www.theblock.co/news/regulation/2026-12-23-us-lawmakers-press-financial-firms-quantum-readiness-456632", "pubDate": "Wed, 23 Dec 2026 07:31:47 +0000", "summary": "US House leaders warned of heightened risks facing financial institutions amid accelerating AI development."},
+    {"source": "The Block", "title": "Zcash surges 25%, bitcoin edges higher after Anthropic publishes post-quantum research notes", "url": "https://www.theblock.co/news/ecosystems/2026-12-22-zcash-surges-25-bitcoin-edges-higher-after-anthropic-publishes-post-quantum-research-notes-456611", "pubDate": "Tue, 22 Dec 2026 21:25:07 +0000", "summary": "Zcash rallied after Anthropic notes."},
+    {"source": "The Block", "title": "Attacker mints two septillion fake DOGE on doge.gay bridge, walks off with $5 million", "url": "https://www.theblock.co/news/defi/2026-12-20-attacker-mints-two-septillion-fake-doge-on-doge-gay-bridge-walks-off-with-5-million-456245", "pubDate": "Sun, 20 Dec 2026 21:13:10 +0000", "summary": "The exploit joins a recent string of attacks on bridges."},
+    {"source": "CryptoSlate", "title": "Bitcoin has nearly 93,000 pending transactions but miners are seeing little relief", "url": "https://cryptoslate.com/bitcoin-has-nearly-93000-pending-transactions-but-miners-are-seeing-little-relief/", "pubDate": "Wed, 23 Dec 2026 12:50:38 +0000", "summary": "Almost all of the virtual space in the Dec. 23 queue sat in buckets labeled 0.2 sat/vB or lower."},
+    {"source": "CryptoSlate", "title": "Bitcoin short squeeze faded as spot sellers took the lead", "url": "https://cryptoslate.com/bitcoin-short-squeeze-faded-as-spot-sellers-took-the-lead/", "pubDate": "Wed, 23 Dec 2026 12:14:53 +0000", "summary": "Bitcoin traded below Tuesday's close as aggressive sellers led across tracked spot exchanges."},
+    {"source": "CoinDesk", "title": "Live updates: Bitcoin trading near $47,000 ahead of key inflation data", "url": "https://www.coindesk.com/tech/2026/12/23/live-updates-bitcoin-trading-near-usd47-000-ahead-of-key-inflation-data", "pubDate": "Wed, 23 Dec 2026 12:56:21 +0000", "summary": "Crypto was holding part of its late Tuesday surge higher on hopes the AI/quantum threat to cryptography was on its way to being dealt with."},
+    {"source": "CoinDesk", "title": "Bitcoin traders cling to hedges down to $35,000 as $10.6 billion expiry nears", "url": "https://www.coindesk.com/markets/2026/12/23/bitcoin-traders-cling-to-hedges-down-to-usd35-000-as-usd10-6-billion-expiry-nears", "pubDate": "Wed, 23 Dec 2026 11:05:30 +0000", "summary": "Options positioning on Deribit shows caution prevailing after a bruising fourth-quarter slide."},
+    {"source": "CoinDesk", "title": "Ethereum's plan to survive quantum computers favors its biggest ETH stakers", "url": "https://www.coindesk.com/tech/2026/12/23/ethereum-s-plan-to-survive-quantum-computers-favors-its-biggest-eth-stakers", "pubDate": "Wed, 23 Dec 2026 06:02:31 +0000", "summary": "Developers agreed to adopt a proposal that would concentrate the power to finalize transactions among large validators."},
+    {"source": "CoinDesk", "title": "Inside Claude's review of bitcoin's quantum defenses and the gaps it found", "url": "https://www.coindesk.com/tech/2026/12/23/anthropic-s-claude-flags-gaps-in-bitcoin-s-plan-to-guard-against-quantum-computers", "pubDate": "Wed, 23 Dec 2026 06:43:02 +0000", "summary": "The review says wallets could sidestep the proposed protection."}
+  ]
+}
