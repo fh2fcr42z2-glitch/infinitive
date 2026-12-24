@@ -1,1 +1,22 @@
-PLACEHOLDER
+{
+  "asof": "2026-12-24T02:03:11Z",
+  "stamp": "NEWS HUB. Headlines only. Not a ticket. DO NOT BUY from a headline.",
+  "feeds": [
+    {"name": "CoinTelegraph", "url": "https://cointelegraph.com/rss"},
+    {"name": "Decrypt", "url": "https://decrypt.co/feed"},
+    {"name": "The Block", "url": "https://www.theblock.co/rss.xml"},
+    {"name": "CryptoSlate", "url": "https://cryptoslate.com/feed/"},
+    {"name": "Bitcoin Magazine", "url": "https://bitcoinmagazine.com/.rss/full/"},
+    {"name": "CoinDesk", "url": "https://www.coindesk.com/arc/outboundfeeds/rss"},
+    {"name": "Rekt", "url": "https://rekt.news"}
+  ],
+  "items": [
+    {"source": "CoinTelegraph", "title": "Evernode to shut down and relaunch after hack, warns against buying EVR", "url": "https://cointelegraph.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound", "pubDate": "Thu, 24 Dec 2026 01:28:26 +0000", "summary": "Evernode said its smart contracts lack an emergency pause function, forcing them to have to shut the network down."},
+    {"source": "CoinTelegraph", "title": "Bitcoin trades near $47K as US inflation fuels rate hike expectations", "url": "https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound", "pubDate": "Wed, 23 Dec 2026 17:40:18 +0000", "summary": "Traders are pricing in an 85% chance of a January rate hike, while US spot Bitcoin ETF net outflows have reached $2 billion in December."},
+    {"source": "Decrypt", "title": "The Year in Ethereum 2026: A Smaller 'Ship of Theseus' Races Quantum and AI Threats", "url": "https://decrypt.co/385622/the-year-in-ethereum-2026-a-smaller-ship-of-theseus-races-quantum-and-ai-threats", "pubDate": "Wed, 23 Dec 2026 21:01:03 +0000", "summary": "Ethereum's developers spent 2026 planning to rebuild almost the entire protocol, as quantum computing and AI jumped up the threat list."},
+    {"source": "Decrypt", "title": "The Year in Bitcoin 2026: War and Cryptography Threats Scare Investors", "url": "https://decrypt.co/385031/the-year-in-bitcoin-2026-war-and-cryptography-threats-scare-investors", "pubDate": "Wed, 23 Dec 2026 20:01:02 +0000", "summary": "Bitcoin tumbled over the course of the year after war, rising rates, and AI-driven cryptography fears rattled investors."},
+    {"source": "The Block", "title": "Crypto inflows to sanctioned entities fell 32% to nearly $60 billion in 2026: TRM Labs", "url": "https://www.theblock.co/news/regulation/2026-12-23-crypto-inflows-to-sanctioned-entities-fell-32-to-nearly-60-billion-in-2026-trm-labs-456655", "pubDate": "Wed, 23 Dec 2026 21:12:47 +0000", "summary": "Crypto sanctions hit record levels in 2026 as illicit financial networks are starting to overlap."},
+    {"source": "CryptoSlate", "title": "Drift hack lawsuit tests whether Circle had a legal duty to freeze stolen funds", "url": "https://cryptoslate.com/drift-hack-lawsuit-tests-whether-circle-had-a-legal-duty-to-freeze-stolen-funds/", "pubDate": "Thu, 24 Dec 2026 01:00:50 +0000", "summary": "A federal judge kept Drift users suit alive and asked Massachusetts highest court when crypto firms may owe a duty to third parties."},
+    {"source": "CoinDesk", "title": "Live updates: Bitcoin slips back to $47,000 as inflation data points to more rate hikes", "url": "https://www.coindesk.com/tech/2026/12/23/live-updates-bitcoin-trading-near-usd47-000-ahead-of-key-inflation-data", "pubDate": "Wed, 23 Dec 2026 12:56:21 +0000", "summary": "Crypto was giving back some of its Tuesday gains as the Fed remains on track to further tighten monetary policy in early 2027."}
+  ]
+}
