@@ -1,1 +1,288 @@
-PLACEHOLDER_TO_BE_REPLACED
+{
+  "asof": "2026-12-24T20:02:33Z",
+  "stamp": "NEWS HUB. Headlines only. Not a ticket. DO NOT BUY from a headline.",
+  "feeds": [
+    {
+      "name": "CoinTelegraph",
+      "url": "https://cointelegraph.com/rss"
+    },
+    {
+      "name": "Decrypt",
+      "url": "https://decrypt.co/feed"
+    },
+    {
+      "name": "The Block",
+      "url": "https://www.theblock.co/rss.xml"
+    },
+    {
+      "name": "CryptoSlate",
+      "url": "https://cryptoslate.com/feed/"
+    },
+    {
+      "name": "Bitcoin Magazine",
+      "url": "https://bitcoinmagazine.com/.rss/full/"
+    },
+    {
+      "name": "CoinDesk",
+      "url": "https://www.coindesk.com/arc/outboundfeeds/rss"
+    },
+    {
+      "name": "Rekt",
+      "url": "https://rekt.news"
+    }
+  ],
+  "items": [
+    {
+      "source": "CoinTelegraph",
+      "title": "AI advances put banks' quantum security plans on a 2027 fast track: Danny Ryan",
+      "url": "https://cointelegraph.com/magazine/ai-advances-banks-quantum-security-plans-2027-fast-track-danny-ryan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Thu, 24 Dec 2026 18:00:00 +0000",
+      "summary": "AI advances are pushing banks to upgrade their security systems years earlier than expected, according to Etherealize co-founder Danny Ryan."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Butter Network urges users to revoke token approvals as exploit losses top $3 million",
+      "url": "https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Thu, 24 Dec 2026 17:31:54 +0000",
+      "summary": "A smart contract exploit involving Butter Network has drained an estimated $3.2 million from crypto wallets."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
+      "url": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Thu, 24 Dec 2026 16:26:00 +0000",
+      "summary": "Bitcoin climbed as geopolitical tensions eased, but lower trading activity over Christmas and weak ETF demand could put its recovery at risk."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Here's what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Thu, 24 Dec 2026 13:25:01 +0000",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Russia's largest bank Sberbank rolls out crypto trading",
+      "url": "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Thu, 24 Dec 2026 12:24:16 +0000",
+      "summary": "Sberbank has launched Bitcoin and Ether trading in its banking app, after receiving more than 40,000 crypto wallet applications since early December."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "US Treasury finalizes rules for state oversight of stablecoins",
+      "url": "https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Thu, 24 Dec 2026 10:56:22 +0000",
+      "summary": "Eligible state-licensed stablecoin issuers can continue operating for up to 12 months while federal regulators review state regulatory frameworks."
+    },
+    {
+      "source": "Decrypt",
+      "title": "The Best AI Large Language Models of 2026",
+      "url": "https://decrypt.co/385403/best-ai-large-language-models-2026",
+      "pubDate": "Thu, 24 Dec 2026 18:01:03 +0000",
+      "summary": "From building apps with natural language to writing fiction and running autonomous agents, these are our favorite AI models of 2026, including affordable and uncensored alternatives to the industry gi"
+    },
+    {
+      "source": "Decrypt",
+      "title": "Decrypt's Top 10 WTF Moments in Crypto and Tech 2026",
+      "url": "https://decrypt.co/385282/top-10-wtf-moments-crypto-tech-2026",
+      "pubDate": "Thu, 24 Dec 2026 16:01:02 +0000",
+      "summary": "From an international affair scandal that shook Wall Street to AI agents finding religion and a $43 billion Bitcoin giveaway, 2026 was anything but a normal year in tech."
+    },
+    {
+      "source": "Decrypt",
+      "title": "The Year in Solana 2026: Faster Than Ever, Despite a Brutal Market",
+      "url": "https://decrypt.co/385516/year-in-solana-2026-faster-than-ever-brutal-market",
+      "pubDate": "Thu, 24 Dec 2026 14:01:03 +0000",
+      "summary": "Solana shipped the biggest upgrade in its history and won over Western Union, but SOL couldn't escape the market's slide."
+    },
+    {
+      "source": "Decrypt",
+      "title": "The Year in Ethereum 2026: A Smaller 'Ship of Theseus' Races Quantum and AI Threats",
+      "url": "https://decrypt.co/385622/the-year-in-ethereum-2026-a-smaller-ship-of-theseus-races-quantum-and-ai-threats",
+      "pubDate": "Wed, 23 Dec 2026 21:01:03 +0000",
+      "summary": "Ethereum's developers spent 2026 planning to rebuild almost the entire protocol, as quantum computing and AI jumped up the threat list."
+    },
+    {
+      "source": "Decrypt",
+      "title": "The Year in Bitcoin 2026: War and Cryptography Threats Scare Investors",
+      "url": "https://decrypt.co/385031/the-year-in-bitcoin-2026-war-and-cryptography-threats-scare-investors",
+      "pubDate": "Wed, 23 Dec 2026 20:01:02 +0000",
+      "summary": "Bitcoin tumbled over the course of the year after war, rising rates, and AI-driven cryptography fears rattled investors."
+    },
+    {
+      "source": "Decrypt",
+      "title": "From Screen Price to Wallet: How a Tokenized Stock Swap Actually Works",
+      "url": "https://decrypt.co/385634/from-screen-price-to-wallet-how-a-tokenized-stock-swap-actually-works",
+      "pubDate": "Wed, 23 Dec 2026 14:34:13 +0000",
+      "summary": "A tokenized stock's swap quote can differ from the share price on screen. Here's why-and how it works, from issuer to solver to wallet."
+    },
+    {
+      "source": "The Block",
+      "title": "The year in data: 5 charts that show how crypto changed in 2026",
+      "url": "https://www.theblock.co/news/markets/2026-12-24-the-year-in-data-5-charts-that-show-how-crypto-changed-in-2026-447672",
+      "pubDate": "Thu, 24 Dec 2026 20:01:02 +0000",
+      "summary": "Tracking crypto's biggest shifts, from ETF withdrawals and stalled stablecoin growth to prediction market records and corporate treasuries."
+    },
+    {
+      "source": "The Block",
+      "title": "XRP and SOL dominate altcoin ETF flows in 2026 as ZEC, HYPE emerge as new contenders",
+      "url": "https://www.theblock.co/news/markets/2026-12-24-xrp-sol-dominate-altcoin-etf-flows-2026-zec-hype-emerge-new-contenders-448117",
+      "pubDate": "Thu, 24 Dec 2026 17:01:02 +0000",
+      "summary": "Newer altcoin ETFs are showing strong investor demand despite their shorter trading histories."
+    },
+    {
+      "source": "The Block",
+      "title": "One Token Is a Third of Tokenized Commodities",
+      "url": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-24-one-token-third-of-tokenized-commodities-456598",
+      "pubDate": "Thu, 24 Dec 2026 17:00:00 +0000",
+      "summary": "One Share, Two Formats SEC staff opened a path last week for the same security to exist as both a traditional share and a token, with investors free to switch between the two. The first letter came on"
+    },
+    {
+      "source": "The Block",
+      "title": "Asia's crypto regulation enters new phase of maturity in 2026 as stablecoins take center stage",
+      "url": "https://www.theblock.co/news/regulation/2026-12-24-asias-crypto-regulation-enters-new-phase-of-maturity-in-2026-as-stablecoins-take-center-stage-455121",
+      "pubDate": "Thu, 24 Dec 2026 14:01:02 +0000",
+      "summary": "Regulatory progress in major Asian markets helped pave the way for broader institutional adoption, experts said."
+    },
+    {
+      "source": "The Block",
+      "title": "Ondo Finance and Mizuho affiliate to explore tokenization of Japanese ETFs",
+      "url": "https://www.theblock.co/news/business/2026-12-24-ondo-finance-mizuho-mou-456681",
+      "pubDate": "Thu, 24 Dec 2026 08:25:11 +0000",
+      "summary": "In July, Ondo and SBI Holdings announced a strategic partnership to tokenize Japanese equities through Ondo Global Markets"
+    },
+    {
+      "source": "The Block",
+      "title": "From CZ to Crypto Mom: 10 standout interviews from The Block in 2026",
+      "url": "https://www.theblock.co/news/business/2026-12-23-cz-to-crypto-mom-10-standout-interviews-from-the-block-2026-456017",
+      "pubDate": "Wed, 23 Dec 2026 23:31:02 +0000",
+      "summary": "From post-quantum security and crypto regulation to prediction markets, institutional adoption and Bitcoin's future, here are 10 standout interviews from the past year."
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "XRP ETF split could cash out investors with fewer than 10 shares",
+      "url": "https://cryptoslate.com/xrp-etf-split-could-cash-out-investors-with-fewer-than-10-shares/",
+      "pubDate": "Thu, 24 Dec 2026 19:00:37 +0000",
+      "summary": "XRPI will redeem fractional shares after a 1-for-10 reverse split, with brokers handling the proceeds for their customers. Read the full story on CryptoSlateUnderstand the crypto stories that matter a"
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "Ethereum added nearly 1 million ETH. How much did that dilute holders?",
+      "url": "https://cryptoslate.com/ethereum-added-nearly-1-million-eth-how-much-did-that-dilute-holders/",
+      "pubDate": "Thu, 24 Dec 2026 18:00:31 +0000",
+      "summary": "Through Dec. 23, a wallet with an unchanged balance saw its share of total ETH supply shrink by just 0.81%. Read the full story on CryptoSlateUnderstand the crypto stories that matter and what to watc"
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "Evernode plans to shut down after hack and warns against buying EVR",
+      "url": "https://cryptoslate.com/evernode-plans-to-shut-down-after-hack-and-warns-against-buying-evr/",
+      "pubDate": "Thu, 24 Dec 2026 17:00:00 +0000",
+      "summary": "Evernode says changing its contracts takes more than five days, and fewer voters could help an attacker divert remaining EVR. Read the full story on CryptoSlateUnderstand the crypto stories that matte"
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "UK Bitcoin holders could face trading and withdrawal delays after Dec. 31",
+      "url": "https://cryptoslate.com/uk-bitcoin-holders-could-face-trading-and-withdrawal-delays-after-dec-31/",
+      "pubDate": "Thu, 24 Dec 2026 16:00:43 +0000",
+      "summary": "A missing declaration could delay a sale or withdrawal, but some longtime customers may already have supplied everything their exchange needs. Read the full story on CryptoSlateUnderstand the crypto s"
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "Bitcoin miners could earn nearly 6% more BTC on the same power bill",
+      "url": "https://cryptoslate.com/bitcoin-miners-could-earn-nearly-6-more-btc-on-the-same-power-bill/",
+      "pubDate": "Thu, 24 Dec 2026 14:40:34 +0000",
+      "summary": "A second difficulty cut around Dec. 26 would give miners a better chance of winning the fixed 3.125 BTC subsidy. Read the full story on CryptoSlateUnderstand the crypto stories that matter and what to"
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "Entities blacklisted in 2026 received near $26 billion in crypto after sanctions took effect",
+      "url": "https://cryptoslate.com/entities-blacklisted-in-2026-received-an-estimated-26-5-billion-in-crypto-after-sanctions-took-effect/",
+      "pubDate": "Thu, 24 Dec 2026 13:40:16 +0000",
+      "summary": "CryptoSlate's estimate uses TRM Labs data through Dec. 15 and excludes the ruble-backed stablecoin A7A5. Read the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch n"
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "Shawn Owen: Next Fed Print \"Inevitable\" - Bitcoin Investing Outlook 2027",
+      "url": "https://bitcoinmagazine.com/videos/shawn-owen-next-fed-print-inevitable-bitcoin-investing-outlook-2027",
+      "pubDate": "Thu, 24 Dec 2026 17:30:07 +0000",
+      "summary": "\u25b6Bitcoin Magazine Shawn Owen: Next Fed Print \"Inevitable\" - Bitcoin Investing Outlook 2027 SALT Lending co-founder and CEO Shawn Owen shares his 2027 outlook for Bitcoin investors after a volatile yea"
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "Allen Helm: Bitcoin Treasury Company 2027 Outlook | MSTR, ASST, MTPLF",
+      "url": "https://bitcoinmagazine.com/videos/allen-helm-bitcoin-treasury-company-2027-outlook-mstr-asst-mtplf",
+      "pubDate": "Wed, 23 Dec 2026 23:15:20 +0000",
+      "summary": "\u25b6Bitcoin Magazine Allen Helm: Bitcoin Treasury Company 2027 Outlook | MSTR, ASST, MTPLF Bitcoin for Corporations director of business development Allen Helm shares his 2027 outlook for Bitcoin treasur"
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "Tether's USDT Launches on the Bitcoin Network | Viktor Ihnatiuk, UTEXO",
+      "url": "https://bitcoinmagazine.com/videos/tethers-usdt-launches-on-the-bitcoin-network-viktor-ihnatiuk-utexo",
+      "pubDate": "Wed, 23 Dec 2026 22:15:30 +0000",
+      "summary": "\u25b6Bitcoin Magazine Tether's USDT Launches on the Bitcoin Network | Viktor Ihnatiuk, UTEXO UTEXO co-founder Viktor Ihnatiuk joins BMTV on the day of the first mainnet issuance of Tether's USDT on the Bi"
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "T. Rowe Price's Blue Macellari: Fed Pivot & Quantum Upgrade Prime Bitcoin for a 2027 Rebound",
+      "url": "https://bitcoinmagazine.com/videos/t-rowe-prices-blue-macellari-fed-pivot-quantum-upgrade-prime-bitcoin-for-a-2027-rebound",
+      "pubDate": "Wed, 23 Dec 2026 21:25:11 +0000",
+      "summary": "\u25b6Bitcoin Magazine T. Rowe Price's Blue Macellari: Fed Pivot & Quantum Upgrade Prime Bitcoin for a 2027 Rebound T. This post T. Rowe Price's Blue Macellari: Fed Pivot & Quantum Upgrade Prime Bitcoin fo"
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "Morgan Stanley Strategist Says Bitcoin Is 'Somewhat Behind' on Quantum Prep, but AI and Quantum Risks Don't Invalidate Digital Assets",
+      "url": "https://bitcoinmagazine.com/news/morgan-stanley-strategist-says-bitcoin",
+      "pubDate": "Wed, 23 Dec 2026 17:15:00 +0000",
+      "summary": "Bitcoin Magazine Morgan Stanley Strategist Says Bitcoin Is 'Somewhat Behind' on Quantum Prep, but AI and Quantum Risks Don't Invalidate Digital Assets Morgan Stanley global digital asset strategist Fe"
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "Bitcoin Price Surrenders Part of Tuesday's Rally Past $48,000 After Hot November PCE Report",
+      "url": "https://bitcoinmagazine.com/markets/bitcoin-price-surrenders-part-of-tuesdays-rally-past-48000-after-hot-november-pce-report",
+      "pubDate": "Wed, 23 Dec 2026 16:46:36 +0000",
+      "summary": "Bitcoin Magazine Bitcoin Price Surrenders Part of Tuesday's Rally Past $48,000 After Hot November PCE Report The bitcoin price fell to a low of $46,073 on Wednesday after November PCE inflation topped"
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Live updates: Bitcoin makes Christmas push for $50,000",
+      "url": "https://www.coindesk.com/tech/2026/12/24/live-updates-bitcoin-makes-christmas-push-for-usd50-000",
+      "pubDate": "Thu, 24 Dec 2026 13:17:43 +0000",
+      "summary": "Bitmine Chairman Tom Lee got grilled over his $188 million pay package after his company has, to date, lost about $11 billion on its ether bet."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Bitcoin coils in a 'tight triangle' after its plunge from $60,000. Here's what happens next",
+      "url": "https://www.coindesk.com/markets/2026/12/24/bitcoin-coils-in-a-tight-triangle-after-its-plunge-from-usd60-000-here-s-what-happens-next",
+      "pubDate": "Thu, 24 Dec 2026 07:41:12 +0000",
+      "summary": "Buyers and sellers are locked in a standoff, and a break either way could set bitcoin's next big move, with bears holding a slight edge."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Experimental crypto projects are ditching decimals to let miners train AI",
+      "url": "https://www.coindesk.com/markets/2026/12/24/experimental-crypto-projects-are-ditching-decimals-to-let-miners-train-ai",
+      "pubDate": "Thu, 24 Dec 2026 06:12:18 +0000",
+      "summary": "Experimental projects on Bitcointalk, Shbeeb Coin and NeuralBlock, are using pure whole-number math to turn AI training into proof-of-work mining."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "A proposed bitcoin quantum fix could take more than 1% of small balances in fees",
+      "url": "https://www.coindesk.com/tech/2026/12/24/a-proposed-bitcoin-quantum-fix-could-take-more-than-1-of-small-balances-in-fees",
+      "pubDate": "Thu, 24 Dec 2026 05:59:43 +0000",
+      "summary": "One proposed signing method would cost about $1.40 to spend each separate chunk of bitcoin under the analysis's assumptions, disproportionately affecting smaller amounts."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "SOL Strategies has sold 35% of its Solana tokens since September to keep its lenders paid",
+      "url": "https://www.coindesk.com/markets/2026/12/24/sol-strategies-has-sold-35-of-its-solana-tokens-since-september-to-keep-its-lenders-paid",
+      "pubDate": "Thu, 24 Dec 2026 05:28:15 +0000",
+      "summary": "The Nasdaq-listed Solana treasury firm posted a C$102 million annual loss and said its working capital is not enough on its own. It now holds about 302,000 SOL, down from 464,635 at the end of Septemb"
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Live updates: Bitcoin slips back to $47,000 as inflation data points to more rate hikes",
+      "url": "https://www.coindesk.com/tech/2026/12/23/live-updates-bitcoin-trading-near-usd47-000-ahead-of-key-inflation-data",
+      "pubDate": "Wed, 23 Dec 2026 12:56:21 +0000",
+      "summary": "Crypto was giving back some of its Tuesday gains as the Fed remains on track to further tighten monetary policy in early 2027."
+    }
+  ]
+}
