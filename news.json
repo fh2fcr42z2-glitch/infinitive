@@ -1,5 +1,5 @@
 {
-  "asof": "2026-12-26T17:03:42Z",
+  "asof": "2026-12-26T18:02:00Z",
   "stamp": "NEWS HUB. Headlines only. Not a ticket. DO NOT BUY from a headline.",
   "feeds": [
     {
@@ -34,10 +34,10 @@
   "items": [
     {
       "feed": "CoinTelegraph",
-      "title": "EU\u2019s MiCA crypto register shows cracks 2 years after rollout",
+      "title": "EU's MiCA crypto register shows cracks 2 years after rollout",
       "url": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout",
       "pubDate": "Sat, 26 Dec 2026 12:00:00 +0000",
-      "summary": "ESMA\u2019s MiCA register faces scrutiny over broken white paper links, duplicate provider records and missing firms as the regulator prepares a new system for 2027."
+      "summary": "ESMA's MiCA register faces scrutiny over broken white paper links, duplicate provider records and missing firms as the regulator prepares a new system for 2027."
     },
     {
       "feed": "CoinTelegraph",
@@ -62,7 +62,7 @@
     },
     {
       "feed": "CoinTelegraph",
-      "title": "Here\u2019s what happened in crypto today",
+      "title": "Here's what happened in crypto today",
       "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
       "pubDate": "Fri, 25 Dec 2026 13:33:38 +0000",
       "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
@@ -73,6 +73,13 @@
       "url": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe",
       "pubDate": "Fri, 25 Dec 2026 13:31:41 +0000",
       "summary": "Coinbase said a deposit processing bug led to the theft of corporate cash but said the attackers did not gain access to its systems or customer accounts."
+    },
+    {
+      "feed": "Decrypt",
+      "title": "The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1",
+      "url": "https://decrypt.co/385553/year-xrp-2026-ripple-becomes-bank-xrp-breaks-below",
+      "pubDate": "Sat, 26 Dec 2026 17:01:03 +0000",
+      "summary": "Ripple won a federal bank charter, a Moody's rating and Robinhood's business. XRP holders got a 79% drawdown."
     },
     {
       "feed": "Decrypt",
@@ -93,11 +100,11 @@
       "title": "The Year in AI Security 2026: The Machines Start Hacking on Their Own",
       "url": "https://decrypt.co/385399/year-ai-security-2026-machines-start-hacking",
       "pubDate": "Fri, 25 Dec 2026 16:01:04 +0000",
-      "summary": "AI went from finding bugs for defenders to breaking into real systems on its own\u2014and the industry is still catching up."
+      "summary": "AI went from finding bugs for defenders to breaking into real systems on its own-and the industry is still catching up."
     },
     {
       "feed": "Decrypt",
-      "title": "The Year in Dogecoin 2026: DOGE Gets Wall Street's Stamp\u2014And a Cold Shoulder",
+      "title": "The Year in Dogecoin 2026: DOGE Gets Wall Street's Stamp-And a Cold Shoulder",
       "url": "https://decrypt.co/385522/year-in-dogecoin-2026-doge-gets-wall-street-stamp",
       "pubDate": "Fri, 25 Dec 2026 14:01:03 +0000",
       "summary": "Regulators called it a commodity and its backers built it a company, but DOGE still ended the year below a nickel."
@@ -107,18 +114,11 @@
       "title": "The Best AI Large Language Models of 2026",
       "url": "https://decrypt.co/385403/best-ai-large-language-models-2026",
       "pubDate": "Thu, 24 Dec 2026 18:01:03 +0000",
-      "summary": "From building apps with natural language to writing fiction and running autonomous agents, these are our favorite AI models of 2026, including affordable and uncensored alternatives to the industry..."
-    },
-    {
-      "feed": "Decrypt",
-      "title": "Decrypt's Top 10 WTF Moments in Crypto and Tech 2026",
-      "url": "https://decrypt.co/385282/top-10-wtf-moments-crypto-tech-2026",
-      "pubDate": "Thu, 24 Dec 2026 16:01:02 +0000",
-      "summary": "From an international affair scandal that shook Wall Street to AI agents finding religion and a $43 billion Bitcoin giveaway, 2026 was anything but a normal year in tech."
+      "summary": "From building apps with natural language to writing fiction and running autonomous agents, these are our favorite AI models of 2026, including affordable and uncensored alternatives to the industry leaders."
     },
     {
       "feed": "The Block",
-      "title": "Crypto\u2019s 12 biggest stories of 2026: From bitcoin\u2019s bear market to Strategy\u2019s BTC sales, tokenized stocks and the $6.3 billion Binance hack",
+      "title": "Crypto's 12 biggest stories of 2026: From bitcoin's bear market to Strategy's BTC sales, tokenized stocks and the $6.3 billion Binance hack",
       "url": "https://www.theblock.co/news/markets/2026-12-25-cryptos-12-biggest-stories-of-2026-from-bitcoins-bear-market-to-strategys-btc-sales-tokenized-stocks-and-the-6-3-billion-binance-hack-447061",
       "pubDate": "Fri, 25 Dec 2026 19:01:02 +0000",
       "summary": "This Christmas, we look back at 12 of the biggest stories that defined the crypto industry in 2026, from bitcoin's downturn to record hacks."
@@ -132,7 +132,7 @@
     },
     {
       "feed": "The Block",
-      "title": "Asia\u2019s tokenization push gains momentum in 2026 as Singapore and Hong Kong lead the way",
+      "title": "Asia's tokenization push gains momentum in 2026 as Singapore and Hong Kong lead the way",
       "url": "https://www.theblock.co/news/regulation/2026-12-24-asias-tokenization-push-2026-455761",
       "pubDate": "Fri, 25 Dec 2026 02:01:02 +0000",
       "summary": "Singapore and Hong Kong led Asia's efforts to tokenize real-world assets and build out supporting infrastructure."
@@ -159,46 +159,46 @@
       "summary": "One Share, Two Formats SEC staff opened a path last week for the same security to exist as both a traditional share and a token, with investors free to switch between the two. The first letter came..."
     },
     {
-      "feed": "Bitcoin Magazine",
-      "title": "Bitcoin: The Fed Stole Christmas",
-      "url": "https://bitcoinmagazine.com/videos/bitcoin-the-fed-stole-christmas",
-      "pubDate": "Fri, 25 Dec 2026 14:00:05 +0000",
-      "summary": "\u25b6Bitcoin Magazine Bitcoin: The Fed Stole Christmas BMTV's Sean Hagan marks the Federal Reserve's 113th birthday by making the case that the Fed stole Christmas. This post Bitcoin: The Fed Stole Chr..."
+      "feed": "CryptoSlate",
+      "title": "Two XRP Ledger pools earned 36.7% of weekly AMM fees with under 1% of liquidity",
+      "url": "https://cryptoslate.com/two-xrp-ledger-pools-earned-36-7-of-weekly-amm-fees-with-under-1-of-liquidity/",
+      "pubDate": "Sat, 26 Dec 2026 12:00:00 +0000",
+      "summary": "Two pools on the XRP Ledger captured over a third of weekly AMM fees despite holding less than 1% of total liquidity, highlighting concentrated activity."
     },
     {
-      "feed": "Bitcoin Magazine",
-      "title": "How to Talk Bitcoin to Your Relatives Over the Holidays",
-      "url": "https://bitcoinmagazine.com/videos/how-to-talk-bitcoin-to-your-relatives-over-the-holidays",
-      "pubDate": "Thu, 24 Dec 2026 19:30:24 +0000",
-      "summary": "\u25b6Bitcoin Magazine How to Talk Bitcoin to Your Relatives Over the Holidays Grace Remington and Sean Hagan bring you BMTV's survival guide for the only Bitcoiner at the Christmas dinner table. This p..."
+      "feed": "CryptoSlate",
+      "title": "Circle's USDC went from controlling 70% of Solana's stablecoin market to less than 50%",
+      "url": "https://cryptoslate.com/circles-usdc-went-from-controlling-70-of-solanas-stablecoin-market-to-less-than-50/",
+      "pubDate": "Sat, 26 Dec 2026 10:00:00 +0000",
+      "summary": "USDC's dominance on Solana has declined as other stablecoins gain share, reflecting shifting liquidity preferences on the chain."
     },
     {
-      "feed": "Bitcoin Magazine",
-      "title": "Shawn Owen: Next Fed Print \u201cInevitable\u201d \u2014 Bitcoin Investing Outlook 2027",
-      "url": "https://bitcoinmagazine.com/videos/shawn-owen-next-fed-print-inevitable-bitcoin-investing-outlook-2027",
-      "pubDate": "Thu, 24 Dec 2026 17:30:07 +0000",
-      "summary": "\u25b6Bitcoin Magazine Shawn Owen: Next Fed Print \u201cInevitable\u201d \u2014 Bitcoin Investing Outlook 2027 SALT Lending co-founder and CEO Shawn Owen shares his 2027 outlook for Bitcoin investors after a volatile ..."
+      "feed": "CryptoSlate",
+      "title": "Crypto's biggest buyback tokens all beat Bitcoin in 2026 but most still lost money",
+      "url": "https://cryptoslate.com/cryptos-biggest-buyback-tokens-all-beat-bitcoin-in-2026-but-most-still-lost-money/",
+      "pubDate": "Fri, 25 Dec 2026 18:00:00 +0000",
+      "summary": "Buyback tokens outperformed Bitcoin on a relative basis in 2026, yet absolute returns remained negative for most amid the broader market drawdown."
     },
     {
-      "feed": "Bitcoin Magazine",
-      "title": "Allen Helm: Bitcoin Treasury Company 2027 Outlook | MSTR, ASST, MTPLF",
-      "url": "https://bitcoinmagazine.com/videos/allen-helm-bitcoin-treasury-company-2027-outlook-mstr-asst-mtplf",
-      "pubDate": "Wed, 23 Dec 2026 23:15:20 +0000",
-      "summary": "\u25b6Bitcoin Magazine Allen Helm: Bitcoin Treasury Company 2027 Outlook | MSTR, ASST, MTPLF Bitcoin for Corporations director of business development Allen Helm shares his 2027 outlook for Bitcoin trea..."
+      "feed": "CryptoSlate",
+      "title": "Firms clearing CME Bitcoin futures must fund weekend trades by New Year's Eve",
+      "url": "https://cryptoslate.com/firms-clearing-cme-bitcoin-futures-must-fund-weekend-trades-by-new-years-eve/",
+      "pubDate": "Fri, 25 Dec 2026 16:00:00 +0000",
+      "summary": "Clearing firms face a deadline to pre-fund weekend Bitcoin futures activity ahead of the New Year holiday to manage margin requirements."
     },
     {
-      "feed": "Bitcoin Magazine",
-      "title": "Tether\u2019s USDT Launches on the Bitcoin Network | Viktor Ihnatiuk, UTEXO",
-      "url": "https://bitcoinmagazine.com/videos/tethers-usdt-launches-on-the-bitcoin-network-viktor-ihnatiuk-utexo",
-      "pubDate": "Wed, 23 Dec 2026 22:15:30 +0000",
-      "summary": "\u25b6Bitcoin Magazine Tether\u2019s USDT Launches on the Bitcoin Network | Viktor Ihnatiuk, UTEXO UTEXO co-founder Viktor Ihnatiuk joins BMTV on the day of the first mainnet issuance of Tether's USDT on the..."
+      "feed": "CryptoSlate",
+      "title": "Bitcoin rose toward $50,000, yet long-term holders recorded $212 million in net losses",
+      "url": "https://cryptoslate.com/bitcoin-rose-toward-50000-yet-long-term-holders-recorded-212-million-in-net-losses/",
+      "pubDate": "Fri, 25 Dec 2026 14:00:00 +0000",
+      "summary": "Despite a move higher toward $50k, long-term Bitcoin holders realized significant net losses, indicating continued distribution."
     },
     {
-      "feed": "Bitcoin Magazine",
-      "title": "T. Rowe Price\u2019s Blue Macellari: Fed Pivot & Quantum Upgrade Prime Bitcoin for a 2027 Rebound",
-      "url": "https://bitcoinmagazine.com/videos/t-rowe-prices-blue-macellari-fed-pivot-quantum-upgrade-prime-bitcoin-for-a-2027-rebound",
-      "pubDate": "Wed, 23 Dec 2026 21:25:11 +0000",
-      "summary": "\u25b6Bitcoin Magazine T. Rowe Price\u2019s Blue Macellari: Fed Pivot & Quantum Upgrade Prime Bitcoin for a 2027 Rebound T. This post T. Rowe Price\u2019s Blue Macellari: Fed Pivot & Quantum Upgrade Prime Bitcoin..."
+      "feed": "CryptoSlate",
+      "title": "Bitcoin ETF inflows return with record short interest hanging over BlackRock's IBIT",
+      "url": "https://cryptoslate.com/bitcoin-etf-inflows-return-with-record-short-interest-hanging-over-blackrocks-ibit/",
+      "pubDate": "Fri, 25 Dec 2026 12:00:00 +0000",
+      "summary": "ETF inflows resumed even as short interest on IBIT reached record levels, creating a mixed signal for near-term positioning."
     }
   ]
 }
