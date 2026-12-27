@@ -1,1 +1,204 @@
-{"asof":"2026-12-26T23:02:00Z","stamp":"NEWS HUB. Headlines only. Not a ticket. DO NOT BUY from a headline.","feeds":[{"name":"CoinTelegraph","url":"https://cointelegraph.com/rss"},{"name":"Decrypt","url":"https://decrypt.co/feed"},{"name":"The Block","url":"https://www.theblock.co/rss.xml"},{"name":"CryptoSlate","url":"https://cryptoslate.com/feed/"},{"name":"Bitcoin Magazine","url":"https://bitcoinmagazine.com/.rss/full/"},{"name":"CoinDesk","url":"https://www.coindesk.com/arc/outboundfeeds/rss"},{"name":"Rekt","url":"https://rekt.news"}],"items":[{"feed":"CoinTelegraph","title":"Lido operator Launchnodes to exit Ethereum validators following security breach","url":"https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach","pubDate":"Fri, 25 Dec 2026 21:50:46 +0000","summary":"Validators holding significant Ether stopped duties before disclosure."},{"feed":"TheBlock","title":"Coinbase loses $86 million to Christmas Day hack: onchain data","url":"https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852","pubDate":"Sat, 26 Dec 2026 18:12:39 +0000","summary":"Deposit processing bug exploited; customer funds unaffected per company."},{"feed":"TheBlock","title":"North Korean hackers breached two Binance executives computers before $6.3 billion theft","url":"https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856","pubDate":"Sat, 26 Dec 2026 19:09:56 +0000","summary":"Access to sensitive data from multiple crypto firms."}]}
+{
+  "asof": "2026-12-27T00:03:39Z",
+  "stamp": "NEWS HUB. Headlines only. Not a ticket. DO NOT BUY from a headline.",
+  "feeds": [
+    {
+      "name": "CoinTelegraph",
+      "url": "https://cointelegraph.com/rss"
+    },
+    {
+      "name": "Decrypt",
+      "url": "https://decrypt.co/feed"
+    },
+    {
+      "name": "The Block",
+      "url": "https://www.theblock.co/rss.xml"
+    },
+    {
+      "name": "CryptoSlate",
+      "url": "https://cryptoslate.com/feed/"
+    },
+    {
+      "name": "Bitcoin Magazine",
+      "url": "https://bitcoinmagazine.com/.rss/full/"
+    },
+    {
+      "name": "CoinDesk",
+      "url": "https://www.coindesk.com/arc/outboundfeeds/rss"
+    },
+    {
+      "name": "Rekt",
+      "url": "https://rekt.news"
+    }
+  ],
+  "items": [
+    {
+      "feed": "CoinTelegraph",
+      "title": "US crypto regulation: The year in review and whats at stake in 2027",
+      "url": "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027",
+      "pubDate": "Sat, 26 Dec 2026 18:00:00 +0000",
+      "summary": "US regulators advanced rules for stablecoins, crypto custody and trading in 2026, but a shift in congressional power leaves the future of broader reforms uncert"
+    },
+    {
+      "feed": "CoinTelegraph",
+      "title": "EUs MiCA crypto register shows cracks 2 years after rollout",
+      "url": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout",
+      "pubDate": "Sat, 26 Dec 2026 12:00:00 +0000",
+      "summary": "ESMAs MiCA register faces scrutiny over broken white paper links, duplicate provider records and missing firms as the regulator prepares a new system for 2027."
+    },
+    {
+      "feed": "CoinTelegraph",
+      "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
+      "url": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach",
+      "pubDate": "Fri, 25 Dec 2026 21:50:46 +0000",
+      "summary": "An onchain analysis estimates that validators holding $289 million in Ether stopped performing their duties two days before Lido disclosed the breach."
+    },
+    {
+      "feed": "CoinTelegraph",
+      "title": "Bitcoin went mainstream, but can it stay revolutionary",
+      "url": "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary",
+      "pubDate": "Fri, 25 Dec 2026 18:00:00 +0000",
+      "summary": "As Wall Street embraces Bitcoin, its growing institutional adoption raises questions about its original promise of financial freedom, individual sovereignty and"
+    },
+    {
+      "feed": "CoinTelegraph",
+      "title": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
+      "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in",
+      "pubDate": "Fri, 25 Dec 2026 16:04:58 +0000",
+      "summary": "Historical market patterns suggest Bitcoin remains vulnerable to fresh lows in the three months following a major sell-off."
+    },
+    {
+      "feed": "CoinTelegraph",
+      "title": "Heres what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
+      "pubDate": "Fri, 25 Dec 2026 13:33:38 +0000",
+      "summary": "Need to know what happened in crypto today Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regula"
+    },
+    {
+      "feed": "Decrypt",
+      "title": "The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1",
+      "url": "https://decrypt.co/385553/year-xrp-2026-ripple-becomes-bank-xrp-breaks-below",
+      "pubDate": "Sat, 26 Dec 2026 17:01:03 +0000",
+      "summary": "Ripple won a federal bank charter, a Moody's rating and Robinhood's business. XRP holders got a 79% drawdown."
+    },
+    {
+      "feed": "Decrypt",
+      "title": "Every AI Tool You Need in 2027",
+      "url": "https://decrypt.co/385526/every-ai-tool-you-need-2027",
+      "pubDate": "Sat, 26 Dec 2026 15:01:03 +0000",
+      "summary": "From autonomous agents that learn your habits to software that runs AI models without an internet connection, these five tools could change how you work, create"
+    },
+    {
+      "feed": "Decrypt",
+      "title": "The 10 Most-Hyped Crypto Projects of 2026",
+      "url": "https://decrypt.co/385405/10-most-hyped-crypto-projects-2026",
+      "pubDate": "Fri, 25 Dec 2026 18:01:02 +0000",
+      "summary": "Crypto traders spent part of 2026 betting on oil, Wall Street got into prediction markets, and Robinhood built a blockchain for stocks that quickly became a pla"
+    },
+    {
+      "feed": "Decrypt",
+      "title": "The Year in AI Security 2026: The Machines Start Hacking on Their Own",
+      "url": "https://decrypt.co/385399/year-ai-security-2026-machines-start-hacking",
+      "pubDate": "Fri, 25 Dec 2026 16:01:04 +0000",
+      "summary": "AI went from finding bugs for defenders to breaking into real systems on its ownand the industry is still catching up."
+    },
+    {
+      "feed": "Decrypt",
+      "title": "The Year in Dogecoin 2026: DOGE Gets Wall Street's StampAnd a Cold Shoulder",
+      "url": "https://decrypt.co/385522/year-in-dogecoin-2026-doge-gets-wall-street-stamp",
+      "pubDate": "Fri, 25 Dec 2026 14:01:03 +0000",
+      "summary": "Regulators called it a commodity and its backers built it a company, but DOGE still ended the year below a nickel."
+    },
+    {
+      "feed": "Decrypt",
+      "title": "The Best AI Large Language Models of 2026",
+      "url": "https://decrypt.co/385403/best-ai-large-language-models-2026",
+      "pubDate": "Thu, 24 Dec 2026 18:01:03 +0000",
+      "summary": "From building apps with natural language to writing fiction and running autonomous agents, these are our favorite AI models of 2026, including affordable and un"
+    },
+    {
+      "feed": "TheBlock",
+      "title": "UAE spy sheikh gives up 49% stakes in Trump-backed World Liberty Financial and its proposed bank: reports",
+      "url": "https://www.theblock.co/news/business/2026-12-26-uae-spy-sheikh-gives-up-49-stakes-in-trump-backed-world-liberty-financial-and-its-proposed-bank-reports-457863",
+      "pubDate": "Sat, 26 Dec 2026 21:23:08 +0000",
+      "summary": "Democratic Sen. Richard Blumenthal, incoming chair of an investigatory Senate committee, called the donation a PR stunt on X."
+    },
+    {
+      "feed": "TheBlock",
+      "title": "North Korean hackers breached two Binance executives computers before separate group stole $6.3 billion: WSJ",
+      "url": "https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856",
+      "pubDate": "Sat, 26 Dec 2026 19:09:56 +0000",
+      "summary": "The hackers also accessed sensitive data from investors, founders, and staff of other crypto companies, including Tether."
+    },
+    {
+      "feed": "TheBlock",
+      "title": "Coinbase loses $86 million, more than last quarters operating income, to Christmas Day hack: onchain data",
+      "url": "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852",
+      "pubDate": "Sat, 26 Dec 2026 18:12:39 +0000",
+      "summary": "The withdrawals from Coinbase exhibited a peculiar pattern and may have been rehearsed days prior to the Christmas Day theft."
+    },
+    {
+      "feed": "TheBlock",
+      "title": "Cryptos 12 biggest stories of 2026: From bitcoins bear market to Strategys BTC sales, tokenized stocks and the $6.3 billion Binance hack",
+      "url": "https://www.theblock.co/news/markets/2026-12-25-cryptos-12-biggest-stories-of-2026-from-bitcoins-bear-market-to-strategys-btc-sales-tokenized-stocks-and-the-6-3-billion-binance-hack-447061",
+      "pubDate": "Fri, 25 Dec 2026 19:01:02 +0000",
+      "summary": "This Christmas, we look back at 12 of the biggest stories that defined the crypto industry in 2026, from bitcoin's downturn to record hacks."
+    },
+    {
+      "feed": "TheBlock",
+      "title": "Crypto DATs in 2026: A year of reckoning and changing business models",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-25-crypto-dats-in-2026-a-year-of-reckoning-and-changing-business-models-455765",
+      "pubDate": "Fri, 25 Dec 2026 15:01:03 +0000",
+      "summary": "Public companies added to their crypto positions in 2026, even as the market selloff reduced the value of those holdings."
+    },
+    {
+      "feed": "TheBlock",
+      "title": "Asias tokenization push gains momentum in 2026 as Singapore and Hong Kong lead the way",
+      "url": "https://www.theblock.co/news/regulation/2026-12-24-asias-tokenization-push-2026-455761",
+      "pubDate": "Fri, 25 Dec 2026 02:01:02 +0000",
+      "summary": "Singapore and Hong Kong led Asia's efforts to tokenize real-world assets and build out supporting infrastructure."
+    },
+    {
+      "feed": "BitcoinMagazine",
+      "title": "Bitcoin: The Fed Stole Christmas",
+      "url": "https://bitcoinmagazine.com/videos/bitcoin-the-fed-stole-christmas",
+      "pubDate": "Fri, 25 Dec 2026 14:00:05 +0000",
+      "summary": "Bitcoin Magazine Bitcoin: The Fed Stole Christmas BMTV's Sean Hagan marks the Federal Reserve's 113th birthday by making the case that the Fed stole Christmas."
+    },
+    {
+      "feed": "BitcoinMagazine",
+      "title": "How to Talk Bitcoin to Your Relatives Over the Holidays",
+      "url": "https://bitcoinmagazine.com/videos/how-to-talk-bitcoin-to-your-relatives-over-the-holidays",
+      "pubDate": "Thu, 24 Dec 2026 19:30:24 +0000",
+      "summary": "Bitcoin Magazine How to Talk Bitcoin to Your Relatives Over the Holidays Grace Remington and Sean Hagan bring you BMTV's survival guide for the only Bitcoiner "
+    },
+    {
+      "feed": "BitcoinMagazine",
+      "title": "Shawn Owen: Next Fed Print Inevitable  Bitcoin Investing Outlook 2027",
+      "url": "https://bitcoinmagazine.com/videos/shawn-owen-next-fed-print-inevitable-bitcoin-investing-outlook-2027",
+      "pubDate": "Thu, 24 Dec 2026 17:30:07 +0000",
+      "summary": "Bitcoin Magazine Shawn Owen: Next Fed Print Inevitable  Bitcoin Investing Outlook 2027 SALT Lending co-founder and CEO Shawn Owen shares his 2027 outlook fo"
+    },
+    {
+      "feed": "BitcoinMagazine",
+      "title": "Allen Helm: Bitcoin Treasury Company 2027 Outlook | MSTR, ASST, MTPLF",
+      "url": "https://bitcoinmagazine.com/videos/allen-helm-bitcoin-treasury-company-2027-outlook-mstr-asst-mtplf",
+      "pubDate": "Wed, 23 Dec 2026 23:15:20 +0000",
+      "summary": "Bitcoin Magazine Allen Helm: Bitcoin Treasury Company 2027 Outlook | MSTR, ASST, MTPLF Bitcoin for Corporations director of business development Allen Helm sha"
+    },
+    {
+      "feed": "BitcoinMagazine",
+      "title": "Tethers USDT Launches on the Bitcoin Network | Viktor Ihnatiuk, UTEXO",
+      "url": "https://bitcoinmagazine.com/videos/tethers-usdt-launches-on-the-bitcoin-network-viktor-ihnatiuk-utexo",
+      "pubDate": "Wed, 23 Dec 2026 22:15:30 +0000",
+      "summary": "Bitcoin Magazine Tethers USDT Launches on the Bitcoin Network | Viktor Ihnatiuk, UTEXO UTEXO co-founder Viktor Ihnatiuk joins BMTV on the day of the first mai"
+    },
+    {
+      "feed": "BitcoinMagazine",
+      "title": "T. Rowe Prices Blue Macellari: Fed Pivot & Quantum Upgrade Prime Bitcoin for a 2027 Rebound",
+      "url": "https://bitcoinmagazine.com/videos/t-rowe-prices-blue-macellari-fed-pivot-quantum-upgrade-prime-bitcoin-for-a-2027-rebound",
+      "pubDate": "Wed, 23 Dec 2026 21:25:11 +0000",
+      "summary": "Bitcoin Magazine T. Rowe Prices Blue Macellari: Fed Pivot & Quantum Upgrade Prime Bitcoin for a 2027 Rebound T. This post T. Rowe Prices Blue Macellari: Fed "
+    }
+  ]
+}
