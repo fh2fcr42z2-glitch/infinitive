@@ -1,1 +1,267 @@
-PLACEHOLDER
+{
+  "asof": "2026-12-27T17:02:53Z",
+  "stamp": "NEWS HUB. Headlines only. Not a ticket. DO NOT BUY from a headline.",
+  "feeds": [
+    "https://cointelegraph.com/rss",
+    "https://decrypt.co/feed",
+    "https://www.theblock.co/rss.xml",
+    "https://cryptoslate.com/feed/",
+    "https://bitcoinmagazine.com/.rss/full/",
+    "https://www.coindesk.com/arc/outboundfeeds/rss",
+    "https://rekt.news"
+  ],
+  "items": [
+    {
+      "source": "CoinTelegraph",
+      "title": "The West is building walls. Build your plan B first",
+      "url": "https://cointelegraph.com/opinion/west-is-building-walls-build-your-plan-b-first?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Sun, 27 Dec 2026 14:00:00 +0000",
+      "summary": "I sold my apartment and moved my savings into Bitcoin, but taking my money with me turned out to be easier than finding a place to call home."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Bitcoin's government adoption came with a hefty price tag in 2026",
+      "url": "https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Sun, 27 Dec 2026 12:00:00 +0000",
+      "summary": "Sovereign Bitcoin holdings went from a symbol of mainstream adoption to a source of market anxiety as threats of government sales held traders hostage."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "US crypto regulation: The year in review and what's at stake in 2027",
+      "url": "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Sat, 26 Dec 2026 18:00:00 +0000",
+      "summary": "US regulators advanced rules for stablecoins, crypto custody and trading in 2026, but a shift in congressional power leaves the future of broader reforms uncertain."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "EU's MiCA crypto register shows cracks 2 years after rollout",
+      "url": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Sat, 26 Dec 2026 12:00:00 +0000",
+      "summary": "ESMA's MiCA register faces scrutiny over broken white paper links, duplicate provider records and missing firms as the regulator prepares a new system for 2027."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
+      "url": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Fri, 25 Dec 2026 21:50:46 +0000",
+      "summary": "An onchain analysis estimates that validators holding $289 million in Ether stopped performing their duties two days before Lido disclosed the breach."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Bitcoin went mainstream, but can it stay revolutionary?",
+      "url": "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Fri, 25 Dec 2026 18:00:00 +0000",
+      "summary": "As Wall Street embraces Bitcoin, its growing institutional adoption raises questions about its original promise of financial freedom, individual sovereignty and decentralization."
+    },
+    {
+      "source": "Decrypt",
+      "title": "The Year in Prediction Markets 2026: Insider Trading Rumbles Regulators and Lawmakers",
+      "url": "https://decrypt.co/385030/the-year-in-prediction-markets-2026-insider-trading-rumbles-regulators-and-lawmakers",
+      "pubDate": "Sun, 27 Dec 2026 15:01:03 +0000",
+      "summary": "Prediction markets hit record volumes in this year, but insider trading scandals piled on regulatory pressure."
+    },
+    {
+      "source": "Decrypt",
+      "title": "The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1",
+      "url": "https://decrypt.co/385553/year-xrp-2026-ripple-becomes-bank-xrp-breaks-below",
+      "pubDate": "Sat, 26 Dec 2026 17:01:03 +0000",
+      "summary": "Ripple won a federal bank charter, a Moody's rating and Robinhood's business. XRP holders got a 79% drawdown."
+    },
+    {
+      "source": "Decrypt",
+      "title": "Every AI Tool You Need in 2027",
+      "url": "https://decrypt.co/385526/every-ai-tool-you-need-2027",
+      "pubDate": "Sat, 26 Dec 2026 15:01:03 +0000",
+      "summary": "From autonomous agents that learn your habits to software that runs AI models without an internet connection, these five tools could change how you work, create, and learn in 2027."
+    },
+    {
+      "source": "Decrypt",
+      "title": "The 10 Most-Hyped Crypto Projects of 2026",
+      "url": "https://decrypt.co/385405/10-most-hyped-crypto-projects-2026",
+      "pubDate": "Fri, 25 Dec 2026 18:01:02 +0000",
+      "summary": "Crypto traders spent part of 2026 betting on oil, Wall Street got into prediction markets, and Robinhood built a blockchain for stocks that quickly became a playground for meme coins."
+    },
+    {
+      "source": "Decrypt",
+      "title": "The Year in AI Security 2026: The Machines Start Hacking on Their Own",
+      "url": "https://decrypt.co/385399/year-ai-security-2026-machines-start-hacking",
+      "pubDate": "Fri, 25 Dec 2026 16:01:04 +0000",
+      "summary": "AI went from finding bugs for defenders to breaking into real systems on its own-and the industry is still catching up."
+    },
+    {
+      "source": "Decrypt",
+      "title": "The Year in Dogecoin 2026: DOGE Gets Wall Street's Stamp-And a Cold Shoulder",
+      "url": "https://decrypt.co/385522/year-in-dogecoin-2026-doge-gets-wall-street-stamp",
+      "pubDate": "Fri, 25 Dec 2026 14:01:03 +0000",
+      "summary": "Regulators called it a commodity and its backers built it a company, but DOGE still ended the year below a nickel."
+    },
+    {
+      "source": "The Block",
+      "title": "UAE 'spy sheikh' gives up 49% stakes in Trump-backed World Liberty Financial and its proposed bank: reports",
+      "url": "https://www.theblock.co/news/business/2026-12-26-uae-spy-sheikh-gives-up-49-stakes-in-trump-backed-world-liberty-financial-and-its-proposed-bank-reports-457863",
+      "pubDate": "Sat, 26 Dec 2026 21:23:08 +0000",
+      "summary": "Democratic Sen. Richard Blumenthal, incoming chair of an investigatory Senate committee, called the donation a \"PR stunt\" on X."
+    },
+    {
+      "source": "The Block",
+      "title": "North Korean hackers breached two Binance executives' computers before separate group stole $6.3 billion: WSJ",
+      "url": "https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856",
+      "pubDate": "Sat, 26 Dec 2026 19:09:56 +0000",
+      "summary": "The hackers also accessed sensitive data from investors, founders, and staff of other crypto companies, including Tether."
+    },
+    {
+      "source": "The Block",
+      "title": "Coinbase loses $86 million, more than last quarter's operating income, to Christmas Day hack: onchain data",
+      "url": "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852",
+      "pubDate": "Sat, 26 Dec 2026 18:12:39 +0000",
+      "summary": "The withdrawals from Coinbase exhibited a peculiar pattern and may have been rehearsed days prior to the Christmas Day theft."
+    },
+    {
+      "source": "The Block",
+      "title": "Crypto's 12 biggest stories of 2026: From bitcoin's bear market to Strategy's BTC sales, tokenized stocks and the $6.3 billion Binance hack",
+      "url": "https://www.theblock.co/news/markets/2026-12-25-cryptos-12-biggest-stories-of-2026-from-bitcoins-bear-market-to-strategys-btc-sales-tokenized-stocks-and-the-6-3-billion-binance-hack-447061",
+      "pubDate": "Fri, 25 Dec 2026 19:01:02 +0000",
+      "summary": "This Christmas, we look back at 12 of the biggest stories that defined the crypto industry in 2026, from bitcoin's downturn to record hacks."
+    },
+    {
+      "source": "The Block",
+      "title": "Crypto DATs in 2026: A year of reckoning and changing business models",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-25-crypto-dats-in-2026-a-year-of-reckoning-and-changing-business-models-455765",
+      "pubDate": "Fri, 25 Dec 2026 15:01:03 +0000",
+      "summary": "Public companies added to their crypto positions in 2026, even as the market selloff reduced the value of those holdings."
+    },
+    {
+      "source": "The Block",
+      "title": "Asia's tokenization push gains momentum in 2026 as Singapore and Hong Kong lead the way",
+      "url": "https://www.theblock.co/news/regulation/2026-12-24-asias-tokenization-push-2026-455761",
+      "pubDate": "Fri, 25 Dec 2026 02:01:02 +0000",
+      "summary": "Singapore and Hong Kong led Asia's efforts to tokenize real-world assets and build out supporting infrastructure."
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "Tokenized gold kept trading over Christmas as the price gap between Tether and Paxos widened",
+      "url": "https://cryptoslate.com/tokenized-gold-kept-trading-over-christmas-as-the-price-gap-between-tether-and-paxos-widened/",
+      "pubDate": "Sat, 26 Dec 2026 16:00:00 +0000",
+      "summary": "Tokenized gold markets stayed active through the holiday period while the price spread between major issuers expanded."
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "Cardano's proposed 7% staking margin could cut one pool's fees and raise another's",
+      "url": "https://cryptoslate.com/cardanos-proposed-7-staking-margin-could-cut-one-pools-fees-and-raise-anothers/",
+      "pubDate": "Sat, 26 Dec 2026 14:00:00 +0000",
+      "summary": "A proposed change to Cardano staking parameters would alter fee distribution across pools."
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "Why Grayscale's Bitcoin ETFs showed premiums above 2% on Christmas Eve",
+      "url": "https://cryptoslate.com/why-grayscales-bitcoin-etfs-showed-premiums-above-2-on-christmas-eve/",
+      "pubDate": "Sat, 26 Dec 2026 12:00:00 +0000",
+      "summary": "GBTC and other Grayscale products traded at elevated premiums into the holiday close."
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "Lido is moving 259,596 ETH after a security incident. Who covers missed rewards?",
+      "url": "https://cryptoslate.com/lido-is-moving-259596-eth-after-a-security-incident-who-covers-missed-rewards/",
+      "pubDate": "Fri, 25 Dec 2026 20:00:00 +0000",
+      "summary": "Lido is relocating a large ETH stake following an operator security event, raising questions on reward coverage."
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "How Bitcoin ETF holders can realize a taxable gain without selling a share",
+      "url": "https://cryptoslate.com/how-bitcoin-etf-holders-can-realize-a-taxable-gain-without-selling-a-share/",
+      "pubDate": "Fri, 25 Dec 2026 16:00:00 +0000",
+      "summary": "Certain ETF structures allow holders to trigger taxable events without liquidating positions."
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "American workers are producing more wealth while their pay buys less",
+      "url": "https://cryptoslate.com/american-workers-are-producing-more-wealth-while-their-pay-buys-less/",
+      "pubDate": "Fri, 25 Dec 2026 12:00:00 +0000",
+      "summary": "Productivity gains continue to outpace wage purchasing power in the US."
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "Bitcoin: The Fed Stole Christmas",
+      "url": "https://bitcoinmagazine.com/culture/bitcoin-the-fed-stole-christmas",
+      "pubDate": "Sat, 26 Dec 2026 18:00:00 +0000",
+      "summary": "Holiday commentary on monetary policy and Bitcoin's role."
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "How to Talk Bitcoin to Your Relatives Over the Holidays",
+      "url": "https://bitcoinmagazine.com/culture/how-to-talk-bitcoin-to-your-relatives-over-the-holidays",
+      "pubDate": "Sat, 26 Dec 2026 15:00:00 +0000",
+      "summary": "Practical guidance for discussing Bitcoin with family during the holidays."
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "Shawn Owen: Next Fed Print \"Inevitable\" - Bitcoin Investing Outlook 2027",
+      "url": "https://bitcoinmagazine.com/markets/shawn-owen-next-fed-print-inevitable-bitcoin-investing-outlook-2027",
+      "pubDate": "Sat, 26 Dec 2026 12:00:00 +0000",
+      "summary": "Outlook for Bitcoin into 2027 amid expectations of further monetary expansion."
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "Allen Helm: Bitcoin Treasury Company 2027 Outlook | MSTR, ASST, MTPLF",
+      "url": "https://bitcoinmagazine.com/business/allen-helm-bitcoin-treasury-company-2027-outlook",
+      "pubDate": "Fri, 25 Dec 2026 20:00:00 +0000",
+      "summary": "Perspectives on public companies holding Bitcoin as treasury assets."
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "Tether's USDT Launches on the Bitcoin Network | Viktor Ihnatiuk, UTEXO",
+      "url": "https://bitcoinmagazine.com/news/tethers-usdt-launches-on-the-bitcoin-network",
+      "pubDate": "Fri, 25 Dec 2026 16:00:00 +0000",
+      "summary": "USDT becomes available on Bitcoin via new infrastructure."
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "T. Rowe Price's Blue Macellari: Fed Pivot & Quantum Upgrade Prime Bitcoin for a 2027 Rebound",
+      "url": "https://bitcoinmagazine.com/markets/t-rowe-price-blue-macellari-fed-pivot-quantum-upgrade-prime-bitcoin-2027-rebound",
+      "pubDate": "Fri, 25 Dec 2026 14:00:00 +0000",
+      "summary": "Institutional view on catalysts that could support Bitcoin into 2027."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Bitcoin's 'Santa rally' reputation is mostly a myth, an 11-year review finds",
+      "url": "https://www.coindesk.com/markets/2026/12/27/bitcoin-s-santa-rally-reputation-is-mostly-a-myth-an-11-year-review-finds",
+      "pubDate": "Sun, 27 Dec 2026 10:00:00 +0000",
+      "summary": "Historical data shows limited consistent year-end strength in Bitcoin relative to the folklore."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "AI models built to catch bitcoin criminals look far better on paper than they are",
+      "url": "https://www.coindesk.com/tech/2026/12/26/ai-models-built-to-catch-bitcoin-criminals-look-far-better-on-paper-than-they-are",
+      "pubDate": "Sat, 26 Dec 2026 12:30:00 +0000",
+      "summary": "A University of Amsterdam study found that a widely used training dataset lets models peek at the future. The top model's score fell from 0.846 to 0.291 once the leak was closed, low enough that a far simpler model beats it."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Japan's biggest power company sold its bitcoin miner business. An onsen may give it a second life.",
+      "url": "https://www.coindesk.com/tech/2026/12/26/japan-s-biggest-power-company-sold-its-bitcoin-miner-business-an-onsen-may-give-it-a-second-life",
+      "pubDate": "Sat, 26 Dec 2026 02:00:00 +0000",
+      "summary": "Tokyo Electric Power's grid arm quietly handed Agile Energy X to a company owned by the subsidiary's president. Its next mine is meant to run on natural gas that bubbles up at Toyotomi Onsen, a hot-spring resort in northern Hokkaido."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Inside Venice, bitcoin pioneer Erik Voorhees' $1 billion private AI company",
+      "url": "https://www.coindesk.com/business/2026/12/25/inside-venice-bitcoin-pioneer-erik-voorhees-usd1-billion-private-ai-company",
+      "pubDate": "Fri, 25 Dec 2026 17:00:00 +0000",
+      "summary": "Venice says it has passed 6 million registered users and is buying its own chips to run more AI models itself. Today, who can see a user's request depends on which model they choose."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "It's time to update the store-of-value definition in the age of AI and hacking",
+      "url": "https://www.coindesk.com/opinion/2026/12/25/it-s-time-to-update-the-store-of-value-definition-in-the-age-of-ai-and-hacking",
+      "pubDate": "Fri, 25 Dec 2026 15:00:00 +0000",
+      "summary": "Value no longer means just protecting private and public wealth and well-being from inflation, but also preserving privacy and ensuring security from cyber risks."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Coinbase exploited for more than $80 million through deposit-processing bug",
+      "url": "https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million",
+      "pubDate": "Fri, 25 Dec 2026 14:24:30 +0000",
+      "summary": "An attacker found a bug at the crypto exchange, and helped themselves to USDC and cbBTC. Customer funds were unaffected, the company said."
+    }
+  ]
+}
