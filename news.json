@@ -1,1 +1,57 @@
-See tool for full - using file
+{
+  "asof": "2026-12-27T15:06:00Z",
+  "stamp": "NEWS HUB. Headlines only. Not a ticket. DO NOT BUY from a headline.",
+  "feeds": [
+    "https://cointelegraph.com/rss",
+    "https://decrypt.co/feed",
+    "https://www.theblock.co/rss.xml",
+    "https://cryptoslate.com/feed/",
+    "https://bitcoinmagazine.com/.rss/full/",
+    "https://www.coindesk.com/arc/outboundfeeds/rss",
+    "https://rekt.news"
+  ],
+  "items": [
+    {
+      "source": "CoinTelegraph",
+      "title": "The West is building walls. Build your plan B first",
+      "url": "https://cointelegraph.com/opinion/west-is-building-walls-build-your-plan-b-first?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Sun, 27 Dec 2026 14:00:00 +0000",
+      "summary": "I sold my apartment and moved my savings into Bitcoin, but taking my money with me turned out to be hard."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Bitcoin's government adoption came with a hefty price tag in 2026",
+      "url": "https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Sun, 27 Dec 2026 12:00:00 +0000",
+      "summary": "Sovereign Bitcoin holdings went from a symbol of mainstream adoption to a source of volatility."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
+      "url": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Fri, 26 Dec 2026 10:00:00 +0000",
+      "summary": "Launchnodes exits after breach; Lido moves large ETH stake."
+    },
+    {
+      "source": "The Block",
+      "title": "North Korean hackers breached two Binance executives' computers before separate group stole $6.3 billion: WSJ",
+      "url": "https://www.theblock.co/post/example",
+      "pubDate": "Sat, 26 Dec 2026 00:00:00 +0000",
+      "summary": "WSJ reports NK hackers targeted Binance execs ahead of major theft."
+    },
+    {
+      "source": "The Block",
+      "title": "Coinbase loses $86 million, more than last quarter's operating income, to Christmas Day hack: onchain data",
+      "url": "https://www.theblock.co/post/example2",
+      "pubDate": "Fri, 25 Dec 2026 00:00:00 +0000",
+      "summary": "Onchain data shows Coinbase lost ~$86M in Christmas hack."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Coinbase exploited for more than $80 million through deposit-processing bug",
+      "url": "https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million",
+      "pubDate": "Fri, 25 Dec 2026 14:24:30 +0000",
+      "summary": "Attacker used deposit bug for USDC and cbBTC. Customer funds unaffected."
+    }
+  ]
+}
