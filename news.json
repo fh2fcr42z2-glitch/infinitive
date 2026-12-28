@@ -1,1 +1,71 @@
-PLACEHOLDER
+{
+  "asof": "2026-12-28T04:02:12Z",
+  "stamp": "NEWS HUB. Headlines only. Not a ticket. DO NOT BUY from a headline.",
+  "feeds": [
+    "https://cointelegraph.com/rss",
+    "https://decrypt.co/feed",
+    "https://www.theblock.co/rss.xml",
+    "https://cryptoslate.com/feed/",
+    "https://bitcoinmagazine.com/.rss/full/",
+    "https://www.coindesk.com/arc/outboundfeeds/rss",
+    "https://rekt.news"
+  ],
+  "items": [
+    {
+      "source": "CoinTelegraph",
+      "title": "Bitcoin slips to $48.5K as Christmas rally loses steam again",
+      "url": "https://cointelegraph.com/markets/bitcoin-slips-to-485k-as-christmas-rally-loses-steam",
+      "pubDate": "Mon, 28 Dec 2026 03:28:24 +0000",
+      "summary": "Bitcoin has fallen between Christmas and New Year's Eve in seven out of the past 10 years."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Coinbase's Christmas exploit, Bitcoin's Santa rally: Hodler's Digest",
+      "url": "https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest",
+      "pubDate": "Mon, 28 Dec 2026 01:41:23 +0000",
+      "summary": "Crypto hackers didn't take Christmas off, with Coinbase among the firms hit over the holiday. Meanwhile, Bitcoin briefly reclaimed $50,000."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "The $10B question: Where is crypto safe after 2026?",
+      "url": "https://cointelegraph.com/magazine/the-10b-question-where-crypto-safe-after-2026",
+      "pubDate": "Sun, 27 Dec 2026 18:00:00 +0000",
+      "summary": "A record year of crypto thefts exposed vulnerabilities in exchanges and hardware wallets."
+    },
+    {
+      "source": "The Block",
+      "title": "Israeli officer indicted for Iran strike Polymarket bets also wagered on Yemen strike 23 minutes before public warning",
+      "url": "https://www.theblock.co/news/regulation/2026-12-27-israeli-officer-polymarket-bets-457888",
+      "pubDate": "Mon, 28 Dec 2026 02:09:09 +0000",
+      "summary": "The Yemen bets have gone apparently unreported by Israeli media covering the soldier's indictment."
+    },
+    {
+      "source": "The Block",
+      "title": "Bitcoin mining difficulty drops 5.9%, making 2026 its first down year ever",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-27-bitcoin-mining-difficulty-drops-5-9-making-2026-its-first-down-year-ever-457880",
+      "pubDate": "Sun, 27 Dec 2026 21:20:35 +0000",
+      "summary": "Miner revenue hit an all-time low earlier this month as more BTC miners pivot to AI."
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "Lido is moving 259,596 ETH after a security incident. Who covers missed rewards?",
+      "url": "https://cryptoslate.com/lido-is-moving-259596-eth-after-a-security-incident-who-covers-missed-rewards/",
+      "pubDate": "Sun, 27 Dec 2026 12:04:40 +0000",
+      "summary": "Lido plans to ask Launchnodes to reimburse stETH holders, who are already earning less as validators sit offline."
+    },
+    {
+      "source": "Decrypt",
+      "title": "Crypto Thefts Topped a Record $10 Billion in 2026-With North Korea Behind Most of It",
+      "url": "https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea",
+      "pubDate": "Fri, 18 Dec 2026 21:36:02 +0000",
+      "summary": "Chainalysis says more than $10 billion was stolen this year, over double 2025, with North Korea behind about 86% of it."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Bitcoin's 'Santa rally' reputation is mostly a myth, an 11-year review finds",
+      "url": "https://www.coindesk.com/markets/2026/12/26/bitcoin-s-santa-rally-reputation-is-mostly-a-myth-an-11-year-review-finds",
+      "pubDate": "Sat, 26 Dec 2026 17:30:00 +0000",
+      "summary": "Bitcoin crossed $50,000 on Christmas Day, but its median holiday return since 2015 was just 0.2%."
+    }
+  ]
+}
