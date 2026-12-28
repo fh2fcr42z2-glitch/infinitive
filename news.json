@@ -1,1 +1,22 @@
-PLACEHOLDER_WILL_REPLACE
+{
+  "asof": "2026-12-28T03:01:36Z",
+  "stamp": "NEWS HUB. Headlines only. Not a ticket. DO NOT BUY from a headline.",
+  "feeds": [
+    "https://cointelegraph.com/rss",
+    "https://decrypt.co/feed",
+    "https://www.theblock.co/rss.xml",
+    "https://cryptoslate.com/feed/",
+    "https://bitcoinmagazine.com/.rss/full/",
+    "https://www.coindesk.com/arc/outboundfeeds/rss",
+    "https://rekt.news"
+  ],
+  "items": [
+    {
+      "source": "CoinTelegraph",
+      "title": "Coinbase's Christmas exploit, Bitcoin's Santa rally: Hodler's Digest",
+      "url": "https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest",
+      "pubDate": "Mon, 28 Dec 2026 01:41:23 +0000",
+      "summary": "Crypto hackers didn't take Christmas off, with Coinbase among the firms hit over the holiday. Meanwhile, Bitcoin briefly reclaimed $50,000 and Ethereum developers advanced plans to tackle quantum threats."
+    }
+  ]
+}
