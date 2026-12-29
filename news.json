@@ -1,1 +1,267 @@
-PLACEHOLDER_FULL
+{
+  "asof": "2026-12-29T02:23:49Z",
+  "stamp": "NEWS HUB. Headlines only. Not a ticket. DO NOT BUY from a headline.",
+  "feeds": [
+    "https://cointelegraph.com/rss",
+    "https://decrypt.co/feed",
+    "https://www.theblock.co/rss.xml",
+    "https://cryptoslate.com/feed/",
+    "https://bitcoinmagazine.com/.rss/full/",
+    "https://www.coindesk.com/arc/outboundfeeds/rss",
+    "https://rekt.news"
+  ],
+  "items": [
+    {
+      "source": "CoinTelegraph",
+      "title": "Aave proposal seeks to accelerate $477M leveraged ETH unwind",
+      "url": "https://cointelegraph.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind",
+      "pubDate": "Tue, 29 Dec 2026 00:20:45 +0000",
+      "summary": "Nearly two-thirds of the loans are backed by Kelp DAO\u2019s rsETH, the token at the center of April\u2019s $292 million exploit."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Here\u2019s what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
+      "pubDate": "Mon, 28 Dec 2026 21:59:07 +0000",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Bitget Wallet denies breach after discovery of fake AI agent tools",
+      "url": "https://cointelegraph.com/news/bitget-wallet-denies-breach-discovery-fake-ai-agent-tools",
+      "pubDate": "Mon, 28 Dec 2026 21:14:45 +0000",
+      "summary": "Malicious clones of Bitget Wallet\u2019s AI agent tools were uploaded on Christmas Day, targeting users\u2019 private keys and attempting to redirect crypto transfers."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Aave approves up to $63M to settle Kelp exploit debt on Ethereum",
+      "url": "https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum",
+      "pubDate": "Mon, 28 Dec 2026 20:56:12 +0000",
+      "summary": "The contribution could reduce Aave\u2019s treasury holdings outside its native token, raising questions about funding future growth and token buybacks."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Ethereum L2 HPP to shut down mainnet, migrate to Base",
+      "url": "https://cointelegraph.com/news/ethereum-l2-hpp-shut-down-mainnet-migrate-base",
+      "pubDate": "Mon, 28 Dec 2026 19:40:06 +0000",
+      "summary": "The project will retire its blockchain in February, joining a growing number of crypto projects shifting resources from network infrastructure to application development."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses",
+      "url": "https://cointelegraph.com/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses",
+      "pubDate": "Mon, 28 Dec 2026 19:17:10 +0000",
+      "summary": "Central bank buying and ETF inflows have cushioned gold\u2019s decline, while US spot Bitcoin ETFs face their first year of net outflows."
+    },
+    {
+      "source": "Decrypt",
+      "title": "Google Moves to Stop Gemini From Helping Users Break Encryption",
+      "url": "https://decrypt.co/385712/google-stop-gemini-helping-users-break-encryption",
+      "pubDate": "Mon, 28 Dec 2026 22:12:01 +0000",
+      "summary": "Google says Gemini will still help developers secure their software and students study cryptography. It offered no test results showing how well its new models can tell those re..."
+    },
+    {
+      "source": "Decrypt",
+      "title": "China Takes First Step Toward Sweeping AI Law With New Safety and Liability Rules",
+      "url": "https://decrypt.co/385708/china-ai-law-safety-liability-rules",
+      "pubDate": "Mon, 28 Dec 2026 20:29:52 +0000",
+      "summary": "China\u2019s 81-article bill would set safety rules from development through deployment, leaving open how far developers\u2019 responsibilities extend once someone overseas downloads and ..."
+    },
+    {
+      "source": "Decrypt",
+      "title": "Users Find 'Spyware' in Claude Desktop. Anthropic Calls It a Test",
+      "url": "https://decrypt.co/385700/claude-desktop-spyware-keystrokes-scan-pc-anthropic",
+      "pubDate": "Mon, 28 Dec 2026 18:56:30 +0000",
+      "summary": "Claude Desktop could count keystrokes and mouse movements and check whether your antivirus was running. Anthropic says it switched off the \u201cexperiment\u201d after developers uncovere..."
+    },
+    {
+      "source": "Decrypt",
+      "title": "Trump Drops Bombs on Cuba, Bitcoin Drops Below $48,000",
+      "url": "https://decrypt.co/385682/trump-drops-bombs-cuba-bitcoin-drops-below",
+      "pubDate": "Mon, 28 Dec 2026 17:50:47 +0000",
+      "summary": "Bitcoin is struggling to reclaim $50,000 as US airstrikes on Cuba and fresh restrictions on AI chip exports to China give investors more reasons to dump risky assets before year-end."
+    },
+    {
+      "source": "Decrypt",
+      "title": "Mt. Gox Wallets Move $1.66 Billion in Bitcoin, Nearly Emptying the Defunct Exchange's Stash",
+      "url": "https://decrypt.co/385679/mt-gox-wallets-move-billion-bitcoin-nearly-emptying-stash",
+      "pubDate": "Mon, 28 Dec 2026 16:58:01 +0000",
+      "summary": "Mt. Gox-linked wallets sent about 34,358 BTC to new, unlabeled addresses late Sunday, according to Arkham, which would leave the estate with just 28.8 BTC if the coins have left its control."
+    },
+    {
+      "source": "Decrypt",
+      "title": "Michael Saylors Strategy Raises $300 Million, Buys Zero Bitcoin",
+      "url": "https://decrypt.co/385676/michael-saylor-strategy-raises-300-million-buys-zero-bitcoin",
+      "pubDate": "Mon, 28 Dec 2026 16:22:15 +0000",
+      "summary": "The world's largest corporate Bitcoin holder raised $300 million selling common shares last week, spending most of the proceeds on preferred stock buybacks and keeping the rest in cash reserves."
+    },
+    {
+      "source": "The Block",
+      "title": "Vietnam grants SCEX its first crypto exchange license as regulated market takes shape",
+      "url": "https://www.theblock.co/news/regulation/2026-12-28-vietnam-grants-scex-first-crypto-exchange-license-regulated-market-takes-shape-457936",
+      "pubDate": "Mon, 28 Dec 2026 18:45:16 +0000",
+      "summary": "Vietnam has licensed its first cryptocurrency exchange, approving Sacom Crypto Asset Exchange (SCEX), the company announced Monday."
+    },
+    {
+      "source": "The Block",
+      "title": "Strategy skips bitcoin purchases, spends $243 million on STRC buyback as Strive adds 94 BTC",
+      "url": "https://www.theblock.co/news/markets/2026-12-28-strategy-skips-bitcoin-purchases-spends-243-million-strc-buyback-strive-adds-94-btc-457923",
+      "pubDate": "Mon, 28 Dec 2026 15:58:28 +0000",
+      "summary": "Strategy and Strive take different approaches to deploying capital as both sell more common stock."
+    },
+    {
+      "source": "The Block",
+      "title": "South Korea unveils post-quantum cryptography plans for financial and crypto sectors",
+      "url": "https://www.theblock.co/news/regulation/2026-12-28-south-korea-post-quantum-cryptography-plans-457910",
+      "pubDate": "Mon, 28 Dec 2026 09:51:23 +0000",
+      "summary": "The FSC plans to form a public-private consultative body in January 2027 and begin work on an industry-wide roadmap and guidelines."
+    },
+    {
+      "source": "The Block",
+      "title": "Nomura to sell crypto subsidiary Laser Digital to UK firm due to low profitability",
+      "url": "https://www.theblock.co/news/business/2026-12-28-nomura-to-sell-crypto-subsidiary-laser-digital-457905",
+      "pubDate": "Mon, 28 Dec 2026 09:45:58 +0000",
+      "summary": "Nomura reportedly plans to continue its cryptocurrency business through collaboration with Marex after the sale of Laser Digital."
+    },
+    {
+      "source": "The Block",
+      "title": "Mt. Gox moves $1.66 billion worth of bitcoin to fresh wallets after six-month pause",
+      "url": "https://www.theblock.co/news/business/2026-12-28-mt-gox-moves-bitcoin-to-fresh-wallets-457896",
+      "pubDate": "Mon, 28 Dec 2026 07:01:42 +0000",
+      "summary": "The receiving wallets have since forwarded the bitcoin to other fresh addresses with no prior transaction history."
+    },
+    {
+      "source": "The Block",
+      "title": "Israeli officer indicted for Iran strike Polymarket bets also wagered on Yemen strike 23 minutes before public warning",
+      "url": "https://www.theblock.co/news/regulation/2026-12-27-israeli-officer-polymarket-bets-457888",
+      "pubDate": "Mon, 28 Dec 2026 02:09:09 +0000",
+      "summary": "The Yemen bets have gone apparently unreported by Israeli media covering the soldier's indictment by Israeli prosecutors."
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "Haiku 5.5 passed 120 courier injury tests and then missed 41 alerts during simulated shifts",
+      "url": "https://cryptoslate.com/haiku-5-5-passed-120-courier-injury-tests-and-then-missed-41-alerts-during-simulated-shifts/",
+      "pubDate": "Tue, 29 Dec 2026 01:50:01 +0000",
+      "summary": "The AI agent alerted someone who could help in all 120 standalone tests, and the gap held when researchers counted reports within 25 minutes."
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "Bitcoin rallies 6% as active addresses hit their lowest level since 2020",
+      "url": "https://cryptoslate.com/bitcoin-rallies-6-as-active-addresses-hit-their-lowest-level-since-2020/",
+      "pubDate": "Tue, 29 Dec 2026 01:00:01 +0000",
+      "summary": "Glassnode traced the Christmas rally to spot and futures buying as active Bitcoin addresses hit their lowest level in a series beginning in 2020."
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "Bitcoin holders could pay twice to solve a problem they never face",
+      "url": "https://cryptoslate.com/bitcoin-holders-could-pay-twice-to-solve-a-problem-they-never-face/",
+      "pubDate": "Tue, 29 Dec 2026 00:30:31 +0000",
+      "summary": "At Blockstreams Dec. 26 estimate, spending all ten directly would cost about 19 sats less if the fee rate stayed flat."
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "One day of Zcash ETF net inflows beat a whole Christmas week for Bitcoin ETFs",
+      "url": "https://cryptoslate.com/one-day-of-zcash-etf-net-inflows-beat-a-whole-christmas-week-for-bitcoin-etfs/",
+      "pubDate": "Mon, 28 Dec 2026 23:00:15 +0000",
+      "summary": "Wednesday accounted for all of ZCSHs net inflows, but a Christmas Eve rebound put the two categories ahead together."
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "Bitwise accounted for 99% of the XRP five ETFs added over Christmas week",
+      "url": "https://cryptoslate.com/bitwise-accounted-for-99-of-the-xrp-five-etfs-added-over-christmas-week/",
+      "pubDate": "Mon, 28 Dec 2026 22:00:16 +0000",
+      "summary": "Bitwise accounted for 99.1% of the five funds Christmas week gain, and existing XRP could have supplied the increase."
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "Coinbase closes third Solana transfer alert since Christmas Day",
+      "url": "https://cryptoslate.com/coinbase-closes-third-solana-transfer-alert-since-christmas-day/",
+      "pubDate": "Mon, 28 Dec 2026 21:00:50 +0000",
+      "summary": "The latest warning stayed open for 15 hours and 4 minutes. Solanas status page listed no network incident over the three days."
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "Bitcoin Mining Difficulty Falls 5.94% to 126.67 Trillion, Locking In Its First Annual Decline on Record",
+      "url": "https://bitcoinmagazine.com/news/bitcoin-mining-difficulty-falls-5-94-to",
+      "pubDate": "Mon, 28 Dec 2026 17:36:00 +0000",
+      "summary": "Bitcoin Magazine Bitcoin Mining Difficulty Falls 5.94% to 126.67 Trillion, Locking In Its First Annual Decline on Record Bitcoins mining difficulty fell 5.94% to 126.67 trillion on Sunday, leaving it "
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "Todd Ault: The Quantum Scare Is a Hit Job on Bitcoin",
+      "url": "https://bitcoinmagazine.com/videos/todd-ault-the-quantum-scare-is-a-hit-job-on-bitcoin",
+      "pubDate": "Mon, 28 Dec 2026 17:30:23 +0000",
+      "summary": "Bitcoin Magazine Todd Ault: The Quantum Scare Is a Hit Job on Bitcoin Hyperscale Data founder and co-executive chairman Todd Ault says the quantum scare is an effort to discredit Bitcoin, an in"
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "The Global Issue: The Trust Protocol, How Kibera Is Building a Bitcoin Economy Meant to Outlive Its Founders",
+      "url": "https://bitcoinmagazine.com/print/the-global-issue-the-trust-protocol-how-kibera-is-building-a-bitcoin-economy-meant-to-outlive-its-founders",
+      "pubDate": "Mon, 28 Dec 2026 16:57:19 +0000",
+      "summary": "Bitcoin Magazine The Global Issue: The Trust Protocol, How Kibera Is Building a Bitcoin Economy Meant to Outlive Its Founders From The Global Issue: Inside Soweto West, Kibera, where a decade-old trus"
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "Coinbase (COIN) Confirms Christmas Day Exploit of Its Corporate Cash Through a Deposit Bug, as Trackers Count $86 Million in Withdrawals",
+      "url": "https://bitcoinmagazine.com/news/coinbase-coin-confirms-christmas-exploit",
+      "pubDate": "Mon, 28 Dec 2026 16:03:41 +0000",
+      "summary": "Bitcoin Magazine Coinbase (COIN) Confirms Christmas Day Exploit of Its Corporate Cash Through a Deposit Bug, as Trackers Count $86 Million in Withdrawals Coinbase said a deposit processing bug let att"
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "Strive (ASST) Buys 94 Bitcoin at $48,344, Lifting Holdings to 44,444 BTC",
+      "url": "https://bitcoinmagazine.com/news/strive-asst-buys-94-bitcoin-at-48344",
+      "pubDate": "Mon, 28 Dec 2026 14:57:58 +0000",
+      "summary": "Bitcoin Magazine Strive (ASST) Buys 94 Bitcoin at $48,344, Lifting Holdings to 44,444 BTC Strive bought 94 bitcoin at an average of $48,344 between Dec. 19 and Dec. 24, lifting its holdings to 44,444 "
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "Bitcoin Price Slides to $47,646 After U.S. Strike on Cuba and China Chip Curbs, Surrendering Its Christmas Move Above $50,000",
+      "url": "https://bitcoinmagazine.com/markets/bitcoin-price-slides-to-47646-strike",
+      "pubDate": "Mon, 28 Dec 2026 14:26:30 +0000",
+      "summary": "Bitcoin Magazine Bitcoin Price Slides to $47,646 After U.S. Strike on Cuba and China Chip Curbs, Surrendering Its Christmas Move Above $50,000 The bitcoin price fell to $47,646.46 early Monday after a"
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Crypto, tokenized assets could be coming to a brokerage account near you under SEC proposal",
+      "url": "https://www.coindesk.com/tokenization/2026/12/28/crypto-tokenized-assets-could-be-coming-to-a-brokerage-account-near-you-under-sec-proposal",
+      "pubDate": "Mon, 28 Dec 2026 20:34:24 +0000",
+      "summary": "The agency's proposed rules could open new distribution channels for tokenized investments and put Wall Street brokers in more direct competition with crypto exchanges, industry experts said."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Lido moves $400 million in ether after contractor breach cuts staking returns",
+      "url": "https://www.coindesk.com/markets/2026/12/28/lido-moves-usd400-million-in-ether-after-contractor-breach-cuts-staking-returns",
+      "pubDate": "Mon, 28 Dec 2026 10:20:49 +0000",
+      "summary": ""
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Defunct exchange Mt. Gox moves $1.6 billion in bitcoin, ending six-months of inactivity",
+      "url": "https://www.coindesk.com/markets/2026/12/28/mt-gox-wallets-move-usd1-6-billion-in-btc-ending-six-months-of-inactivity",
+      "pubDate": "Mon, 28 Dec 2026 08:35:30 +0000",
+      "summary": ""
+    },
+    {
+      "source": "CoinDesk",
+      "title": "U.S. launches military strike on Cuba. Bitcoin and gold drop",
+      "url": "https://www.coindesk.com/markets/2026/12/28/u-s-attacks-cuba-bitcoin-and-gold-drop",
+      "pubDate": "Mon, 28 Dec 2026 07:54:30 +0000",
+      "summary": ""
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Trump names America's most dangerous enemy, and it's the same one early bitcoiners fought",
+      "url": "https://www.coindesk.com/markets/2026/12/28/trump-names-america-s-most-dangerous-enemy-and-it-s-the-same-one-early-bitcoiners-fought",
+      "pubDate": "Mon, 28 Dec 2026 07:07:51 +0000",
+      "summary": ""
+    },
+    {
+      "source": "CoinDesk",
+      "title": "It's almost 2027, and XRP bulls still haven't solved the 2017 problem",
+      "url": "https://www.coindesk.com/markets/2026/12/28/it-s-almost-2027-and-xrp-bulls-still-haven-t-solved-the-2017-problem",
+      "pubDate": "Mon, 28 Dec 2026 05:31:28 +0000",
+      "summary": "Years of big XRP rallies have all run into the same old wall on the annual price chart."
+    }
+  ]
+}
