@@ -1,5 +1,5 @@
 {
-  "asof": "2026-12-30T17:03:10Z",
+  "asof": "2026-12-30T20:02:40Z",
   "stamp": "NEWS HUB. Headlines only. Not a ticket. DO NOT BUY from a headline.",
   "feeds": [
     "https://cointelegraph.com/rss",
@@ -12,18 +12,109 @@
   ],
   "items": [
     {
+      "source": "CoinTelegraph",
+      "title": "New York overhauls stablecoin rules ahead of GENIUS Act rollout",
+      "url": "https://cointelegraph.com/news/new-york-overhauls-stablecoin-rules-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Wed, 30 Dec 2026 19:38:27 +0000",
+      "summary": "The state updated its regulatory framework as it seeks federal certification to continue supervising stablecoin issuers."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Ethereum researcher claims AI advance that could weaken crypto wallet security",
+      "url": "https://cointelegraph.com/news/ethereum-foundation-researcher-claims-unverified-advance-in-elliptic-curve-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Wed, 30 Dec 2026 19:09:45 +0000",
+      "summary": "Researchers claim to have developed a faster method for attacking two elliptic curves using conventional computers, though Bitcoin and Ethereum face no immediate threat."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Bittensor co-founder pledges to repay users after $39M hack",
+      "url": "https://cointelegraph.com/news/bittensor-co-founder-pledges-reimburse-users-following-39m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Wed, 30 Dec 2026 18:25:50 +0000",
+      "summary": "Around $14 million in stolen TAO has been recovered as the decentralized AI network delays resuming operations."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Why Coinbase may need a new clearinghouse for Bitcoin perpetuals",
+      "url": "https://cointelegraph.com/news/why-coinbase-may-need-new-clearinghouse-bitcoin-perpetuals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Wed, 30 Dec 2026 16:21:32 +0000",
+      "summary": "A legal challenge by CME could force Coinbase to seek a new clearing partner for its leveraged Bitcoin perpetuals business in the US."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Bitcoin price tests $49K as markets brace for Fed minutes",
+      "url": "https://cointelegraph.com/markets/bitcoin-price-tests-49k-as-markets-brace-for-fed-minutes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Wed, 30 Dec 2026 15:59:01 +0000",
+      "summary": "Bitcoin gained ground as investors weighed the outlook for monetary tightening in early 2027."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Zcash co-founder aims to make privacy proofs quantum-resistant within weeks",
+      "url": "https://cointelegraph.com/news/zcash-co-founder-quantum-proof-private-transactions-weeks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Wed, 30 Dec 2026 13:48:57 +0000",
+      "summary": "The proposed Hinoki upgrade would replace the cryptographic proofs underpinning Zcash's Ironwood shielded pool with quantum-resistant alternatives."
+    },
+    {
       "source": "Decrypt",
-      "title": "Coinbase Confirms Christmas Day Hack Cost It $87.5 Million, Blames It on Solana Bug",
+      "title": "An Anonymous GitHub User May Have Solved One of Math's Biggest Problems With Claude",
+      "url": "https://decrypt.co/385827/anonymous-github-user-solved-math-biggest-problems-claude",
+      "pubDate": "Wed, 30 Dec 2026 18:46:04 +0000",
+      "summary": "An MIT mathematician has already run eight checks on the mysterious submission, with six passing and none failing. Some clues point to Anthropic's Claude having a hand in the proof."
+    },
+    {
+      "source": "Decrypt",
+      "title": "SpaceX Stock Sinks After Musk's Engineers Get Caught Secretly Using Claude to Train Grok",
+      "url": "https://decrypt.co/385814/spacex-stock-sinks-musk-engineers-secretly-using-claude-train-grok",
+      "pubDate": "Wed, 30 Dec 2026 17:46:32 +0000",
+      "summary": "SpaceX reportedly cut off employees' access to Claude in November after Anthropic complained about how engineers were using its AI. Tesla staff lost access for a few days as well."
+    },
+    {
+      "source": "Decrypt",
+      "title": "21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs",
+      "url": "https://decrypt.co/385812/21shares-closing-dogecoin-ethereum-solana-etfs",
+      "pubDate": "Wed, 30 Dec 2026 17:01:02 +0000",
+      "summary": "The Swiss issuer will liquidate its Dogecoin (TDOG), Ethereum Staking (TETH) and Solana Staking (TSOL) funds by early February, less than a year after launching them to muted demand."
+    },
+    {
+      "source": "Decrypt",
+      "title": "Coinbase Confirms Christmas Day Hack Cost It $87.5 Million, Blames It on Solana Deposit Bug in Its Software",
       "url": "https://decrypt.co/385809/coinbase-hack-cost-87-5-million-solana-bug",
       "pubDate": "Wed, 30 Dec 2026 16:36:58 +0000",
       "summary": "An attacker exploited a bug in the company's Solana deposit software to withdraw the funds, Coinbase says."
     },
     {
-      "source": "CoinTelegraph",
-      "title": "Bitcoin price tests $49K as markets brace for Fed minutes",
-      "url": "https://cointelegraph.com/markets/bitcoin-price-tests-49k-as-markets-brace-for-fed-minutes",
-      "pubDate": "Wed, 30 Dec 2026 15:59:01 +0000",
-      "summary": "Bitcoin gained ground as investors weighed the outlook for monetary tightening in early 2027."
+      "source": "Decrypt",
+      "title": "The Year in Crypto ETFs 2026: Wall Street Built More Doors as Investors Headed for the Exits",
+      "url": "https://decrypt.co/385785/year-crypto-etfs-2026-wall-street-built-more-doors-investors-head-exits",
+      "pubDate": "Wed, 30 Dec 2026 11:01:03 +0000",
+      "summary": "Morgan Stanley, BlackRock and Bitwise all launched new crypto funds this year. Meanwhile, spot Bitcoin ETFs are all but finished for 2026."
+    },
+    {
+      "source": "Decrypt",
+      "title": "The Year in Bitcoin 2026: War and Cryptography Threats Scare Investors",
+      "url": "https://decrypt.co/385031/the-year-in-bitcoin-2026-war-and-cryptography-threats-scare-investors",
+      "pubDate": "Wed, 23 Dec 2026 20:01:02 +0000",
+      "summary": "Bitcoin tumbled over the course of the year after war, rising rates, and AI-driven cryptography fears rattled investors."
+    },
+    {
+      "source": "The Block",
+      "title": "Trump signs DEATH BETS Act, banning prediction market bets on war and assassination",
+      "url": "https://www.theblock.co/news/regulation/2026-12-30-trump-signs-death-bets-act-banning-prediction-market-bets-on-war-and-assassination-458058",
+      "pubDate": "Wed, 30 Dec 2026 19:13:50 +0000",
+      "summary": "One of the bill's sponsors, Sen. Adam Schiff, D-Calif., called it the first bill regulating prediction markets to pass in this Congress."
+    },
+    {
+      "source": "The Block",
+      "title": "Bitcoin mining difficulty drops 5.9%, making 2026 its first down year ever",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-27-bitcoin-mining-difficulty-drops-5-9-making-2026-its-first-down-year-ever-457880",
+      "pubDate": "Sun, 27 Dec 2026 21:20:35 +0000",
+      "summary": "Miner revenue hit an all-time low earlier this month, per Luxor's hashprice estimate, as more and more BTC miners pivot to AI."
+    },
+    {
+      "source": "The Block",
+      "title": "Bitcoin ETFs see $282 million Christmas Eve rebound while Zcash's fund takes the crown",
+      "url": "https://www.theblock.co/news/markets/2026-12-27-bitcoin-etfs-see-282-million-christmas-eve-rebound-while-zcashs-fund-takes-the-crown-457874",
+      "pubDate": "Sun, 27 Dec 2026 18:59:19 +0000",
+      "summary": "Bitcoin and Ethereum ETFs saw modest inflows, but Grayscale's Zcash ETF outperformed all crypto funds last trading week."
     },
     {
       "source": "The Block",
@@ -31,6 +122,90 @@
       "url": "https://www.theblock.co/news/web3/2026-12-30-record-crypto-hack-in-2026-defillama-454701",
       "pubDate": "Wed, 30 Dec 2026 09:01:02 +0000",
       "summary": "The largest losses stemmed primarily from failures in key management, infrastructure, and processes rather than isolated smart-contract bugs."
+    },
+    {
+      "source": "The Block",
+      "title": "Judge blocks U.S. approval of single-stock bets on Kalshi, Coinbase and Bitnomial",
+      "url": "https://www.theblock.co/news/policy/2026-12-29-judge-blocks-u-s-approval-of-single-stock-bets-on-kalshi-coinbase-and-bitnomial",
+      "pubDate": "Tue, 29 Dec 2026 19:11:41 +0000",
+      "summary": "A Wall Street group whose members include Cboe and Citadel Securities won a preliminary injunction."
+    },
+    {
+      "source": "The Block",
+      "title": "Zcash unveils Hinoki upgrade to further protect private payments from quantum computers",
+      "url": "https://www.theblock.co/news/tech/2026-12-29-zcash-unveils-hinoki-upgrade",
+      "pubDate": "Tue, 29 Dec 2026 15:36:05 +0000",
+      "summary": "Developers are targeting January to bring the system to Ironwood."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "FOMC minutes show Fed going full hawk; Nasdaq sinks to session low",
+      "url": "https://www.coindesk.com/markets/2026/12/30/fomc-minutes-show-fed-going-full-hawk-nasdaq-sinks-to-session-low",
+      "pubDate": "Wed, 30 Dec 2026 19:32:04 +0000",
+      "summary": "Almost all participants said further rate hikes would be appropriate, according to the minutes of the Federal Open Market Committee's early December policy meeting."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "New York says new stablecoin regime meets GENIUS Act standards",
+      "url": "https://www.coindesk.com/policy/2026/12/30/new-york-says-new-stablecoin-regime-meets-genius-act-standards",
+      "pubDate": "Wed, 30 Dec 2026 16:47:55 +0000",
+      "summary": "The state is seeking to certify its stablecoin issuer guidance as compliant with the federal law that's going into effect in 19 days."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Coinbase says Solana deposit bug behind $87.5 million hack of corporate funds",
+      "url": "https://www.coindesk.com/business/2026/12/30/coinbase-says-solana-deposit-bug-behind-usd87-5-million-hack-of-corporate-funds",
+      "pubDate": "Wed, 30 Dec 2026 15:11:40 +0000",
+      "summary": "The exchange said customer assets were untouched, and the attacker rehearsed the exploit for months."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Crypto Long & Short: 10 crypto predictions for 2027 and a report card for 2026",
+      "url": "https://www.coindesk.com/coindesk-indices/2026/12/30/crypto-long-and-short-10-crypto-predictions-for-2027-and-a-report-card-for-2026",
+      "pubDate": "Wed, 30 Dec 2026 15:00:53 +0000",
+      "summary": "AI agents are starting to pay with stablecoins, and AI models are testing the cryptography that protects blockchains."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Bittensor founder pledges to repay users after reported $36 million TAO hack",
+      "url": "https://www.coindesk.com/tech/2026/12/30/bittensor-founder-pledges-to-repay-users-after-reported-usd36-million-tao-hack",
+      "pubDate": "Wed, 30 Dec 2026 13:01:01 +0000",
+      "summary": "Some 91,000 TAO has reportedly been recovered, while the attacker converted tokens moved across three blockchains into more than $12 million in ether."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Crypto exchanges warn European users of trading, withdrawal restrictions as tax deadline looms",
+      "url": "https://www.coindesk.com/policy/2026/12/30/crypto-exchanges-warn-european-users-of-trading-withdrawal-restrictions-as-tax-deadline-looms",
+      "pubDate": "Wed, 30 Dec 2026 11:55:26 +0000",
+      "summary": "Exchanges like Bitvavo, Bybit EU, and Bitonic warned users of trading or withdrawal blocks if they failed to provide details."
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "Ledger CTO calls out AI researchers for never showing the evidence behind cryptography claims",
+      "url": "https://cryptoslate.com/ledger-cto-calls-out-ai-researchers-for-never-showing-the-evidence-behind-cryptography-claims/",
+      "pubDate": "Wed, 30 Dec 2026 19:00:36 +0000",
+      "summary": "Project ManhattAIn shared a file hash after falling short of its goal to let outsiders check a claim about the math behind Bitcoin signatures."
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "Ethereum validators can stay online and still miss a block reward starting Jan. 7",
+      "url": "https://cryptoslate.com/ethereum-validators-can-stay-online-and-still-miss-a-block-reward-starting-jan-7/",
+      "pubDate": "Wed, 30 Dec 2026 09:31:59 +0000",
+      "summary": "The Ethereum Foundation warns that an outdated node can propose a block its peers reject, weeks before Glamsterdam changes how builders compete."
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "Coinbase (COIN) Puts Christmas Exploit Loss at $87.5 Million as Security Chief Says Customers Lost Nothing",
+      "url": "https://bitcoinmagazine.com/news/coinbase-coin-puts-christmas-exploit-loss",
+      "pubDate": "Wed, 30 Dec 2026 16:16:26 +0000",
+      "summary": "Coinbase said an attacker used a flaw in its Solana deposit processing to make fake deposits across 54 accounts, and that the attacker had tested the method since May 2025."
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "Bitcoin Price Holds Near $48,600 and Heads for Worst Year Since 2022 as Fed Minutes Loom",
+      "url": "https://bitcoinmagazine.com/markets/bitcoin-price-holds-near-48600",
+      "pubDate": "Wed, 30 Dec 2026 13:57:01 +0000",
+      "summary": "Bitcoin price action remains under pressure heading into year-end with Fed minutes due."
     }
   ]
 }
