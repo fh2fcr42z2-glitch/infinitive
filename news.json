@@ -1,1 +1,141 @@
-PLACEHOLDER
+{
+  "asof": "2026-12-30T21:02:03Z",
+  "stamp": "NEWS HUB. Headlines only. Not a ticket. DO NOT BUY from a headline.",
+  "feeds": [
+    "https://cointelegraph.com/rss",
+    "https://decrypt.co/feed",
+    "https://www.theblock.co/rss.xml",
+    "https://cryptoslate.com/feed/",
+    "https://bitcoinmagazine.com/.rss/full/",
+    "https://www.coindesk.com/arc/outboundfeeds/rss",
+    "https://rekt.news"
+  ],
+  "items": [
+    {
+      "source": "CoinTelegraph",
+      "title": "Zcash nears $1K, heads for back-to-back annual gains despite crypto downturn",
+      "url": "https://cointelegraph.com/news/zcash-nears-1k-back-to-back-annual-gains-despite-crypto-downturn?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Wed, 30 Dec 2026 20:04:25 +0000",
+      "summary": "Zcash's native token ZEC is up more than 80% this year as ETF inflows exceed $260 million and developers work to improve network security."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "New York overhauls stablecoin rules ahead of GENIUS Act rollout",
+      "url": "https://cointelegraph.com/news/new-york-overhauls-stablecoin-rules-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Wed, 30 Dec 2026 19:38:27 +0000",
+      "summary": "The state updated its regulatory framework as it seeks federal certification to continue supervising stablecoin issuers."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Ethereum researcher claims AI advance that could weaken crypto wallet security",
+      "url": "https://cointelegraph.com/news/ethereum-foundation-researcher-claims-unverified-advance-in-elliptic-curve-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Wed, 30 Dec 2026 19:09:45 +0000",
+      "summary": "Researchers claim to have developed a faster method for attacking two elliptic curves using conventional computers, though Bitcoin and Ethereum face no immediate threat."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Bittensor co-founder pledges to repay users after $39M hack",
+      "url": "https://cointelegraph.com/news/bittensor-co-founder-pledges-reimburse-users-following-39m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Wed, 30 Dec 2026 18:25:50 +0000",
+      "summary": "Around $14 million in stolen TAO has been recovered as the decentralized AI network delays resuming operations."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Why Coinbase may need a new clearinghouse for Bitcoin perpetuals",
+      "url": "https://cointelegraph.com/news/why-coinbase-may-need-new-clearinghouse-bitcoin-perpetuals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Wed, 30 Dec 2026 16:21:32 +0000",
+      "summary": "A legal challenge by CME could force Coinbase to seek a new clearing partner for its leveraged Bitcoin perpetuals business in the US."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Bitcoin price tests $49K as markets brace for Fed minutes",
+      "url": "https://cointelegraph.com/markets/bitcoin-price-tests-49k-as-markets-brace-for-fed-minutes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Wed, 30 Dec 2026 15:59:01 +0000",
+      "summary": "Bitcoin gained ground as investors weighed the outlook for monetary tightening in early 2027."
+    },
+    {
+      "source": "Decrypt",
+      "title": "Meta's AI Chief Apologizes After Leaked Audio Reveals What He Thinks of Human Workers",
+      "url": "https://decrypt.co/385846/meta-ai-chief-apologizes-leaked-audio-reveals",
+      "pubDate": "Wed, 30 Dec 2026 20:56:52 +0000",
+      "summary": "Alexandr Wang called humans 'so stupid' and described a future where AI replaces entrepreneurs and tech giants drain the economy. He says he was asked to be deliberately provocative"
+    },
+    {
+      "source": "Decrypt",
+      "title": "An Anonymous GitHub User May Have Solved One of Math's Biggest Problems With Claude",
+      "url": "https://decrypt.co/385827/anonymous-github-user-solved-math-biggest-problems-claude",
+      "pubDate": "Wed, 30 Dec 2026 18:46:04 +0000",
+      "summary": "An MIT mathematician has already run eight checks on the mysterious submission, with six passing and none failing. Some clues point to Anthropic's Claude having a hand in the proof."
+    },
+    {
+      "source": "Decrypt",
+      "title": "SpaceX Stock Sinks After Musk's Engineers Get Caught Secretly Using Claude to Train Grok",
+      "url": "https://decrypt.co/385814/spacex-stock-sinks-musk-engineers-secretly-using-claude-train-grok",
+      "pubDate": "Wed, 30 Dec 2026 17:46:32 +0000",
+      "summary": "SpaceX reportedly cut off employees' access to Claude in November after Anthropic complained about how engineers were using its AI. Tesla staff lost access for a few days as well."
+    },
+    {
+      "source": "Decrypt",
+      "title": "21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs",
+      "url": "https://decrypt.co/385812/21shares-closing-dogecoin-ethereum-solana-etfs",
+      "pubDate": "Wed, 30 Dec 2026 17:01:02 +0000",
+      "summary": "The Swiss issuer will liquidate its Dogecoin (TDOG), Ethereum Staking (TETH) and Solana Staking (TSOL) funds by early February, less than a year after launching them to muted demand."
+    },
+    {
+      "source": "Decrypt",
+      "title": "Coinbase Confirms Christmas Day Hack Cost It $87.5 Million, Blames It on Solana Deposit Bug in Its Software",
+      "url": "https://decrypt.co/385809/coinbase-hack-cost-87-5-million-solana-bug",
+      "pubDate": "Wed, 30 Dec 2026 16:36:58 +0000",
+      "summary": "An attacker exploited a bug in the company's Solana deposit software to withdraw the funds, Coinbase says."
+    },
+    {
+      "source": "Decrypt",
+      "title": "The Year in Crypto ETFs 2026: Wall Street Built More Doors as Investors Headed for the Exits",
+      "url": "https://decrypt.co/385785/year-crypto-etfs-2026-wall-street-built-more-doors-investors-head-exits",
+      "pubDate": "Wed, 30 Dec 2026 11:01:03 +0000",
+      "summary": "Morgan Stanley, BlackRock and Bitwise all launched new crypto funds this year. Meanwhile, spot Bitcoin ETFs are all but finished for 2026."
+    },
+    {
+      "source": "The Block",
+      "title": "Trump signs DEATH BETS Act, banning prediction market bets on war and assassination",
+      "url": "https://www.theblock.co/news/regulation/2026-12-30-trump-signs-death-bets-act-banning-prediction-market-bets-on-war-and-assassination-458058",
+      "pubDate": "Wed, 30 Dec 2026 19:13:50 +0000",
+      "summary": "One of the bill's sponsors, Sen. Adam Schiff, D-Calif., called it the first bill regulating prediction markets to pass in this Congress."
+    },
+    {
+      "source": "The Block",
+      "title": "The Trillion-Dollar Haircut: ETF carnage and market drawdown",
+      "url": "https://www.theblock.co/newsletters/data-and-insights/2026-12-30-the-trillion-dollar-haircut-etf-carnage-456572",
+      "pubDate": "Wed, 30 Dec 2026 17:35:00 +0000",
+      "summary": "The Trillion-Dollar Haircut Total crypto market cap stands at $1.8 trillion, down 58% from its 2025 peak of $4.3 trillion. Bitcoin fell below $41K in early December 2026, its lowest since January 2024, while its market cap briefly dropped under $1T, also a first since 2024."
+    },
+    {
+      "source": "The Block",
+      "title": "New York regulator aligns stablecoin rules with GENIUS Act ahead of January rollout",
+      "url": "https://www.theblock.co/news/regulation/2026-12-30-new-york-regulator-aligns-stablecoin-rules-with-genius-act-ahead-of-january-rollout-458052",
+      "pubDate": "Wed, 30 Dec 2026 17:22:18 +0000",
+      "summary": "New York's top financial regulator is synchronizing its stablecoin regulation with the GENIUS Act, which became law last year."
+    },
+    {
+      "source": "The Block",
+      "title": "Ethereum researcher says AI-assisted method beats standard attack on two elliptic curves, withholds details",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-30-ethereum-researcher-says-ai-assisted-method-beats-standard-attack-on-two-elliptic-curves-withholds-details-458042",
+      "pubDate": "Wed, 30 Dec 2026 15:40:48 +0000",
+      "summary": "Antonio Sanso said his team's AI-assisted cryptanalysis now outperforms the standard method to crack the P-521 curve, with P-256 still under development."
+    },
+    {
+      "source": "The Block",
+      "title": "Satoshi's estimated Bitcoin fortune exceeds public trackers by $1 billion, Coinbase director says",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-30-satoshis-estimated-bitcoin-fortune-exceeds-public-trackers-by-1-billion-coinbase-director-says-458033",
+      "pubDate": "Wed, 30 Dec 2026 14:46:11 +0000",
+      "summary": "A Coinbase executive has released his findings on the Bitcoin creator's early mining activity, inviting independent examination of the data."
+    },
+    {
+      "source": "The Block",
+      "title": "Crypto hack losses hit a record $9 billion in 2026, more than tripling 2025 levels: DefiLlama",
+      "url": "https://www.theblock.co/news/web3/2026-12-30-record-crypto-hack-in-2026-defillama-454701",
+      "pubDate": "Wed, 30 Dec 2026 09:01:02 +0000",
+      "summary": "The largest losses stemmed primarily from failures in key management, infrastructure, and processes rather than isolated smart-contract bugs."
+    }
+  ]
+}
