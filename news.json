@@ -1,5 +1,5 @@
 {
-  "asof": "2026-12-30T16:03:35Z",
+  "asof": "2026-12-30T17:03:10Z",
   "stamp": "NEWS HUB. Headlines only. Not a ticket. DO NOT BUY from a headline.",
   "feeds": [
     "https://cointelegraph.com/rss",
@@ -13,150 +13,17 @@
   "items": [
     {
       "source": "CoinTelegraph",
-      "title": "Zcash co-founder aims to make privacy proofs quantum-resistant within weeks",
-      "url": "https://cointelegraph.com/news/zcash-co-founder-quantum-proof-private-transactions-weeks",
-      "pubDate": "Wed, 30 Dec 2026 13:48:57 +0000",
-      "summary": "The proposed Hinoki upgrade would replace the cryptographic proofs underpinning Zcash's Ironwood shielded pool with quantum-resistant alternatives."
+      "title": "Why Coinbase may need a new clearinghouse for Bitcoin perpetuals",
+      "url": "https://cointelegraph.com/news/why-coinbase-may-need-new-clearinghouse-bitcoin-perpetuals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Wed, 30 Dec 2026 16:21:32 +0000",
+      "summary": "A legal challenge by CME could force Coinbase to seek a new clearing partner for its leveraged Bitcoin perpetuals business in the US."
     },
     {
       "source": "CoinTelegraph",
-      "title": "US judge freezes approvals for stock perps on Coinbase and Kalshi",
-      "url": "https://cointelegraph.com/news/us-judge-cftc-stock-perpetual-coinbase-bitnomial-kalshi",
-      "pubDate": "Wed, 30 Dec 2026 13:07:52 +0000",
-      "summary": "CFTC Chairman Michael Selig said the agency plans to appeal the ruling, which affects contracts on Coinbase, Bitnomial and Kalshi."
-    },
-    {
-      "source": "CoinTelegraph",
-      "title": "Coinbase exec links another $1B in Bitcoin to Satoshi Nakamoto",
-      "url": "https://cointelegraph.com/news/satoshi-nakamoto-extra-20800-bitcoin",
-      "pubDate": "Wed, 30 Dec 2026 11:44:23 +0000",
-      "summary": "Coinbase director Conor Grogan analyzed Bitcoin's earliest mining activity and identified another 20,800 BTC potentially belonging to Satoshi Nakamoto."
-    },
-    {
-      "source": "CoinTelegraph",
-      "title": "Three ways crypto could deepen its ties with Wall Street in 2027",
-      "url": "https://cointelegraph.com/magazine/three-ways-crypto-deepen-ties-wall-street-2027",
-      "pubDate": "Wed, 30 Dec 2026 11:00:00 +0000",
-      "summary": "Tokenized financial assets, institutional Bitcoin investments and prediction markets are among trends that may shape adoption in 2027."
-    },
-    {
-      "source": "The Block",
-      "title": "Crypto hack losses hit a record $9 billion in 2026, more than tripling 2025 levels: DefiLlama",
-      "url": "https://www.theblock.co/news/web3/2026-12-30-record-crypto-hack-in-2026-defillama-454701",
-      "pubDate": "Wed, 30 Dec 2026 09:01:02 +0000",
-      "summary": "The largest losses stemmed primarily from failures in key management, infrastructure, and processes rather than isolated smart-contract bugs."
-    },
-    {
-      "source": "The Block",
-      "title": "Initia sunsets blockchain after losing $6.8 million in string of exploits, migrates token to Ethereum",
-      "url": "https://www.theblock.co/news/ecosystems/2026-12-29-initia-sunsets-blockchain-losing-6-8-million-string-exploits-migrates-token-ethereum-457994",
-      "pubDate": "Tue, 29 Dec 2026 16:17:58 +0000",
-      "summary": "Initia is shutting down its blockchain after three exploits cost the network roughly $6.8 million."
-    },
-    {
-      "source": "The Block",
-      "title": "Judge halts CFTC approval of single-stock perpetual futures, says agency acted unlawfully",
-      "url": "https://www.theblock.co/news/regulation/2026-12-29-judge-halts-cftc-approval-single-stock-perpetual-futures-says-agency-acted-unlawfully-458004",
-      "pubDate": "Tue, 29 Dec 2026 18:54:26 +0000",
-      "summary": "Following the CFTC's green light for single-stock perpetuals, the Capital Markets Alliance, including Citadel Securities, sued the agency."
-    },
-    {
-      "source": "CryptoSlate",
-      "title": "Bittensor stopped producing blocks, but one wallet kept selling Wrapped TAO on Ethereum",
-      "url": "https://cryptoslate.com/bittensor-stopped-producing-blocks-but-one-wallet-kept-selling-wrapped-tao-on-ethereum/",
-      "pubDate": "Wed, 30 Dec 2026 12:31:34 +0000",
-      "summary": "Etherscan shows two nearly identical transfers less than 13 minutes apart, leaving the source of the ether unclear."
-    },
-    {
-      "source": "CryptoSlate",
-      "title": "Brazilian crypto exchange hack exposes the limits of proof of reserves",
-      "url": "https://cryptoslate.com/brazilian-crypto-exchange-hack-exposes-the-limits-of-proof-of-reserves/",
-      "pubDate": "Wed, 30 Dec 2026 11:31:03 +0000",
-      "summary": "The exchange said it was tracing assets after a wallet incident, leaving customers without a loss estimate or a reopening date."
-    },
-    {
-      "source": "CryptoSlate",
-      "title": "21Shares shuts down Solana ETF after $100 million in net outflows",
-      "url": "https://cryptoslate.com/21shares-shuts-down-solana-etf-after-100-million-in-net-outflows/",
-      "pubDate": "Wed, 30 Dec 2026 13:40:58 +0000",
-      "summary": "Farside's figures show how heavily Solana ETF inflows favored BSOL, while TSOL holders face a week between trading and valuation."
-    },
-    {
-      "source": "CryptoSlate",
-      "title": "US judge freezes stock perpetuals approvals but leaves Kalshi's Bitcoin contract untouched",
-      "url": "https://cryptoslate.com/us-judge-freezes-stock-perpetuals-approvals-but-leaves-kalshis-bitcoin-contract-untouched/",
-      "pubDate": "Wed, 30 Dec 2026 10:31:01 +0000",
-      "summary": "The injunction suspends Bitnomial's stock approval but leaves the exchange's proposed role in Payward's US Hyperliquid markets open."
-    },
-    {
-      "source": "CryptoSlate",
-      "title": "Kraken struggles to restore bank transfers across Brazil, Mexico and Argentina",
-      "url": "https://cryptoslate.com/kraken-struggles-to-restore-bank-transfers-across-brazil-mexico-and-argentina/",
-      "pubDate": "Wed, 30 Dec 2026 15:00:00 +0000",
-      "summary": "Kraken's Dec. 29 update left restoration unconfirmed, and the exchange says accounts supporting Argentine pesos have no backup funding method."
-    },
-    {
-      "source": "Decrypt",
-      "title": "The Year in Crypto ETFs 2026: Wall Street Built More Doors as Investors Headed for the Exits",
-      "url": "https://decrypt.co/385785/year-crypto-etfs-2026-wall-street-built-more-doors-investors-head-exits",
-      "pubDate": "Wed, 30 Dec 2026 11:01:03 +0000",
-      "summary": "Morgan Stanley, BlackRock and Bitwise all launched new crypto funds this year. Meanwhile, spot Bitcoin ETFs are all but certain to post their first year of net outflows."
-    },
-    {
-      "source": "Decrypt",
-      "title": "Coinbase Hacker Prepped for 19 Months, Stole $87 Million, Analysts Say",
-      "url": "https://decrypt.co/385765/coinbase-hacker-19-months-preparations-estimates-loss",
-      "pubDate": "Tue, 29 Dec 2026 21:36:03 +0000",
-      "summary": "Analytics firm BitOK traced 340 test operations and at least 57 Coinbase accounts behind the Christmas Day exploit. The exchange has not said how much it lost."
-    },
-    {
-      "source": "Decrypt",
-      "title": "CFTC Overstepped in Approving Stock Perps, Judge Rules, Halting Kalshi and Coinbase Bets",
-      "url": "https://decrypt.co/385762/cftc-overstepped-approving-stock-perps-kalshi-coinbase",
-      "pubDate": "Tue, 29 Dec 2026 20:08:10 +0000",
-      "summary": "Judge Lorna Schofield stayed the CFTC's approval of never-expiring single-stock futures, finding the agency likely overstepped."
-    },
-    {
-      "source": "The Block",
-      "title": "Massachusetts judge holds firm, denies Kalshi's bid to dismiss state's sports betting lawsuit",
-      "url": "https://www.theblock.co/news/regulation/2026-12-29-massachusetts-judge-firm-denies-kalshis-bid-dismiss-states-sports-betting-lawsuit-458013",
-      "pubDate": "Wed, 30 Dec 2026 01:07:39 +0000",
-      "summary": "A judge denied Kalshi's motion to dismiss the state's complaint, which alleges the platform illegally offered sports betting."
-    },
-    {
-      "source": "The Block",
-      "title": "Artemis shuts down crypto business following acquisition by Token Terminal",
-      "url": "https://www.theblock.co/news/business/2026-12-29-artemis-shuts-down-crypto-business-457964",
-      "pubDate": "Tue, 29 Dec 2026 09:17:57 +0000",
-      "summary": "Artemis co-founder Jon Ma said the company discontinued its crypto services, including Classic Terminal and Artemis Sheets Plugin."
-    },
-    {
-      "source": "The Block",
-      "title": "South Korea to ease restrictions to promote blockchain adoption among financial institutions",
-      "url": "https://www.theblock.co/news/regulation/2026-12-29-south-korea-ease-regulations-promote-blockchain-457955",
-      "pubDate": "Tue, 29 Dec 2026 08:12:31 +0000",
-      "summary": "South Korea's Fair Trade Commission also announced plans to allow liquidity providers to reduce concentration in large crypto exchanges."
-    },
-    {
-      "source": "CoinTelegraph",
-      "title": "Bittensor stops producing blocks amid suspected crypto exploit",
-      "url": "https://cointelegraph.com/news/bittensor-halts-block-production-suspected-12m-exploit",
-      "pubDate": "Wed, 30 Dec 2026 10:01:06 +0000",
-      "summary": "About $39 million worth of TAO left five Bittensor accounts before block production stopped, while Wrapped TAO plunged 77%."
-    },
-    {
-      "source": "CoinDesk",
-      "title": "Bittensor founder pledges to repay users after reported $36 million TAO hack",
-      "url": "https://www.coindesk.com/tech/2026/12/30/bittensor-founder-pledges-to-repay-users-after-reported-usd36-million-tao-hack",
-      "pubDate": "Wed, 30 Dec 2026 13:01:01 +0000",
-      "summary": "Some 91,000 TAO has reportedly been recovered, while the attacker converted tokens moved across three blockchains into more than $12 million in ether."
-    },
-    {
-      "source": "CoinDesk",
-      "title": "Crypto exchanges warn European users of trading, withdrawal restrictions as tax deadline looms",
-      "url": "https://www.coindesk.com/policy/2026/12/30/crypto-exchanges-warn-european-users-of-trading-withdrawal-restrictions-as-tax-deadline-looms",
-      "pubDate": "Wed, 30 Dec 2026 11:55:26 +0000",
-      "summary": "Exchanges like Bitvavo, Bybit EU, and Bitonic warned users of trading or withdrawal blocks if they failed to provide details."
+      "title": "Bitcoin price tests $49K as markets brace for Fed minutes",
+      "url": "https://cointelegraph.com/markets/bitcoin-price-tests-49k-as-markets-brace-for-fed-minutes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Wed, 30 Dec 2026 15:59:01 +0000",
+      "summary": "Bitcoin gained ground as investors weighed the outlook for monetary tightening in early 2027."
     }
   ]
 }
