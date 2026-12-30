@@ -1,1 +1,36 @@
-PLACEHOLDER_FULL_CONTENT
+{
+  "asof": "2026-12-30T17:03:10Z",
+  "stamp": "NEWS HUB. Headlines only. Not a ticket. DO NOT BUY from a headline.",
+  "feeds": [
+    "https://cointelegraph.com/rss",
+    "https://decrypt.co/feed",
+    "https://www.theblock.co/rss.xml",
+    "https://cryptoslate.com/feed/",
+    "https://bitcoinmagazine.com/.rss/full/",
+    "https://www.coindesk.com/arc/outboundfeeds/rss",
+    "https://rekt.news"
+  ],
+  "items": [
+    {
+      "source": "Decrypt",
+      "title": "Coinbase Confirms Christmas Day Hack Cost It $87.5 Million, Blames It on Solana Bug",
+      "url": "https://decrypt.co/385809/coinbase-hack-cost-87-5-million-solana-bug",
+      "pubDate": "Wed, 30 Dec 2026 16:36:58 +0000",
+      "summary": "An attacker exploited a bug in the company's Solana deposit software to withdraw the funds, Coinbase says."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Bitcoin price tests $49K as markets brace for Fed minutes",
+      "url": "https://cointelegraph.com/markets/bitcoin-price-tests-49k-as-markets-brace-for-fed-minutes",
+      "pubDate": "Wed, 30 Dec 2026 15:59:01 +0000",
+      "summary": "Bitcoin gained ground as investors weighed the outlook for monetary tightening in early 2027."
+    },
+    {
+      "source": "The Block",
+      "title": "Crypto hack losses hit a record $9 billion in 2026, more than tripling 2025 levels: DefiLlama",
+      "url": "https://www.theblock.co/news/web3/2026-12-30-record-crypto-hack-in-2026-defillama-454701",
+      "pubDate": "Wed, 30 Dec 2026 09:01:02 +0000",
+      "summary": "The largest losses stemmed primarily from failures in key management, infrastructure, and processes rather than isolated smart-contract bugs."
+    }
+  ]
+}
