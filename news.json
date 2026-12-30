@@ -1,1 +1,29 @@
-PLACEHOLDER
+{
+  "asof": "2026-12-30T13:03:51Z",
+  "stamp": "NEWS HUB. Headlines only. Not a ticket. DO NOT BUY from a headline.",
+  "feeds": [
+    "https://cointelegraph.com/rss",
+    "https://decrypt.co/feed",
+    "https://www.theblock.co/rss.xml",
+    "https://cryptoslate.com/feed/",
+    "https://bitcoinmagazine.com/.rss/full/",
+    "https://www.coindesk.com/arc/outboundfeeds/rss",
+    "https://rekt.news"
+  ],
+  "items": [
+    {
+      "source": "CoinTelegraph",
+      "title": "Coinbase exec links another $1B in Bitcoin to Satoshi Nakamoto",
+      "url": "https://cointelegraph.com/news/satoshi-nakamoto-extra-20800-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Wed, 30 Dec 2026 11:44:23 +0000",
+      "summary": "Coinbase director Conor Grogan analyzed Bitcoin\u2019s earliest mining activity and identified another 20,800 BTC potentially belonging to Satoshi Nakamoto."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Three ways crypto could deepen its ties with Wall Street in 2027",
+      "url": "https://cointelegraph.com/magazine/three-ways-crypto-deepen-ties-wall-street-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Wed, 30 Dec 2026 11:00:00 +0000",
+      "summary": "Tokenized financial assets, institutional Bitcoin investments and prediction markets emerging as new financial data tools are some of the crypto trends that may shape the sector\u2019s adoption in 2027."
+    }
+  ]
+}
