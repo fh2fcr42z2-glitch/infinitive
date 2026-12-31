@@ -47,11 +47,25 @@
       "summary": "US spot Bitcoin ETFs are on track for their first year of net outflows since launching in 2024, with investors pulling $7.34 billion so far this year."
     },
     {
+      "source": "CoinTelegraph",
+      "title": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
+      "url": "https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated",
+      "pubDate": "Thu, 31 Dec 2026 02:14:05 +0000",
+      "summary": "Bitcoin's early Thursday rally came amid quantum-security developments and hawkish Fed minutes."
+    },
+    {
       "source": "Decrypt",
       "title": "How AI and Quantum Fears Crashed Bitcoin in 2026",
       "url": "https://decrypt.co/385788/how-ai-quantum-fears-crashed-bitcoin-2026",
       "pubDate": "Thu, 31 Dec 2026 16:01:03 +0000",
       "summary": "In one week in December, a government warning and a vague disclosure from AI labs sent Bitcoin below $50,000. Here's what happened, what's actually at risk, and what comes next."
+    },
+    {
+      "source": "Decrypt",
+      "title": "Coinbase Confirms Christmas Day Hack Cost It $87.5 Million, Blames It on Solana Deposit Bug in Its Software",
+      "url": "https://decrypt.co/385809/coinbase-hack-cost-87-5-million-solana-bug",
+      "pubDate": "Wed, 30 Dec 2026 16:36:58 +0000",
+      "summary": "An attacker exploited a bug in the company's Solana deposit software to withdraw the funds, Coinbase says."
     },
     {
       "source": "The Block",
@@ -61,11 +75,25 @@
       "summary": "RWA Value Rises 65% as Treasuries Flatline. Tokenized RWAs had another big year in 2026."
     },
     {
+      "source": "The Block",
+      "title": "Crypto hack losses hit a record $9 billion in 2026, more than tripling 2025 levels: DefiLlama",
+      "url": "https://www.theblock.co/news/web3/2026-12-30-record-crypto-hack-in-2026-defillama-454701",
+      "pubDate": "Wed, 30 Dec 2026 09:01:02 +0000",
+      "summary": "The largest losses stemmed primarily from failures in key management, infrastructure, and processes rather than isolated smart-contract bugs."
+    },
+    {
       "source": "CryptoSlate",
       "title": "Bitcoin came within $105 of a liquidation zone as Binance and Coinbase traders lined up on opposite sides",
       "url": "https://cryptoslate.com/bitcoin-came-within-105-of-a-liquidation-zone-as-binance-and-coinbase-traders-lined-up-on-opposite-sides/",
       "pubDate": "Thu, 31 Dec 2026 16:45:02 +0000",
       "summary": "Crypto Reaper estimates $44.8 million in bullish bets could face liquidation near that level."
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "Why Bitcoin longs can still pay shorts when Binance perpetuals trade below spot",
+      "url": "https://cryptoslate.com/why-bitcoin-longs-can-still-pay-shorts-when-binance-perpetuals-trade-below-spot/",
+      "pubDate": "Thu, 31 Dec 2026 11:35:04 +0000",
+      "summary": "At the first Dec. 30 rate reported by Fibonomy, a $100,000 long would have owed $6.10 regardless of its entry price."
     },
     {
       "source": "Bitcoin Magazine",
@@ -75,11 +103,25 @@
       "summary": "The bitcoin price surged to $49,946.35 on Wednesday evening, up 3.8% from its early-afternoon low."
     },
     {
+      "source": "Bitcoin Magazine",
+      "title": "Waystone Compromise Brings Bitcoin Developers Closer to Post-Quantum Upgrade",
+      "url": "https://bitcoinmagazine.com/news/waystone-compromise-bitcoin-post-quantum-upgrade",
+      "pubDate": "Wed, 30 Dec 2026 22:34:33 +0000",
+      "summary": "Waystone and the rival Hashstone proposal now share the same basic approach to a new bitcoin output type after the Waystone team agreed to allow standalone secp256k1."
+    },
+    {
       "source": "CoinDesk",
       "title": "'NYE day massacre': Bond market melts down, hitting bitcoin, as Trump approves copper tariffs, mulls Iran strikes",
       "url": "https://www.coindesk.com/markets/2026/12/31/nye-day-massacre-bond-market-melts-down-hitting-bitcoin-as-trump-approves-copper-tariffs-mulls-iran-strikes",
       "pubDate": "Thu, 31 Dec 2026 16:02:46 +0000",
       "summary": "The president approved a 15% tariff on copper imports, and is also reportedly considering major military strikes against Iran."
+    },
+    {
+      "source": "The Block",
+      "title": "NSA issues follow-up notice flagging elliptic-curve algorithms for urgent post-quantum migration",
+      "url": "https://www.theblock.co/news/defi/2026-12-31-nsa-follow-up-notice-post-quantum-migration-458072",
+      "pubDate": "Thu, 31 Dec 2026 07:42:59 +0000",
+      "summary": "The agencies again called for expeditious migration to PQC with an increased sense of urgency and prioritization."
     }
   ]
 }
