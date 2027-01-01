@@ -1,1 +1,183 @@
-PLACEHOLDER_WILL_FAIL
+{
+  "asof": "2027-01-01T01:03:15Z",
+  "stamp": "NEWS HUB. Headlines only. Not a ticket. DO NOT BUY from a headline.",
+  "feeds": [
+    "https://cointelegraph.com/rss",
+    "https://decrypt.co/feed",
+    "https://www.theblock.co/rss.xml",
+    "https://cryptoslate.com/feed/",
+    "https://bitcoinmagazine.com/.rss/full/",
+    "https://www.coindesk.com/arc/outboundfeeds/rss",
+    "https://rekt.news"
+  ],
+  "items": [
+    {
+      "source": "CoinTelegraph",
+      "title": "Crypto's New Year's resolutions: What industry leaders want to see in 2027",
+      "url": "https://cointelegraph.com/magazine/cryptos-new-years-resolutions-what-industry-leaders-want-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Thu, 31 Dec 2026 18:00:00 +0000",
+      "summary": "From making stablecoins part of everyday life to preparing blockchains for quantum computing, crypto executives share their priorities for the year ahead."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Bitcoin battles for $50K as US stocks fall in last 2026 trading session",
+      "url": "https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Thu, 31 Dec 2026 17:32:01 +0000",
+      "summary": "Bitcoin sought to close the yearly candle above a key psychological level while stocks slumped into the year's last Wall Street trading session."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk",
+      "url": "https://cointelegraph.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Thu, 31 Dec 2026 16:59:29 +0000",
+      "summary": "Justin Drake warned that pools relying on the BN254 elliptic curve could be drained within days or weeks, though he provided no publicly verifiable proof."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Here's what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Thu, 31 Dec 2026 14:10:18 +0000",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "A serial hacker? Bittensor attacker's wallets linked to 19 incidents",
+      "url": "https://cointelegraph.com/news/bittensor-exploit-points-serial-hacker-19-incidents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Thu, 31 Dec 2026 12:40:29 +0000",
+      "summary": "Arisk traced funds to wallets linked to 19 incidents since September, with proceeds from earlier exploits helping finance subsequent attacks."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "Latvia draws Polish firms seeking crypto licenses amid MiCA deadlock",
+      "url": "https://cointelegraph.com/news/latvia-crypto-license-hub-poland-mica-deadlock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "pubDate": "Thu, 31 Dec 2026 12:30:00 +0000",
+      "summary": "Three presidential vetoes have left Poland unable to issue MiCA licenses, but firms licensed elsewhere in the EU can still serve Polish customers."
+    },
+    {
+      "source": "Decrypt",
+      "title": "Out of Crypto, Into AI: Why Treasury Firms Swapped Tokens for Data Centers",
+      "url": "https://decrypt.co/385830/crypto-ai-why-treasury-firms-swapped-tokens-data-centers",
+      "pubDate": "Thu, 31 Dec 2026 18:01:03 +0000",
+      "summary": "In 2026, crypto treasury companies and Bitcoin miners sold billions of dollars in tokens to chase AI. Here's why they did it, and how the bet is going so far."
+    },
+    {
+      "source": "Decrypt",
+      "title": "How AI and Quantum Fears Crashed Bitcoin in 2026",
+      "url": "https://decrypt.co/385788/how-ai-quantum-fears-crashed-bitcoin-2026",
+      "pubDate": "Thu, 31 Dec 2026 16:01:03 +0000",
+      "summary": "In one week in December, a government warning and a vague disclosure from AI labs sent Bitcoin below $50,000. Here's what happened, what's actually at risk, and what comes next."
+    },
+    {
+      "source": "Decrypt",
+      "title": "Crypto Crystal Ball 2027: Will Congress Ever Pass the Clarity Act?",
+      "url": "https://decrypt.co/385228/crypto-crystal-ball-2027-will-congress-ever-pass-clarity-act",
+      "pubDate": "Thu, 31 Dec 2026 14:01:02 +0000",
+      "summary": "Experts say a crypto market structure bill could still pass in a Democrat-controlled Congress, but it'll have to start from scratch."
+    },
+    {
+      "source": "Decrypt",
+      "title": "Meta's AI Chief Apologizes After Leaked Audio Reveals What He Thinks of Human Workers",
+      "url": "https://decrypt.co/385846/meta-ai-chief-apologizes-leaked-audio-reveals",
+      "pubDate": "Wed, 30 Dec 2026 20:56:52 +0000",
+      "summary": "Alexandr Wang called humans \"so stupid\" and described a future where AI replaces entrepreneurs and tech giants drain the economy. He says he was asked to be deliberately provocative"
+    },
+    {
+      "source": "Decrypt",
+      "title": "An Anonymous GitHub User May Have Solved One of Math's Biggest Problems With Claude",
+      "url": "https://decrypt.co/385827/anonymous-github-user-solved-math-biggest-problems-claude",
+      "pubDate": "Wed, 30 Dec 2026 18:46:04 +0000",
+      "summary": "An MIT mathematician has already run eight checks on the mysterious submission, with six passing and none failing. Some clues point to Anthropic's Claude having a hand in the proof."
+    },
+    {
+      "source": "Decrypt",
+      "title": "SpaceX Stock Sinks After Musk's Engineers Get Caught Secretly Using Claude to Train Grok",
+      "url": "https://decrypt.co/385814/spacex-stock-sinks-musk-engineers-secretly-using-claude-train-grok",
+      "pubDate": "Wed, 30 Dec 2026 17:46:32 +0000",
+      "summary": "SpaceX reportedly cut off employees' access to Claude in November after Anthropic complained about how engineers were using its AI. Tesla staff lost access for a few days as well."
+    },
+    {
+      "source": "The Block",
+      "title": "Crypto VC funding fell 40% in 2026, with fewer but larger deals",
+      "url": "https://www.theblock.co/news/deals/2026-12-31-crypto-vc-funding-fell-40-in-2026-with-fewer-but-larger-deals-458118",
+      "pubDate": "Thu, 31 Dec 2026 22:32:13 +0000",
+      "summary": "Prediction markets accounted for 27% of crypto venture funding in 2026, according to The Block Pro data dashboard."
+    },
+    {
+      "source": "The Block",
+      "title": "Best and worst crypto stocks of 2026: Riot Platforms bucks trend as Coinbase, Strategy and more slide",
+      "url": "https://www.theblock.co/news/markets/2026-12-31-best-worst-crypto-stocks-2026-strategy-riot-coinbase-456332",
+      "pubDate": "Thu, 31 Dec 2026 19:31:02 +0000",
+      "summary": "Crypto stocks had a rough 2026. MSTR fell 60% and COIN 58%, while Riot gained on AI data center deals. GEMI and XXII dropped over 90%."
+    },
+    {
+      "source": "The Block",
+      "title": "CryptoQuant says bitcoin price could hit $99,000 in 2027 depending on Fed and quantum developments",
+      "url": "https://www.theblock.co/news/markets/2026-12-31-cryptoquant-says-bitcoin-price-could-hit-99000-in-2027-depending-on-fed-and-quantum-developments-458106",
+      "pubDate": "Thu, 31 Dec 2026 19:01:38 +0000",
+      "summary": "CryptoQuant's downside, base, and upside estimates for bitcoin's 2027 high are $74,000, $84,000, and $99,000."
+    },
+    {
+      "source": "The Block",
+      "title": "Sen. Blumenthal presses Polymarket CEO over suspicious bets ahead of US strikes on Cuba",
+      "url": "https://www.theblock.co/news/regulation/2026-12-31-sen-blumenthal-presses-polymarket-ceo-over-suspicious-bets-ahead-of-us-strikes-on-cuba-458102",
+      "pubDate": "Thu, 31 Dec 2026 17:41:02 +0000",
+      "summary": "Sen. Richard Blumenthal, D-Conn., criticized the prediction market platform for being a \"notorious haven\" for insider trading."
+    },
+    {
+      "source": "The Block",
+      "title": "Ethereum Fell From 80% of RWA Volume to 14%. Here's Who Took It",
+      "url": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-31-ethereum-fell-from-80-of-rwa-volume-to-14-457979",
+      "pubDate": "Thu, 31 Dec 2026 17:00:00 +0000",
+      "summary": "RWA Value Rises 65% as Treasuries Flatline Tokenized RWAs had another big year in 2026. Onchain RWA value, excluding stablecoins, went from roughly $25 billion at the start of the year to $41.6 billion by the end of November. In 2025, most of the growth was fueled by tokenized Tr"
+    },
+    {
+      "source": "The Block",
+      "title": "Fake Android VPN app gives hackers access to crypto wallet private keys: Kaspersky",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-31-fake-android-vpn-app-gives-hackers-access-to-crypto-wallet-private-keys-kaspersky-458087",
+      "pubDate": "Thu, 31 Dec 2026 14:54:45 +0000",
+      "summary": "Kaspersky said it uncovered an Android backdoor disguised as a VPN application that can allow hackers steal crypto wallet keys."
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "Bitcoin is moving almost perfectly against a liquidity signal traders use to predict rallies",
+      "url": "https://cryptoslate.com/bitcoin-is-moving-almost-perfectly-against-a-liquidity-signal-traders-use-to-predict-rallies/",
+      "pubDate": "Fri, 01 Jan 2027 00:50:20 +0000",
+      "summary": "My weekly chart hit 0.93 in December. A separate study found that M2 growth had a similarly weak link to Bitcoin returns two and three months later. Read the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "OpenAI's Codex sent private code changes to its servers despite users disabling analytics",
+      "url": "https://cryptoslate.com/openais-codex-sent-private-code-changes-to-its-servers-despite-users-disabling-analytics/",
+      "pubDate": "Thu, 31 Dec 2026 23:30:02 +0000",
+      "summary": "Two testers reported that edits unrelated to their requests left their computers. Tibo Sottiaux said OpenAI has disabled the feature. Read the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "Adam Back wants Bitcoin to protect small holdings as if they could become fortunes",
+      "url": "https://cryptoslate.com/adam-back-wants-bitcoin-to-protect-small-holdings-as-if-they-could-become-fortunes/",
+      "pubDate": "Thu, 31 Dec 2026 22:10:55 +0000",
+      "summary": "Back says extra protection could buy holders time to switch if an algorithm weakens while their keys are out of reach. Read the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "Coinbase can put Bitcoin purchase costs on your tax form without reporting them to the IRS",
+      "url": "https://cryptoslate.com/coinbase-can-put-bitcoin-purchase-costs-on-your-tax-form-without-reporting-them-to-the-irs/",
+      "pubDate": "Thu, 31 Dec 2026 20:50:03 +0000",
+      "summary": "Coinbase says US customers can add missing costs by December 31 for their own copy. The exchange still reports proceeds from the sale. Read the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "Bitcoin's quantum upgrade could leave your coins exactly where they are",
+      "url": "https://cryptoslate.com/bitcoins-quantum-upgrade-could-leave-your-coins-exactly-where-they-are/",
+      "pubDate": "Thu, 31 Dec 2026 19:45:52 +0000",
+      "summary": "The revised Waystone proposal could make it easier to agree on quantum-resistant signatures. Wallet makers and custodians would have considerable say over how much bitcoin actually gets protected. Read the full story on CryptoSlateUnderstand the crypto stories that matter and wha"
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "XRP buy orders at Bithumb's best price shrank by 27,091 XRP in 15 seconds",
+      "url": "https://cryptoslate.com/xrp-buy-orders-at-bithumbs-best-price-shrank-by-27091-xrp-in-15-seconds/",
+      "pubDate": "Thu, 31 Dec 2026 18:45:41 +0000",
+      "summary": "Bithumb recorded just 1,541 XRP sold at that price while Upbit showed more available to sellers after eight trades. Read the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+    }
+  ]
+}
