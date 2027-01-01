@@ -1,5 +1,5 @@
 {
-  "asof": "2026-12-31T22:02:26Z",
+  "asof": "2027-01-01T00:03:38Z",
   "stamp": "NEWS HUB. Headlines only. Not a ticket. DO NOT BUY from a headline.",
   "feeds": [
     "https://cointelegraph.com/rss",
@@ -54,46 +54,11 @@
       "summary": "Three presidential vetoes have left Poland unable to issue MiCA licenses, but firms licensed elsewhere in the EU can still serve Polish customers."
     },
     {
-      "source": "Decrypt",
-      "title": "Out of Crypto, Into AI: Why Treasury Firms Swapped Tokens for Data Centers",
-      "url": "https://decrypt.co/385830/crypto-ai-why-treasury-firms-swapped-tokens-data-centers",
-      "pubDate": "Thu, 31 Dec 2026 18:01:03 +0000",
-      "summary": "In 2026, crypto treasury companies and Bitcoin miners sold billions of dollars in tokens to chase AI. Here's why they did it, and how the bet is going so far."
-    },
-    {
-      "source": "Decrypt",
-      "title": "How AI and Quantum Fears Crashed Bitcoin in 2026",
-      "url": "https://decrypt.co/385788/how-ai-quantum-fears-crashed-bitcoin-2026",
-      "pubDate": "Thu, 31 Dec 2026 16:01:03 +0000",
-      "summary": "In one week in December, a government warning and a vague disclosure from AI labs sent Bitcoin below $50,000. Here's what happened, what's actually at risk, and what comes next."
-    },
-    {
-      "source": "Decrypt",
-      "title": "Crypto Crystal Ball 2027: Will Congress Ever Pass the Clarity Act?",
-      "url": "https://decrypt.co/385228/crypto-crystal-ball-2027-will-congress-ever-pass-clarity-act",
-      "pubDate": "Thu, 31 Dec 2026 14:01:02 +0000",
-      "summary": "Experts say a crypto market structure bill could still pass in a Democrat-controlled Congress, but it'll have to start from scratch."
-    },
-    {
-      "source": "Decrypt",
-      "title": "Meta's AI Chief Apologizes After Leaked Audio Reveals What He Thinks of Human Workers",
-      "url": "https://decrypt.co/385846/meta-ai-chief-apologizes-leaked-audio-reveals",
-      "pubDate": "Wed, 30 Dec 2026 20:56:52 +0000",
-      "summary": "Alexandr Wang called humans \"so stupid\" and described a future where AI replaces entrepreneurs and tech giants drain the economy. He says he was asked to be deliberately provocative"
-    },
-    {
-      "source": "Decrypt",
-      "title": "An Anonymous GitHub User May Have Solved One of Math's Biggest Problems With Claude",
-      "url": "https://decrypt.co/385827/anonymous-github-user-solved-math-biggest-problems-claude",
-      "pubDate": "Wed, 30 Dec 2026 18:46:04 +0000",
-      "summary": "An MIT mathematician has already run eight checks on the mysterious submission, with six passing and none failing. Some clues point to Anthropic's Claude having a hand in the proof."
-    },
-    {
-      "source": "Decrypt",
-      "title": "SpaceX Stock Sinks After Musk's Engineers Get Caught Secretly Using Claude to Train Grok",
-      "url": "https://decrypt.co/385814/spacex-stock-sinks-musk-engineers-secretly-using-claude-train-grok",
-      "pubDate": "Wed, 30 Dec 2026 17:46:32 +0000",
-      "summary": "SpaceX reportedly cut off employees' access to Claude in November after Anthropic complained about how engineers were using its AI. Tesla staff lost access for a few days as well."
+      "source": "The Block",
+      "title": "Crypto VC funding fell 40% in 2026, with fewer but larger deals",
+      "url": "https://www.theblock.co/news/deals/2026-12-31-crypto-vc-funding-fell-40-in-2026-with-fewer-but-larger-deals-458118",
+      "pubDate": "Thu, 31 Dec 2026 22:32:13 +0000",
+      "summary": "Prediction markets accounted for 27% of crypto venture funding in 2026, according to The Block Pro data dashboard."
     },
     {
       "source": "The Block",
@@ -131,11 +96,25 @@
       "summary": "Kaspersky said it uncovered an Android backdoor disguised as a VPN application that can allow hackers steal crypto wallet keys."
     },
     {
-      "source": "The Block",
-      "title": "Bittensor developers failed to apply security fix before 229,000 TAO theft, foundation says",
-      "url": "https://www.theblock.co/news/ecosystems/2026-12-31-bittensor-developers-failed-to-apply-security-fix-before-229000-tao-theft-foundation-says-458084",
-      "pubDate": "Thu, 31 Dec 2026 14:37:52 +0000",
-      "summary": "Bittensor developers had not applied a previously released security fix when attackers exploited a wallet migration flaw to steal TAO."
+      "source": "CryptoSlate",
+      "title": "OpenAI's Codex sent private code changes to its servers despite users disabling analytics",
+      "url": "https://cryptoslate.com/openais-codex-sent-private-code-changes-to-its-servers-despite-users-disabling-analytics/",
+      "pubDate": "Thu, 31 Dec 2026 23:30:02 +0000",
+      "summary": "Two testers reported that edits unrelated to their requests left their computers. Tibo Sottiaux said OpenAI has disabled the feature. Read the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "Bitcoin came within $105 of a liquidation zone as Binance and Coinbase traders lined up on opposite sides",
+      "url": "https://cryptoslate.com/bitcoin-came-within-105-of-a-liquidation-zone-as-binance-and-coinbase-traders-lined-up-on-opposite-sides/",
+      "pubDate": "Thu, 31 Dec 2026 22:15:03 +0000",
+      "summary": "Crypto Reaper estimates $44.8 million in bullish bets could face liquidation near that level. CoinGecko showed heavier sell orders on Binance and more buying interest than selling on Coinbase. Read the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
+    },
+    {
+      "source": "CryptoSlate",
+      "title": "One BlackRock fund kept US Ether ETFs from ending the day in the red",
+      "url": "https://cryptoslate.com/one-blackrock-fund-kept-us-ether-etfs-from-ending-the-day-in-the-red/",
+      "pubDate": "Thu, 31 Dec 2026 15:45:23 +0000",
+      "summary": "On Dec. 30, ETHA led US Ether ETFs in inflows while ETHB was the only fund to record a net outflow. Read the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
     },
     {
       "source": "CryptoSlate",
@@ -149,7 +128,7 @@
       "title": "Bitcoin's quantum upgrade could leave your coins exactly where they are",
       "url": "https://cryptoslate.com/bitcoins-quantum-upgrade-could-leave-your-coins-exactly-where-they-are/",
       "pubDate": "Thu, 31 Dec 2026 19:45:52 +0000",
-      "summary": "The revised Waystone proposal could make it easier to agree on quantum-resistant signatures. Wallet makers and custodians would have considerable say over how much bitcoin actually gets protected. Read the full story on CryptoSlateUnderstand the crypto stories that matter and wha"
+      "summary": "The revised Waystone proposal could make it easier to agree on quantum-resistant signatures. Wallet makers and custodians would have considerable say over how much bitcoin actually gets protected. Read the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
     },
     {
       "source": "CryptoSlate",
@@ -159,67 +138,46 @@
       "summary": "Bithumb recorded just 1,541 XRP sold at that price while Upbit showed more available to sellers after eight trades. Read the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
     },
     {
-      "source": "CryptoSlate",
-      "title": "Bitcoin erases 74% of its New Year's Eve rally with $50,000 barely holding",
-      "url": "https://cryptoslate.com/bitcoin-erases-74-of-its-new-years-eve-rally-with-50000-barely-holding/",
-      "pubDate": "Thu, 31 Dec 2026 18:15:01 +0000",
-      "summary": "The slide on Bitstamp was five times the median hourly move over the previous 30 hours. Read the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
-    },
-    {
-      "source": "CryptoSlate",
-      "title": "Open interest in CME's standard Bitcoin futures fell 7%. What did traders unwind?",
-      "url": "https://cryptoslate.com/open-interest-in-cmes-standard-bitcoin-futures-fell-7-what-did-traders-unwind/",
-      "pubDate": "Thu, 31 Dec 2026 17:45:07 +0000",
-      "summary": "Including Micro futures reduced the gain outside reported spreads to just 0.3% in bitcoin terms over Christmas. Read the full story on CryptoSlateUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox"
-    },
-    {
-      "source": "CryptoSlate",
-      "title": "Bitcoin gave up two-thirds of its rally after developers revised their quantum plan",
-      "url": "https://cryptoslate.com/bitcoin-gave-up-two-thirds-of-its-rally-after-developers-revised-their-quantum-plan/",
-      "pubDate": "Thu, 31 Dec 2026 17:15:27 +0000",
-      "summary": "Bitcoin developers made a concession half an hour before the rally began. It may explain why investors took heart on a day the US government urged companies to move away from the kind of cryptography Bitcoin uses. Read the full story on CryptoSlateUnderstand the crypto stories th"
-    },
-    {
       "source": "Bitcoin Magazine",
       "title": "Bitcoin Price Roars Toward $50,000 in Sudden Late-Day Rally",
       "url": "https://bitcoinmagazine.com/markets/bitcoin-price-roars-toward-50000",
       "pubDate": "Wed, 30 Dec 2026 22:36:25 +0000",
-      "summary": "Bitcoin Magazine Bitcoin Price Roars Toward $50,000 in Sudden Late-Day Rally The bitcoin price surged to $49,946.35 on Wednesday evening, up 3.8% from its early-afternoon low, even as Fed minutes signaled more rate hikes and crypto stocks closed lower. This post Bitcoin Price Roa"
+      "summary": "Bitcoin Magazine Bitcoin Price Roars Toward $50,000 in Sudden Late-Day Rally The bitcoin price surged to $49,946.35 on Wednesday evening, up 3.8% from its early-afternoon low, even as Fed minutes signaled more rate hikes and crypto stocks closed lower. This post Bitcoin Price Roars Toward $50,000 in Sudden Late-Day Rally first appeared on Bitcoin Magazine and is written by Micah Zimmerman."
     },
     {
       "source": "Bitcoin Magazine",
       "title": "Waystone Compromise Brings Bitcoin Developers Closer to Post-Quantum Upgrade",
       "url": "https://bitcoinmagazine.com/news/waystone-compromise-bitcoin-post-quantum-upgrade",
       "pubDate": "Wed, 30 Dec 2026 22:34:33 +0000",
-      "summary": "Bitcoin Magazine Waystone Compromise Brings Bitcoin Developers Closer to Post-Quantum Upgrade Waystone and the rival Hashstone proposal now share the same basic approach to a new bitcoin output type after the Waystone team agreed to allow standalone secp256k1, though the post-qua"
+      "summary": "Bitcoin Magazine Waystone Compromise Brings Bitcoin Developers Closer to Post-Quantum Upgrade Waystone and the rival Hashstone proposal now share the same basic approach to a new bitcoin output type after the Waystone team agreed to allow standalone secp256k1, though the post-quantum timeline remains unclear. This post Waystone Compromise Brings Bitcoin Developers Closer to Post-Quantum Upgrade first appeared on Bitcoin Magazine and is written by Micah Zimmerman."
     },
     {
       "source": "Bitcoin Magazine",
       "title": "NSA Issues Updated Post-Quantum Warning Covering Elliptic Curves Like Bitcoin's",
       "url": "https://bitcoinmagazine.com/news/nsa-urges-faster-post-quantum-migration",
       "pubDate": "Wed, 30 Dec 2026 22:32:39 +0000",
-      "summary": "Bitcoin Magazine NSA Issues Updated Post-Quantum Warning Covering Elliptic Curves Like Bitcoin's The NSA and four other U.S. government offices urged companies to speed up their move to post-quantum cryptography, flagging categories that include the elliptic curve behind bitcoin'"
+      "summary": "Bitcoin Magazine NSA Issues Updated Post-Quantum Warning Covering Elliptic Curves Like Bitcoin's The NSA and four other U.S. government offices urged companies to speed up their move to post-quantum cryptography, flagging categories that include the elliptic curve behind bitcoin. This post NSA Issues Updated Post-Quantum Warning Covering Elliptic Curves Like Bitcoin's first appeared on Bitcoin Magazine and is written by Micah Zimmerman."
     },
     {
       "source": "Bitcoin Magazine",
       "title": "Coinbase (COIN) Puts Christmas Exploit Loss at $87.5 Million as Security Chief Says Customers Lost Nothing",
       "url": "https://bitcoinmagazine.com/news/coinbase-coin-puts-christmas-exploit-loss",
       "pubDate": "Wed, 30 Dec 2026 16:16:26 +0000",
-      "summary": "Bitcoin Magazine Coinbase (COIN) Puts Christmas Exploit Loss at $87.5 Million as Security Chief Says Customers Lost Nothing Coinbase said an attacker used a flaw in its Solana deposit processing to make fake deposits across 54 accounts, and that the attacker had tested the method"
+      "summary": "Bitcoin Magazine Coinbase (COIN) Puts Christmas Exploit Loss at $87.5 Million as Security Chief Says Customers Lost Nothing Coinbase said an attacker used a flaw in its Solana deposit processing to make fake deposits across 54 accounts, and that the attacker had tested the method since May 2025. This post Coinbase (COIN) Puts Christmas Exploit Loss at $87.5 Million as Security Chief Says Customers Lost Nothing first appeared on Bitcoin Magazine and is written by Micah Zimmerman."
     },
     {
       "source": "Bitcoin Magazine",
       "title": "CFTC Chairman Michael Selig Vows to Appeal Stock Perpetuals Halt as Agency Faces Jan. 5 Deadline",
       "url": "https://bitcoinmagazine.com/news/cftc-chairman-michael-selig-vows-to-appeal",
       "pubDate": "Wed, 30 Dec 2026 15:00:00 +0000",
-      "summary": "Bitcoin Magazine CFTC Chairman Michael Selig Vows to Appeal Stock Perpetuals Halt as Agency Faces Jan. 5 Deadline Selig said the Commodity Futures Trading Commission was disappointed with Judge Lorna G. Schofield's decision to suspend contract approvals covering a market with dai"
+      "summary": "Bitcoin Magazine CFTC Chairman Michael Selig Vows to Appeal Stock Perpetuals Halt as Agency Faces Jan. 5 Deadline Selig said the Commodity Futures Trading Commission was disappointed with Judge Lorna G. Schofield's decision to suspend contract approvals covering a market with daily volume exceeding $1 billion. This post CFTC Chairman Michael Selig Vows to Appeal Stock Perpetuals Halt as Agency Faces Jan. 5 Deadline first appeared on Bitcoin Magazine and is written by Micah Zimmerman."
     },
     {
       "source": "Bitcoin Magazine",
       "title": "South Korea's Fair Trade Commission Blocks Naver's $11.4 Billion Takeover of Dunamu, Citing Competition Risks",
       "url": "https://bitcoinmagazine.com/news/south-koreas-fair-commission-naver-dunamu",
       "pubDate": "Wed, 30 Dec 2026 14:25:00 +0000",
-      "summary": "Bitcoin Magazine South Korea's Fair Trade Commission Blocks Naver's $11.4 Billion Takeover of Dunamu, Citing Competition Risks South Korea's Fair Trade Commission rejected an examiner's recommendation for conditional approval, warning that combining Naver's payment business with"
+      "summary": "Bitcoin Magazine South Korea's Fair Trade Commission Blocks Naver's $11.4 Billion Takeover of Dunamu, Citing Competition Risks South Korea's Fair Trade Commission rejected an examiner's recommendation for conditional approval, warning that combining Naver's payment business with Upbit's crypto exchange could harm competition. This post South Korea's Fair Trade Commission Blocks Naver's $11.4 Billion Takeover of Dunamu, Citing Competition Risks first appeared on Bitcoin Magazine and is written by Micah Zimmerman."
     },
     {
       "source": "CoinDesk",
@@ -252,16 +210,16 @@
     {
       "source": "CoinDesk",
       "title": "Bitcoin jumps above $51,000, and ZEC and DASH steal the show",
-      "url": "https://www.coindesk.com/markets/2026/12/31/bitcoin-jumps-above-usd51-000-and-zec-and-dash-steal-the-show",
-      "pubDate": "Thu, 31 Dec 2026 04:39:51 +0000",
-      "summary": "Zcash and DASH lead the gains, even as hawkish Fed minutes lift the dollar."
+      "url": "https://www.coindesk.com/markets/2026/12/30/bitcoin-jumps-above-51-000-and-zec-and-dash-steal-the-show",
+      "pubDate": "Wed, 30 Dec 2026 22:36:46 +0000",
+      "summary": ""
     },
     {
       "source": "CoinDesk",
-      "title": "'Rough consensus' in sight as Bitcoin developers update initial Waystone quantum upgrade proposal",
-      "url": "https://www.coindesk.com/markets/2026/12/30/rough-consensus-in-sight-as-bitcoin-developers-update-initial-waystone-quantum-upgrade-proposal",
-      "pubDate": "Wed, 30 Dec 2026 21:43:03 +0000",
-      "summary": "Bitcoin core developers added standalone secp256k1 to their proposed Waystone upgrade, making it essentially equivalent to the Hashtone proposal."
+      "title": "Venice's AI token, VVV, extends December gains to nearly 60% as AI sales fund buybacks",
+      "url": "https://www.coindesk.com/markets/2026/12/30/venice-s-ai-token-vvv-extends-december-gains-to-nearly-60-as-ai-sales-fund-buybacks",
+      "pubDate": "Wed, 30 Dec 2026 10:14:59 +0000",
+      "summary": "The AI platform uses part of its sales to buy and destroy VVV, and plans to halve the number of new tokens it creates annually, with cuts starting Jan. 5."
     }
   ]
 }
