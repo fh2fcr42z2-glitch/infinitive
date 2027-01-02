@@ -1,1 +1,50 @@
-PLACEHOLDER
+{
+  "asof": "2027-01-02T13:05:28Z",
+  "stamp": "NEWS HUB. Headlines only. Not a ticket. DO NOT BUY from a headline.",
+  "feeds": [
+    {
+      "name": "CoinTelegraph",
+      "url": "https://cointelegraph.com/rss"
+    },
+    {
+      "name": "Decrypt",
+      "url": "https://decrypt.co/feed"
+    },
+    {
+      "name": "TheBlock",
+      "url": "https://www.theblock.co/rss.xml"
+    },
+    {
+      "name": "CryptoSlate",
+      "url": "https://cryptoslate.com/feed/"
+    },
+    {
+      "name": "BitcoinMagazine",
+      "url": "https://bitcoinmagazine.com/.rss/full/"
+    },
+    {
+      "name": "CoinDesk",
+      "url": "https://www.coindesk.com/arc/outboundfeeds/rss"
+    },
+    {
+      "name": "Rekt",
+      "url": "https://rekt.news"
+    }
+  ],
+  "items": [
+    {
+      "source": "CoinTelegraph",
+      "title": "December crypto hack losses fall 25% to $206M, PeckShield says",
+      "url": "https://cointelegraph.com/news/december-crypto-hack-losses-fall-25-to-206m-peckshield-says",
+      "pubDate": "Sat, 02 Jan 2027 08:51:00 +0000",
+      "summary": "Security firm said Coinbases Christmas Day hack was Decembers biggest case at about $80 million, though the company put the loss higher."
+    },
+    {
+      "source": "CoinTelegraph",
+      "title": "China proposes AI law requiring companies to keep systems under control",
+      "url": "https://cointelegraph.com/news/china-proposes-ai-law-requiring-companies-to-keep-systems-under-control",
+      "pubDate": "Sat, 02 Jan 2027 07:31:00 +0000",
+      "summary": "The proposed framework combines safety duties with support for AI development."
+    }
+  ]
+}
